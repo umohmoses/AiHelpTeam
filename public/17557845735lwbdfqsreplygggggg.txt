@@ -1,0 +1,1 @@
+{"messaging_product":"whatsapp","to":"2348140970926","type":"interactive","interactive":{"type":"button","body":{"text":"Dashboard Camera removed from cart successfully. What would you like to do next?"},"action":{"buttons":[{"type":"reply","reply":{"id":"CONTINUESHOPPING","title":"Continue Shopping"}},{"type":"reply","reply":{"id":"CHECKOUT","title":"\u2705 Checkout"}}]}}}

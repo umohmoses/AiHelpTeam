@@ -1,0 +1,64 @@
+Array
+(
+    [object] => whatsapp_business_account
+    [entry] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1127211005867910
+                    [changes] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Array
+                                        (
+                                            [messaging_product] => whatsapp
+                                            [metadata] => Array
+                                                (
+                                                    [display_phone_number] => 2349165641426
+                                                    [phone_number_id] => 711909981995775
+                                                )
+
+                                            [contacts] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [profile] => Array
+                                                                (
+                                                                    [name] => Prince Moses
+                                                                )
+
+                                                            [wa_id] => 2348140970926
+                                                        )
+
+                                                )
+
+                                            [messages] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [from] => 2348140970926
+                                                            [id] => wamid.HBgNMjM0ODE0MDk3MDkyNhUCABIYIDU3NDY3REIxMEVFRkY5N0JGNTk3MDlERDVFOUJGNEZGAA==
+                                                            [timestamp] => 1755784543
+                                                            [text] => Array
+                                                                (
+                                                                    [body] => Hello good afternoon
+                                                                )
+
+                                                            [type] => text
+                                                        )
+
+                                                )
+
+                                        )
+
+                                    [field] => messages
+                                )
+
+                        )
+
+                )
+
+        )
+
+)

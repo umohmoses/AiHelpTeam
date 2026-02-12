@@ -1,0 +1,12 @@
+52|file|3||file_deleted|2025-12-04 01:19:52
+3|widget|3||widget_added|2025-12-04 01:26:37
+3|user|3||login_successful|2025-12-04 14:17:44
+47|assistant|3||assistant_added|2025-12-04 14:21:56
+10|widget|3||widget_deleted|2025-12-04 14:22:15
+3|user|3||widget_updated|2025-12-04 14:22:44
+1|user|1||login_successful|2025-12-04 14:30:02
+1|user|1||ai_settings_updated|2025-12-04 14:32:31
+11|widget|3||widget_deleted|2025-12-04 14:33:25
+3|widget|3||widget_added|2025-12-04 14:35:04
+3|user|3||widget_updated|2025-12-04 14:35:48
+3|user|3||login_successful|2025-12-04 18:43:09

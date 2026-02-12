@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es"
+dir="ltr">
+	<head>
+		<!-- Meta data -->
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+        <meta name="robots" content="index, follow">	   
+        <meta name="revisit-after" content="7 days">	   
+        <meta name="distribution" content="web">	
+		
+		    <meta name="description" content="MywordAi is a school essay and research writer powered by artificial intelligence. This school project app has the ability to write academic research and essay from chapter one to the end. Embarking on a thesis or essay writing can be daunting, but with our best research writer for Thesis, you&#039;re equipped with a cutting-edge ai writing tool that simplifies the process. This research apps for students is more than just a writing assistant; it&#039;s a comprehensive guide through the chapters of your research methodology, ensuring your work stands out while maintaining originality.">
+    <meta name="keywords" content="School Research, school project, academic research, thesis">
+    <meta name="author" content="MyWordAi">	    
+    <link rel="canonical" href="https://mywordai.com/login">
+    <title>MyWordAI - Ai Academic Writer and Research Apps for Students</title>
+		
+        <!-- CSRF Token -->
+        <meta name="csrf-token" content="Q62mlBgSzhlxGFAYweNcfbdgONTrY560YT3UFpQJ">
+
+		<!--Favicon -->
+<link rel="icon" href="/themes/default/img/brand/favicon.ico" type="image/x-icon"/>
+
+<!-- Animate -->
+<link href="/themes/default/css/animated.css" rel="stylesheet" />
+
+<!-- Bootstrap 5 -->
+<link href="https://mywordai.com/plugins/bootstrap-5.0.2/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link href="/themes/default/css/icons.css" rel="stylesheet" />
+
+<!-- Toastr -->
+<link href="https://mywordai.com/plugins/toastr/toastr.min.css" rel="stylesheet" />
+
+
+
+<!--Custom User CSS File -->
+    
+
+
+
+	
+		
+		<!-- All Styles -->
+		<link rel="preload" as="style" href="https://mywordai.com/build/assets/frontend-Dj_Rihwi.css" /><link rel="stylesheet" href="https://mywordai.com/build/assets/frontend-Dj_Rihwi.css" />
+	
+<script type="text/javascript" class="flasher-js">(function() {    var rootScript = 'https://cdn.jsdelivr.net/npm/@flasher/flasher@1.3.1/dist/flasher.min.js';    var FLASHER_FLASH_BAG_PLACE_HOLDER = {};    var options = mergeOptions([], FLASHER_FLASH_BAG_PLACE_HOLDER);    function mergeOptions(first, second) {        return {            context: merge(first.context || {}, second.context || {}),            envelopes: merge(first.envelopes || [], second.envelopes || []),            options: merge(first.options || {}, second.options || {}),            scripts: merge(first.scripts || [], second.scripts || []),            styles: merge(first.styles || [], second.styles || []),        };    }    function merge(first, second) {        if (Array.isArray(first) && Array.isArray(second)) {            return first.concat(second).filter(function(item, index, array) {                return array.indexOf(item) === index;            });        }        return Object.assign({}, first, second);    }    function renderOptions(options) {        if(!window.hasOwnProperty('flasher')) {            console.error('Flasher is not loaded');            return;        }        requestAnimationFrame(function () {            window.flasher.render(options);        });    }    function render(options) {        if ('loading' !== document.readyState) {            renderOptions(options);            return;        }        document.addEventListener('DOMContentLoaded', function() {            renderOptions(options);        });    }    if (1 === document.querySelectorAll('script.flasher-js').length) {        document.addEventListener('flasher:render', function (event) {            render(event.detail);        });    }    if (window.hasOwnProperty('flasher') || !rootScript || document.querySelector('script[src="' + rootScript + '"]')) {        render(options);    } else {        var tag = document.createElement('script');        tag.setAttribute('src', rootScript);        tag.setAttribute('type', 'text/javascript');        tag.onload = function () {            render(options);        };        document.head.appendChild(tag);    }})();</script>
+</head>
+
+	<body class="app sidebar-mini white-background light">
+
+		<div id="loader-line" class="hidden"></div>
+
+		<!-- Page -->
+		<div class="page">
+			<div class="page-main">
+				
+				<!-- App-Content -->			
+				<div class="main-content">
+					<div class="side-app">
+
+						<div class="container-fluid justify-content-center">
+    <div class="row h-100vh align-items-center login-background">
+
+        <div class="col-md-6 col-sm-12 h-100" id="login-responsive">                
+            <div class="card-body pr-10 pl-10 pt-10">
+
+                <h3 class="text-center login-title mb-8">Bienvenido a <span class="text-info">MyWordAi</span></h3>
+
+                
+                    
+                <div class="mb-6 fs-14">
+                    Forgot your password? No problem. Just let us know your email address and we will email you a password reset link that will allow you to choose a new one.
+                </div>
+
+                <form method="POST" action="https://mywordai.com/es/forgot-password">
+                    <input type="hidden" name="_token" value="Q62mlBgSzhlxGFAYweNcfbdgONTrY560YT3UFpQJ">       
+                    
+                    <div class="input-box mb-6">                             
+                        <label for="email" class="fs-12 font-weight-bold text-md-right">Dirección de correo electrónico</label>
+                        <input id="email" type="email" class="form-control " name="email" value="" autocomplete="off"  placeholder="Email Address" required>
+                                                    
+                    </div>
+                    
+                    <div class="form-group mb-0 text-center">                        
+                        <button type="submit" class="btn btn-primary login-main-button">Enlace de restablecimiento de contraseña de correo electrónico</button>  
+                        <p class="fs-10 text-muted mt-2">or <a class="text-info" href="https://mywordai.com/es/login">Inicia sesión</a></p>                                                    
+                    </div>
+
+                </form>
+            </div>      
+        </div>
+        
+        <div class="col-md-6 col-sm-12 text-center background-special h-100 align-middle p-0" id="login-background">
+            <div class="login-bg">
+                <img src="https://mywordai.com/img/frontend/backgrounds/login.webp" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+
+					</div>                   
+				</div>
+		
+		</div><!-- End Page -->
+
+		<!-- JQuery-->
+<script src="https://mywordai.com/plugins/jquery/jquery-3.6.0.min.js"></script>
+
+<!-- Bootstrap 5-->
+<script src="https://mywordai.com/plugins/bootstrap-5.0.2/js/bootstrap.bundle.min.js"></script>
+
+<!-- Toastr JS -->
+<script src="https://mywordai.com/plugins/toastr/toastr.min.js"></script> 
+
+
+<!-- Google Analytics -->
+
+<!-- Live Chat -->
+<!-- Live Support Widget -->
+<script type="text/javascript">
+	(function(w, d, s, u) {
+		w.id = 1; w.lang = ''; w.cName = ''; w.cEmail = ''; w.cMessage = ''; w.lcjUrl = u;
+		var h = d.getElementsByTagName(s)[0], j = d.createElement(s);
+		j.async = true; j.src = 'https://aisupportsolution.com/js/jaklcpchat.js';
+		h.parentNode.insertBefore(j, h);
+	})(window, document, 'script', 'https://aisupportsolution.com/');
+</script>
+
+<div id="jaklcp-chat-container"></div>
+<!-- end Live Support Widget -->
+    <script type="text/javascript">
+        let link = "";
+        let embed_link = link.replace('https://tawk.to/chat/', 'https://embed.tawk.to/');
+
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+            var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+            s1.async=true;
+            s1.src=embed_link;
+            s1.charset='UTF-8';
+            s1.setAttribute('crossorigin','*');
+            s0.parentNode.insertBefore(s1,s0);
+        })();
+    </script>
+
+<!-- Custom User JS File -->
+            
+	</body>
+</html>
+
+

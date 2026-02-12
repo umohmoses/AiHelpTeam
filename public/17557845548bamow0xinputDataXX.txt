@@ -1,0 +1,10 @@
+Array
+(
+    [user_id] => 3
+    [chat_id] => 2234
+    [thread_id] => thread_4v5IiWIfzBd5aG3YMR1WnViW
+    [assistant_id] => asst_itHUpkLUmjWI1tOGH9GN6Nk2
+    [assistant_file_id] => 
+    [message] => Hello good afternoon
+    [run_status] => 
+)

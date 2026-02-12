@@ -1,0 +1,1 @@
+{"messaging_product":"whatsapp","to":"2348140970926","type":"interactive","interactive":{"type":"list","body":{"text":"Tap to choose a product:"},"action":{"button":"Select Product","sections":[{"title":"View Products","rows":[{"id":"ITEM9402","title":"Dashboard Camera","description":"For 100.00"}]}]}}}

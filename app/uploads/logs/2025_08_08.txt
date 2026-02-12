@@ -1,0 +1,4 @@
+3|user|3||login_successful|2025-08-08 11:06:48
+46|assistant|3||assistant_added|2025-08-08 11:17:11
+3|whatsapp|3||whatsapp_files_added|2025-08-08 11:19:12
+30|order|3||order_fulfilled|2025-08-08 11:27:47

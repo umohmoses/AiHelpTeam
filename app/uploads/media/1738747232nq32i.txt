@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+    <title>AI ChatBot Help Team</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+    <meta charset="utf-8">
+    <link rel="icon" type="image/x-icon" href="https://aihelpteam.com/public/template/assets/images/default_favicon.png">
+    <link rel="manifest" href="https://aihelpteam.com/app/uploads/media/manifest.json">
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="aihelpteam.com">
+    <meta name="apple-mobile-web-app-title" content="aihelpteam.com">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="msapplication-navbutton-color" content="#ffffff">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="msapplication-starturl" content="https://aihelpteam.com">
+        <link rel="icon" type="image/png" sizes="16X16"          href="https://aihelpteam.com/public/template/assets/images/default_favicon.png">
+    <link rel="apple-touch-icon" type="image/png" sizes="16X16"          href="https://aihelpteam.com/public/template/assets/images/default_favicon.png">
+
+    <link rel="stylesheet" type="text/css"
+          href="https://aihelpteam.com/template/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="https://aihelpteam.com/template/vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://aihelpteam.com/template/vendor/aos/aos.css">
+    <link rel="stylesheet" type="text/css"
+          href="https://aihelpteam.com/template/assets/themes/embedai/assets/css/style.css">
+    <link rel="stylesheet" type="text/css"
+          href="https://aihelpteam.com/template/assets/themes/embedai/assets/css/blog.css">
+    <link rel="stylesheet" type="text/css"
+          href="https://aihelpteam.com/template/assets/themes/embedai/assets/css/responsive.css">
+    <link rel="stylesheet" type="text/css"
+          href="https://aihelpteam.com/template/assets/themes/embedai/assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css"
+          href="https://aihelpteam.com/template/assets/themes/embedai/assets/css/owl.theme.default.min.css">
+</head>
+<body>
+<a id="button"></a>    <div class="eai-container" style="background-image: linear-gradient(to bottom, #7979f2 -60%, #f6ffff 38%)">
+        <header class="header">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg navbar-light">
+                            <a class="navbar-brand" href="https://aihelpteam.com">
+                    <figure class="mb-0 banner-logo"><img
+                                src="https://aihelpteam.com/app/uploads/media/Aihelpteam_logo.png"
+                                alt="AI ChatBot Help Team"
+                                class="img-fluid"></figure>
+                </a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                    <span class="navbar-toggler-icon"></span>
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item active">
+                            <a class="nav-link" href="https://aihelpteam.com">Home</a>
+                        </li>
+                                                        <li class="nav-item">
+                                    <a href="https://aihelpteam.com/#features"
+                                       class="nav-link">
+                                        Features                                    </a>
+                                </li>
+                                                            <li class="nav-item">
+                                    <a href="https://aihelpteam.com/#howitworks"
+                                       class="nav-link">
+                                        Howitworks                                    </a>
+                                </li>
+                                                            <li class="nav-item">
+                                    <a href="https://aihelpteam.com/#pricing"
+                                       class="nav-link">
+                                        Pricing                                    </a>
+                                </li>
+                                                            <li class="nav-item">
+                                    <a href="https://aihelpteam.com/#blog"
+                                       class="nav-link">
+                                        Blog                                    </a>
+                                </li>
+                                                                                                                <li class="nav-item">
+                                    <a class="nav-link" href="https://aihelpteam.com/how-to-guide">
+                                        How to Guide                                    </a>
+                                </li>
+                                                                                                                                                                                                                                    </ul>
+                    <div class="eai-last-list">
+                                                    <a class="eai-register-btn"
+                               href="https://aihelpteam.com/users/register">Register</a>
+                            <a class="eai-login-btn"
+                               href="https://aihelpteam.com/users/login">Login</a>
+                                            </div>
+                </div>
+                    </nav>
+    </div>
+</header>        <section class="eai-banner-section">
+            <div class="container position-relative">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                        <div class="eai-banner-content">
+                            <h1><h1 style="text-align: left;">AI Chatbot for Customer&nbsp;Support</h1>
+<div style="text-align: center;">
+<h4 style="text-align: left;">Website,&nbsp;WhatsApp, Instagram &amp; Facebook</h4>
+</div></h1>
+                            <p class="eai-paragraph"><p style="font-size: 18px; color: blue;">Tired of losing customers due to poor support?. AIHelpTeam provides fast, reliable customer support, in multiple languages.</p></p>
+                            <form action="https://aihelpteam.com/users/register" method="post" autocomplete="off"
+                                  enctype="multipart/form-data">
+                                <input type="hidden" name="from_home"/>
+                                <div class="form-group position-relative">
+                                    <input type="text" placeholder="Enter your email address"
+                                           name="email">
+                                    <button class="eai-arrow"><i class="fa-solid fa-arrow-right"></i></button>
+                                </div>
+                            </form>
+                            <p class="eai-fs-1 text">Available <span class="number">100+ </span>Languages and <span class="number">60+ </span>Chat bots</p>
+                            <ul class="list-unstyled mb-0">
+                                                                    <li class="list">
+                                        <span class="value">1 Thousand</span>
+                                        <span class="text mb-0">Customers</span>
+                                    </li>
+                                                                    <li class="list">
+                                        <span class="value">2k +</span>
+                                        <span class="text mb-0">Reviews</span>
+                                    </li>
+                                                                    <li class="list">
+                                        <span class="value">250</span>
+                                        <span class="text mb-0">Currencies</span>
+                                    </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                        <div class="eai-banner-wrapper">
+                            <figure class="mb-0 eai-banner-intro-image">
+                                <img class="img-fluid"
+                                     src="https://aihelpteam.com/app/uploads/media/AI_HelpTeam_Chatbot_(1280_x_1280_px)_(1).png"
+                                     alt="">
+                            </figure>
+                            <h5 data-aos="fade-in">Hi, Talk to me!</h5>
+                            <figure class="mb-0 eai-banner-intro-circle-image">
+                                <img class="img-fluid"
+                                     src="https://aihelpteam.com/public/template/assets/images//homepage-banner-image.png"
+                                     alt="">
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+                                                <!-- Feature -->
+        <section class="eai-feature-container" style="background-image: linear-gradient(to bottom, #7979f2 -90%, #f6ffff 32%)"
+                 id="features">
+            <div class="eai-feature-section">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="content">
+                                <h4>AI ChatBot Features</h4>
+                                <h2>AI Support That Never Sleeps</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row" data-aos="fade-up">
+                        <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                            <div class="eai-feature-content-box">
+                                <div class="upper-row">
+                                    <div class="row">
+                                                                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-feature-box">
+                                                    <h4 class="text-center">
+                                                        <i class="fa-solid fa-home fa-2x"></i>                                                    </h4>
+                                                    <span class="h4">
+	                                            <span class="lh-base">AI Chat Assistants</span>
+	                                            </span>
+
+                                                    <p class="eai-fs-2">Serve Customers 24/7 Without Lifting a Finger</p>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-feature-box">
+                                                    <h4 class="text-center">
+                                                        <i class="fa-solid fa-home fa-2x"></i>                                                    </h4>
+                                                    <span class="h4">
+	                                            <span class="lh-base">Custom AI Training</span>
+	                                            </span>
+
+                                                    <p class="eai-fs-2">Upload Scripts & Prompts for Personalized Support</p>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-feature-box">
+                                                    <h4 class="text-center">
+                                                        <i class="fa-solid fa-home fa-2x"></i>                                                    </h4>
+                                                    <span class="h4">
+	                                            <span class="lh-base">Smart Chat Files</span>
+	                                            </span>
+
+                                                    <p class="eai-fs-2">Upload Support FAQs, Guides & Ready Responses</p>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-feature-box">
+                                                    <h4 class="text-center">
+                                                        <i class="fa-solid fa-home fa-2x"></i>                                                    </h4>
+                                                    <span class="h4">
+	                                            <span class="lh-base">Brand It Your Way</span>
+	                                            </span>
+
+                                                    <p class="eai-fs-2">Custom Logos, Colors & Chat Themes!</p>
+                                                </div>
+                                            </div>
+                                                                            </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                            <div class="eai-feature-wrapper">
+                                <div class="box"></div>
+                                <figure class="eai-feature-image mb-0">
+                                    <img src="https://aihelpteam.com/app/uploads/media/Ai_Chatbot_for_website_and_whatsapp.jpg"
+                                         alt="" class="img-fluid">
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+                                    <!-- Work -->
+            <section class="eai-how-it-works-container"
+                     style="background-image: background: rgb(255,244,0);
+background: radial-gradient(circle, rgba(255,244,0,1) 65%, rgba(255,59,0,0.8547794117647058) 100%);" id="howitworks">
+                <div class="eai-how-it-works-section">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="content">
+                                    <h4>How it works</h4>
+                                    <h2>Step-by-Step Guide to Using Our AI Chatbot on Your Website</h2>
+                                    <p class="eai-fs-1">To use our AI customer care chatbot, you only need to follow these simple steps.
+</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row position-relative" data-aos="fade-up">
+                            <figure class="eai-how-it-works-left-image mb-0">
+                                <img src="https://aihelpteam.com/public/template/assets/images//howitworks-start.png" alt=""
+                                     class="img-fluid">
+                            </figure>
+                                                                <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                                        <div class="eai-how-it-works-content">
+                                            <div class="image">
+                                                <figure class="icon mb-0">
+                                                    <i class="fa-solid fa-user fa-5x"></i>                                                </figure>
+                                                <span class="number">1</span>
+                                            </div>
+                                            <h4>Sign Up and Subscribe to a Plan</h4>
+                                            <p class="eai-fs-2"><div style="text-align: left;">
+    <ul>
+        <li><strong>Step 1:</strong> First, create an account by entering basic information like your name, email, and password to set up secure access.</li>
+        <li><strong>Step 2:</strong> Choose a subscription plan that aligns with your business requirements. Review the different options carefully, as they offer various features and benefits tailored to different needs.</li>
+        <li><strong>Step 3:</strong> Finally, complete the payment process and your plan will be activated, unlocking full access to the platform's features.</li>
+    </ul>
+</div></p>
+                                                                                                <figure class="eai-how-it-works-centre-image mb-0">
+                                                        <img src="https://aihelpteam.com/public/template/assets/images//howitworks-middle-up.png" alt="" class="img-fluid">
+                                                    </figure>
+                                                                                        </div>
+                                    </div>
+                                                                        <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                                        <div class="eai-how-it-works-content">
+                                            <div class="image">
+                                                <figure class="icon mb-0">
+                                                    <i class="fa-solid fa-copy fa-5x"></i>                                                </figure>
+                                                <span class="number">2</span>
+                                            </div>
+                                            <h4>Configure Instructions for The AI</h4>
+                                            <p class="eai-fs-2"><div style="text-align: left;">
+   Use any of the below to prompt your chatbot:<br>
+        <strong>Chat Assistants:</strong> Use the default AI assistant to automatically respond to queries.<br>
+        <strong>Chat Files:</strong> Upload chat instructions in <b><i>.json</i></b> files format to guide your chatbot.<br>
+        <strong>Chat Links:</strong> Provide URLs to FAQ or resource pages for the chatbot to use.<br>
+        <strong>Chat Sitemaps:</strong> Upload a sitemap in xml to help the chatbot guide users through your website.
+  </div></p>
+                                                                                                <figure class="eai-how-it-works-centre-image mb-0">
+                                                        <img src="https://aihelpteam.com/public/template/assets/images//howitworks-middle-down.png" alt="" class="img-fluid">
+                                                    </figure>
+                                                                                        </div>
+                                    </div>
+                                                                        <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                                        <div class="eai-how-it-works-content">
+                                            <div class="image">
+                                                <figure class="icon mb-0">
+                                                    <i class="fa-solid fa-code fa-5x"></i>                                                </figure>
+                                                <span class="number">3</span>
+                                            </div>
+                                            <h4>Copy Chatbot Widget Code</h4>
+                                            <p class="eai-fs-2"><div style="text-align: left;">
+Select Widget and click add Widget<br>
+        <strong>Configure the appearance of your chat widget</strong> <i>Login - Widget - Add Widget</i><br>
+<strong>Select one of the AI instructions:</strong> Chat assistants, Trained model, Chat files, Chat links, Chat sitemaps.<br>
+        <strong>Copy the widget code.</strong> This is a small script (like HTML/JavaScript) that activates the chatbot on your site. Your widget code is found in the <i>Login - Widget - Default chat widget</i>
+  </div></p>
+                                                                                                <figure class="eai-how-it-works-centre-image mb-0">
+                                                        <img src="https://aihelpteam.com/public/template/assets/images//howitworks-middle-up.png" alt="" class="img-fluid">
+                                                    </figure>
+                                                                                        </div>
+                                    </div>
+                                                                        <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                                        <div class="eai-how-it-works-content">
+                                            <div class="image">
+                                                <figure class="icon mb-0">
+                                                    <i class="fa-solid fa-code fa-5x"></i>                                                </figure>
+                                                <span class="number">4</span>
+                                            </div>
+                                            <h4>Embed the Code on Your Website</h4>
+                                            <p class="eai-fs-2"><div style="text-align: left;">
+        <strong>Paste the widget code into your website’s HTML</strong> just before the </body> of your website and save.<br>
+        If you’re using platforms like<strong> WordPress, Shopify, or Wix,</strong> use their HTML editor or a custom widget plugin to add the code<br>
+        This step makes the chatbot live on your site, ready to interact with visitors.
+  </div></p>
+                                                                                                <figure class="eai-how-it-works-centre-image mb-0">
+                                                        <img src="https://aihelpteam.com/public/template/assets/images//howitworks-middle-down.png" alt="" class="img-fluid">
+                                                    </figure>
+                                                                                        </div>
+                                    </div>
+                                                                        <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                                        <div class="eai-how-it-works-content">
+                                            <div class="image">
+                                                <figure class="icon mb-0">
+                                                    <i class="fa-solid fa-tent-arrow-left-right fa-5x"></i>                                                </figure>
+                                                <span class="number">5</span>
+                                            </div>
+                                            <h4>Test and Refine</h4>
+                                            <p class="eai-fs-2"><div style="text-align: left;"> <strong>Test the chatbot</strong> to ensure it responds accurately and in line with customer expectations.<br> <strong>Make adjustments</strong> to the chat files, FAQ links, or sitemap if needed.<br> <strong>Update the branding</strong> to match your company’s colors, logos, and design.<br> </div></p>
+                                                                                                <figure class="eai-how-it-works-centre-image mb-0">
+                                                        <img src="https://aihelpteam.com/public/template/assets/images//howitworks-middle-up.png" alt="" class="img-fluid">
+                                                    </figure>
+                                                                                        </div>
+                                    </div>
+                                                                        <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                                        <div class="eai-how-it-works-content">
+                                            <div class="image">
+                                                <figure class="icon mb-0">
+                                                    <i class="fa-solid fa-magnifying-glass-chart fa-5x"></i>                                                </figure>
+                                                <span class="number">6</span>
+                                            </div>
+                                            <h4>Monitor and Update</h4>
+                                            <p class="eai-fs-2"><div style="text-align: left;"> <strong>Track customer interactions</strong> to see if the chatbot is resolving customer issues effectively.<br> Use the AIHelpTeam dashboard to <strong>analyze response rates, satisfaction levels, and missed questions</strong>.<br> <strong>Upload new FAQs, support documents, or training files</strong> as your business evolves to ensure your chatbot stays relevant and helpful.<br> </div></p>
+                                                                                    </div>
+                                    </div>
+                                                                <figure class="eai-how-it-works-right-image mb-0">
+                                <img src="https://aihelpteam.com/public/template/assets/images//howitworks-end.png" alt=""
+                                     class="img-fluid">
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </section>
+                                                                                                            <!-- Trust -->
+        <section class="eai-trust-container" style="background-image: linear-gradient(to bottom, #7979f2 -90%, #f6ffff 32%)" id="trust">
+            <div class="container">
+                <div class="row" data-aos="fade-up">
+                    <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                        <div class="eai-trust-wrapper">
+                            <div class="box"></div>
+                            <figure class="eai-trust-image mb-0">
+                                <img src="https://aihelpteam.com/app/uploads/media/sales_and_support_automation_with_chatbot.jpg"
+                                     alt="" class="img-fluid">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                        <div class="eai-trust-content">
+                            <h4>Enhance the growth of your business</h4>
+                            <h2>Turn visitors into buyers</h2>
+                            <p class="eai-fs-1"><iframe 
+    src="https://www.youtube.com/embed/Qe6nma-F3aY?rel=0&showinfo=0&iv_load_policy=3&modestbranding=1&autoplay=0" 
+    width="560" 
+    height="315" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+</iframe>
+</p>
+                            <ul class="list-unstyled mb-0">
+                                                                    <li class="eai-fs-2"><i
+                                                class="circle fa-duotone fa-check"></i>💬 Dedicated  AI Chatbot Assistants – Always ready to assist                                    </li>
+                                                                    <li class="eai-fs-2"><i
+                                                class="circle fa-duotone fa-check"></i>🌟No coding, just copy and paste.                                    </li>
+                                                                    <li class="eai-fs-2"><i
+                                                class="circle fa-duotone fa-check"></i>⚡ Instant replies—no more long wait times                                    </li>
+                                                                    <li class="eai-fs-2"><i
+                                                class="circle fa-duotone fa-check"></i>📈 Reduce cost of hiring customer care staff                                    </li>
+                                                                    <li class="eai-fs-2"><i
+                                                class="circle fa-duotone fa-check"></i>📈 Higher sales conversion rates turn your visitors into buyers                                    </li>
+                                                                    <li class="eai-fs-2"><i
+                                                class="circle fa-duotone fa-check"></i>🔄 Stronger Customer Retention – Keep customers coming back                                    </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+                                                                                                                    <!-- Applications -->
+        <section class="eai-application-container" style="background-image: linear-gradient(to bottom, #7979f2 -90%, #f6ffff 32%)"
+                 id="applications">
+            <div class="eai-application-section">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="content">
+                                <h4>EmbedAI Applications</h4>
+                                <h2>Integrate your chat code snippet with</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row" data-aos="fade-up">
+                        <div class="owl-carousel owl-theme">
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-wordpress fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Wordpress</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-weebly fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Weebly</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-godaddy fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>GoDaddy</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-drupal fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Drupal</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-shopify fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Shopify</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-squarespace fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Squarespace</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-wix fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Wix</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-zyro fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Zyro</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-blogger fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Blogger</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-hubspot fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>HubSpot</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-webflow fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Webflow</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-brands fa-joomla fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>Joomla</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="item">
+                                    <div class="eai-application-box">
+                                        <figure class="icon mb-0">
+                                            <i class="fa-solid fa-code fa-3x"></i>                                        </figure>
+                                        <div class="content-box">
+                                            <h4>HTML</h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+                                                                                <!-- Pricing -->
+        <section class="eai-pricing-container" style="background-image: linear-gradient(to bottom, #7979f2 -90%, #f6ffff 32%)"
+                 id="pricing">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="content">
+                            <h4>Pricing plans</h4>
+                            <h2>Choose your package</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row tab-vedio-five-main-wrapper">
+                    <div class="overflow-hidden mb-1">
+                        <ul class="nav nav-tabs nav-tabs-stretch mt-5 border border-primary rounded-5 py-1">
+                                                                <li class="w-sm-50 w-lg-auto nav-link">
+                                        <button class="nav-item w-100 w-lg-auto active" data-bs-toggle="tab"
+                                                data-bs-target="#monthly"><span>Monthly </span>
+                                        </button>
+                                    </li>
+                                                                    <li class="w-sm-50 w-lg-auto nav-link">
+                                        <button class="nav-item w-100 w-lg-auto " data-bs-toggle="tab"
+                                                data-bs-target="#yearly"><span>Yearly <span class="badge rounded-pill text-bg-danger">Upto 8% Off</span></span>
+                                        </button>
+                                    </li>
+                                                                    <li class="w-sm-50 w-lg-auto nav-link">
+                                        <button class="nav-item w-100 w-lg-auto " data-bs-toggle="tab"
+                                                data-bs-target="#custom"><span>Custom </span>
+                                        </button>
+                                    </li>
+                                                        </ul>
+                    </div>
+                    <div class="tab-content">
+                                                    <div class="tab-pane p-lg-3 fade show active" id="monthly" tabindex="0">
+                            <div class="row" data-aos="fade-up">
+                                                                            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Free Plan</h4>
+                                                    <span>$0.<small>00</small> 
+                                                    Per Month                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1,000                                                            Words                                                        </li>
+                                                        <li class="not_available eai-fs-1">
+                                                            <i class="circle fa-solid fa-xmark"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="not_available eai-fs-1"><i
+                                                                        class="circle fa-solid fa-xmark"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="not_available eai-fs-1"><i
+                                                                        class="circle fa-solid fa-xmark"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="not_available eai-fs-1"><i
+                                                                        class="circle fa-solid fa-xmark"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/6"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="6"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="monthly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Pro (Medium business)</h4>
+                                                    <span>$20.<small>00</small> 
+                                                    Per Month                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            40,000                                                            Words                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/4"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="4"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="monthly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Growth (Growing Business)</h4>
+                                                    <span>$45.<small>00</small> 
+                                                    Per Month                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            100,000                                                            Words                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/7"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="7"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="monthly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Enterprise (Large Business)</h4>
+                                                    <span>$80.<small>00</small> 
+                                                    Per Month                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            200,000                                                            Words                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/8"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="8"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="monthly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Ultimate (Corporate Solutions)</h4>
+                                                    <span>$150.<small>00</small> 
+                                                    Per Month                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            450,000                                                            Words                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/9"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="9"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="monthly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Basic - Startup</h4>
+                                                    <span>$0.<small>10</small> 
+                                                    Per Month                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20,000                                                            Words                                                        </li>
+                                                        <li class="not_available eai-fs-1">
+                                                            <i class="circle fa-solid fa-xmark"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="not_available eai-fs-1"><i
+                                                                        class="circle fa-solid fa-xmark"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/3"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="3"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="monthly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                        </div>
+                            </div>
+                                                    <div class="tab-pane p-lg-3 fade " id="yearly" tabindex="0">
+                            <div class="row" data-aos="fade-up">
+                                                                            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Pro (Medium business)</h4>
+                                                    <span>$220.<small>00</small> 
+                                                    Per Year                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            40,000                                                            Words                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/4"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="4"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="yearly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Growth (Growing Business)</h4>
+                                                    <span>$495.<small>00</small> 
+                                                    Per Year                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            5                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            100,000                                                            Words                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/7"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="7"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="yearly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Enterprise (Large Business)</h4>
+                                                    <span>$880.<small>00</small> 
+                                                    Per Year                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            10                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            200,000                                                            Words                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/8"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="8"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="yearly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Ultimate (Corporate Solutions)</h4>
+                                                    <span>$1,650.<small>00</small> 
+                                                    Per Year                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            450,000                                                            Words                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/9"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="9"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="yearly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                                                <div class="eai-pricing-content">
+                                                    <h4>Basic - Startup</h4>
+                                                    <span>$110.<small>00</small> 
+                                                    Per Year                                                    </span>
+                                                    <ul class="list-unstyled">
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1 Chat assistants                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Trained models                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Chat files                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            2                                                            Chat links                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            1                                                            Chat sitemaps                                                        </li>
+                                                        <li class="eai-fs-1"><i class="circle fa-duotone fa-check"></i>
+                                                            20,000                                                            Words                                                        </li>
+                                                        <li class="not_available eai-fs-1">
+                                                            <i class="circle fa-solid fa-xmark"></i>
+                                                            Accept custom branding                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept whatsapp business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept instagram business ai chat                                                        </li>
+                                                        <li class="eai-fs-1">
+                                                            <i class="circle fa-duotone fa-check"></i>
+                                                            Accept facebook business ai chat                                                        </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Assistants - AI Assistant for interactions                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Trained Models - GPT4, GPT3.5 Turbo                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Files - Upload text Instructions files for the chatbot                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Links - links to FAQs or resources.                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Chat Sitemaps - Sitemap for your site navigation in xml format                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Words - No of words allowed per package to process monthly                                                            </li>
+                                                                                                                                                                                <li class="not_available eai-fs-1"><i
+                                                                        class="circle fa-solid fa-xmark"></i>Custom Branding - Your brand logo on chat widget                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Whatsapp business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Instagram business ai chat                                                            </li>
+                                                                                                                                                                                <li class="eai-fs-1"><i
+                                                                        class="circle fa-duotone fa-check"></i>Facebook business ai chat                                                            </li>
+                                                                                                            </ul>
+                                                    <form action="https://aihelpteam.com/packages/choose/3"
+                                                        method="post" autocomplete="off" enctype="multipart/form-data">
+                                                        <div class="form-group mb-3">
+                                                            <button class="btn w-100 eai-pricing-subscribe-button text-decoration-none"
+                                                                    type="submit">
+                                                                <input type="hidden" value="3"
+                                                                    class="form-control" name="package_id">
+                                                                <input type="hidden" value="yearly"
+                                                                    class="form-control" name="package_group">
+                                                                Subscribe                                                            </button>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                                                        </div>
+                            </div>
+                                                    <div class="tab-pane p-lg-3 fade " id="custom" tabindex="0">
+                            <div class="row" data-aos="fade-up">
+                                                                </div>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+        </section>
+                                                                                                <!-- Blog -->
+        <section class="eai-blog-container" style="background-image: linear-gradient(to bottom, #7979f2 -90%, #f6ffff 32%)" id="blog">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="content">
+                            <h4>Blog</h4>
+                            <h2>Our latest news and articles</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" data-aos="fade-up">
+                                            <div class="col-lg-4 col-md-6 col-sm-6 col-12 order-lg-1 order-1">
+                            <div class="eai-eai-blog-box-content">
+                                <div class="eai-blog-upper-portion">
+                                    <figure class="mb-0"><img
+                                                src="https://aihelpteam.com/app/uploads/media/WhatsApp_Business_API_Setup_and_App_Configuration.png"
+                                                alt=""></figure>
+                                </div>
+                                <div class="eai-blog-lower-portion-wrapper">
+                                    <span class="eai-fs-3">25 January 2025 9:50 am</span>
+                                    <span class="dash">-</span>
+                                    <span class="eai-fs-3">No Comments</span>
+                                    <h4 class="heading"><a class="link-primary"
+                                                           href="https://aihelpteam.com/blog/whatsapp-business-api-setup-and-app-configuration">How to Integrate WhatsApp Meta API with AI Chatbot – AIHelpTeam.com</a>
+                                    </h4>
+                                    <p class="text mb-0 eai-fs-2">Integrating&nbsp;WhatsApp Meta API&nbsp;with an AI chatbot can help busines...</p>
+                                </div>
+                            </div>
+                        </div>
+                                            <div class="col-lg-4 col-md-6 col-sm-6 col-12 order-lg-1 order-1">
+                            <div class="eai-eai-blog-box-content">
+                                <div class="eai-blog-upper-portion">
+                                    <figure class="mb-0"><img
+                                                src="https://aihelpteam.com/app/uploads/media/AI_HelpTeam_Chatbot.jpg"
+                                                alt=""></figure>
+                                </div>
+                                <div class="eai-blog-lower-portion-wrapper">
+                                    <span class="eai-fs-3">23 January 2025 5:27 pm</span>
+                                    <span class="dash">-</span>
+                                    <span class="eai-fs-3">No Comments</span>
+                                    <h4 class="heading"><a class="link-primary"
+                                                           href="https://aihelpteam.com/blog/fine-tune-ai-chatbot-a-comprehensive-guide">Fine-Tune AI Chatbot: A Comprehensive Guide</a>
+                                    </h4>
+                                    <p class="text mb-0 eai-fs-2">Fine-Tune AI Chatbot: A Comprehensive Guide:
+Artificial intelligence (AI) ...</p>
+                                </div>
+                            </div>
+                        </div>
+                                            <div class="col-lg-4 col-md-6 col-sm-6 col-12 order-lg-1 order-1">
+                            <div class="eai-eai-blog-box-content">
+                                <div class="eai-blog-upper-portion">
+                                    <figure class="mb-0"><img
+                                                src="https://aihelpteam.com/app/uploads/media/Convert-TXT-File-to-JSON.png"
+                                                alt=""></figure>
+                                </div>
+                                <div class="eai-blog-lower-portion-wrapper">
+                                    <span class="eai-fs-3">23 January 2025 5:18 pm</span>
+                                    <span class="dash">-</span>
+                                    <span class="eai-fs-3">No Comments</span>
+                                    <h4 class="heading"><a class="link-primary"
+                                                           href="https://aihelpteam.com/blog/steps-to-convert-txt-to-json-for-ai-chatbot">Steps to Convert TXT to JSON for AI Chatbot</a>
+                                    </h4>
+                                    <p class="text mb-0 eai-fs-2">
+
+
+
+
+
+
+
+
+
+
+
+
+
+Using an online tool like Vertopal to convert p...</p>
+                                </div>
+                            </div>
+                        </div>
+                                    </div>
+                <div class="button">
+                    <a class="view-more" href="https://aihelpteam.com/blog">All posts</a>
+                </div>
+            </div>
+        </section>
+                                                                            
+<script type="text/javascript">
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src="https://aihelpteam.com/embedded/js/jo9d1v96/eais6q85vere1";
+s1.charset="UTF-8";
+s1.setAttribute("crossorigin","*");
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+
+<style>
+    .testimonials-header {
+        background-color: #007bff; /* Blue background */
+        color: white; /* White text */
+        text-align: center; /* Center the text */
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    .testimonials-header h1 {
+        font-family: 'Squada One', cursive; /* Artistic font */
+        font-size: 40px; /* Larger font size for the heading */
+        margin: 0;
+    }
+
+    .testimonials-header p {
+        font-family: 'Arial', sans-serif; /* Simple font for the caption */
+        font-size: 18px; /* Adjusted font size */
+        margin-top: 10px;
+    }
+</style>
+
+<div class="testimonials-header">
+    <h1>What Our Customers Are Saying</h1>
+    <p>Explore how AIHelpTeam is transforming customer support with seamless and efficient service.</p>
+</div>
+
+
+<section class="image-grid-section">
+    <div class="image-grid">
+        <img src="/app/uploads/media/24_7_Assistance_at_My_Fingertips.png" alt="Customer testimonial praising AIHelpTeam's chatbot for providing efficient and quick support" style="width: 100%; height: auto; border-radius: 5px;">
+        <img src="/app/uploads/media/AIHelpTeam_Chatbot_Exceeded_Expectations.png" alt="User shares their seamless experience with AIHelpTeam's responsive and helpful chatbot." style="width: 100%; height: auto; border-radius: 5px;">
+        <img src="/app/uploads/media/AIHelpTeam_Solved_My_Issue_Instantly.png" alt="A customer highlights the round-the-clock availability of AIHelpTeam's customer support chatbot." style="width: 100%; height: auto; border-radius: 5px;">
+        <img src="/app/uploads/media/Never_Wait_for_Support_Again.png" alt="A satisfied user expresses how AIHelpTeam's chatbot instantly resolved their query." style="width: 100%; height: auto; border-radius: 5px;">
+        <img src="/app/uploads/media/Reliable_Support_Anytime_Anywhere.png" alt="Testimonial from a customer appreciating the user-friendly interface and outstanding service of AIHelpTeam." style="width: 100%; height: auto; border-radius: 5px;">
+        <img src="/app/uploads/media/Efficient_and_Quick_Support.png" alt="Customer testimonial on the reliability of AIHelpTeam’s chatbot, offering support at any time and place" style="width: 100%; height: auto; border-radius: 5px;">
+        <img src="/app/uploads/media/Seamless_Experience_with_AIHelpTeam.png" alt="A customer praises the simplicity and effectiveness of AIHelpTeam's chatbot for resolving their issues." style="width: 100%; height: auto; border-radius: 5px;">
+        <img src="/app/uploads/media/User_Friendly_Chatbot_with_Outstanding_Service.png" alt="Customer testimonial on how AIHelpTeam’s chatbot offers fast solutions to every problem." style="width: 100%; height: auto; border-radius: 5px;">
+        </div>
+</section>
+
+<style>
+    .image-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    @media (max-width: 600px) {
+        .image-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just Bought Popup</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .popup {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background-color: #f8f9fa;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.3s ease-in-out;
+            width: 300px;
+        }
+        .popup-header {
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 5px;
+        }
+        .popup-content .name {
+            font-weight: bold;
+            color: #333;
+        }
+        .popup-content .details {
+            font-size: 0.9em;
+            color: #555;
+        }
+    </style>
+
+    <div class="popup" id="popup">
+        <div class="popup-header">Just Installed</div>
+        <div class="popup-content">
+            <div class="name" id="popupName">John Williams</div>
+            <div class="details" id="popupDetails">from "Acme Corp" in Canada</div>
+        </div>
+    </div>
+
+    <script>
+        const names = [
+            "John Williams", "Jane Smith", "Emily Brown", "Michael Lee", "Chris Taylor",
+            "Olivia Johnson", "James Davis", "Sophia Wilson", "David Garcia", "Mia Martinez",
+            "Daniel Rodriguez", "Charlotte Hernandez", "Matthew White", "Amelia Perez", "Elijah King",
+            "Isabella Carter", "Lucas Thompson", "Evelyn Scott", "Benjamin Rivera", "Ava Torres",
+            "Alexander Green", "Grace Murphy", "William Hall", "Emma Clark", "Sebastian Adams",
+            "Madison Baker", "Henry Mitchell", "Harper Collins", "Jack Edwards", "Victoria Turner",
+            "Liam Morgan", "Ella Cooper", "Jacob Moore", "Chloe Ramirez", "Ethan Ward",
+            "Abigail Young", "Logan Flores", "Sofia Cook", "Mason Bell", "Scarlett Powell",
+            "Caleb Wright", "Lily Howard", "Jayden Hughes", "Zoey Griffin", "Carter Bryant",
+            "Aria Wood", "Gabriel Butler", "Lillian Morris", "Aiden Sanders", "Hannah Russell"
+        ];
+
+        const companies = [
+            "Acme Corp", "Tech Innovators", "Green Valley Farms", "Skyline Builders", "Quantum Labs",
+            "Pixel Studios", "Vanguard Enterprises", "Harmony Wellness", "Bright Future Co.", "NextGen Tech",
+            "Solar Solutions", "Urban Trends", "Blue Horizon", "Summit Marketing", "Nova Systems",
+            "Infinity Group", "Pioneer Tech", "Swift Logistics", "Elite Homes", "Golden Harvest",
+            "Dynamic Ventures", "Visionary Minds", "EcoEarth", "Peak Performance", "Pure Bliss Inc.",
+            "Epic Creations", "Alpha Traders", "Starlight Productions", "Core Dynamics", "Fusion Solutions",
+            "Titan Industries", "Momentum Partners", "Aspire Digital", "Prime Networks", "Bright Ideas",
+            "Crystal Clear", "Level Up Designs", "Trailblazer Co.", "Innovation Hub", "Harmony Homes",
+            "Prestige Enterprises", "Legacy Tech", "Ace Creatives", "Bold Concepts", "Clarity Works",
+            "Noble Ventures", "Rising Stars", "Empower Innovations", "ProActive Systems", "Dynamic Solutions"
+        ];
+
+        const countries = [
+            "USA", "Canada", "Australia", "United Kingdom", "Germany", "France", "India", "Japan", 
+            "South Korea", "China", "Brazil", "South Africa", "Italy", "Spain", "Netherlands", 
+            "Sweden", "Norway", "Mexico", "Russia", "Argentina", "New Zealand", "Singapore", 
+            "Thailand", "Malaysia", "Indonesia", "Philippines", "Vietnam", "Saudi Arabia", 
+            "Turkey", "Egypt", "Nigeria", "Kenya", "Ghana", "Poland", "Switzerland", "Ireland", 
+            "Belgium", "Austria", "Denmark", "Finland", "Greece", "Portugal", "Czech Republic", 
+            "Hungary", "Romania", "Colombia", "Chile", "Peru", "Venezuela", "Bangladesh"
+        ];
+
+        function showPopup() {
+            const popup = document.getElementById("popup");
+            const randomName = names[Math.floor(Math.random() * names.length)];
+            const randomCompany = companies[Math.floor(Math.random() * companies.length)];
+            const randomCountry = countries[Math.floor(Math.random() * countries.length)];
+
+            document.getElementById("popupName").innerText = randomName;
+            document.getElementById("popupDetails").innerText = `from "${randomCompany}" in ${randomCountry}`;
+
+            popup.style.opacity = 1;
+            popup.style.transform = "translateY(0)";
+
+            setTimeout(() => {
+                popup.style.opacity = 0;
+                popup.style.transform = "translateY(20px)";
+            }, 6000); // Popup disappears after 5 seconds
+        }
+
+        // Show the popup every 10 seconds
+        setInterval(showPopup, 17000);
+    </script>
+
+
+    <!-- Footer -->
+    <div class="eai-footer-portion">
+        <div class="upper-portion">
+            <div class="container">
+                <div class="eai-contact-portion" style="background-image: url(https://aihelpteam.com/app/uploads/media/footer-block_0.jpg)">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-5 col-sm-5 col-12">
+                        </div>
+                        <div class="col-lg-8 col-md-7 col-sm-7 col-12">
+                            <div class="content">
+                                <h2>Start your free trial now!</h2>
+                                <a class="discover"
+                                   href="https://aihelpteam.com/#pricing">Start your free trial</a>
+                            </div>
+                            <ul class="content list-group list-group-horizontal mt-3">
+                                                                    <li>
+                                        <i class="fa-solid fa-check-circle text-white lh-base pe-1"></i> <span
+                                                class="text-white lh-base pe-1">No credit card required</span>
+                                    </li>
+                                                                    <li>
+                                        <i class="fa-solid fa-check-circle text-white lh-base pe-1"></i> <span
+                                                class="text-white lh-base pe-1">Cancel anytime</span>
+                                    </li>
+                                                                    <li>
+                                        <i class="fa-solid fa-check-circle text-white lh-base pe-1"></i> <span
+                                                class="text-white lh-base pe-1">Unlimited chatbots</span>
+                                    </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="eai-footer-section">
+            <div class="container">
+                <div class="eai-middle-portion">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-5 col-sm-6 col-12">
+                            <a href="https://aihelpteam.com">
+                                <figure class="eai-footer-logo">
+                                    <img src="https://aihelpteam.com/app/uploads/media/Aihelpteam_logo.png"
+                                         alt="AI ChatBot Help Team"
+                                         class="img-fluid">
+                                </figure>
+                            </a>
+                            <p class="eai-fs-2 eai-footer-text">Improve your
+customer care 
+with our AI chatbot.
+Never keep your customers waiting—our 24/7 AI chatbot delivers fast, reliable support for less, in multiple languages, with well-trained models!</p>
+                            <ul class="list-unstyled mb-0 eai-social-icons">
+                                                            </ul>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-sm-12 col-12 d-md-block d-none">
+                            <div class="links">
+                                <ul class="list-unstyled mb-0">
+                                                                                                                                                                                                                                                                                <li><i class="fa-solid fa-circle"></i><a
+                                                        href="https://aihelpteam.com/terms-and-conditions-for-aihelpteamcom"
+                                                        class=" eai-fs-2 text text-decoration-none">Terms and Conditions</a>
+                                            </li>
+                                                                                                                                                                <li><i class="fa-solid fa-circle"></i><a
+                                                        href="https://aihelpteam.com/privacy-policy"
+                                                        class=" eai-fs-2 text text-decoration-none">Privacy Policy</a>
+                                            </li>
+                                                                                                            </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6 col-12 d-sm-block">
+                            <div class="icon">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="text">
+                                        <i class="fa fa-phone fa-icon eai-footer-location"></i>
+                                        <a href="tel:."
+                                           class="mb-0 text text-decoration-none eai-fs-2">.</a>
+                                    </li>
+                                    <li class="text">
+                                        <i class="fa fa-envelope fa-icon eai-footer-location"></i>
+                                        <a href="mailto:info@aihelpteam.com"
+                                           class="mb-0 text text-decoration-none eai-fs-2">info@aihelpteam.com</a>
+                                    </li>
+                                    <li class="text">
+                                        <i class="fa-solid fa-location-dot eai-footer-location"></i>
+                                        <p class="text1 eai-fs-2">.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-2 col-sm-12 col-12 d-lg-block">
+                            <div class="eai-email-form">
+                                <div id="messages"></div>
+                                <form action="javascript:void(0)" method="post" id="subscribe_form"
+                                      enctype="multipart/form-data">
+                                    <div class="form-group position-relative">
+                                        <input type="text" class="form_style"
+                                               placeholder="Enter your email address"
+                                               name="subscriber_email">
+                                        <button type="submit" name="subscribe"
+                                                id="subscribe"><i class="send fa-sharp fa-solid fa-paper-plane"></i>
+                                        </button>
+                                    </div>
+                                    Subscribe to our newsletter for offers and promotions                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="eai-copyright">
+                    <div class="row">
+                        <div class="col-12">
+                            <p class="mb-0 eai-fs-2">
+                                &copy; 2025 AI ChatBot Help Team</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<div class="js">
+    <div id="preloader"></div>
+</div>
+
+<script src="https://aihelpteam.com/template/vendor/jquery/jquery.min.js"></script>
+<script src="https://aihelpteam.com/template/vendor/bootstrap/js/bootstrap.min.js"></script>
+<script src="https://aihelpteam.com/template/assets/themes/embedai/assets/js/owl.carousel.js"></script>
+<script src="https://aihelpteam.com/template/assets/themes/embedai/assets/js/animation.js"></script>
+<script src="https://aihelpteam.com/template/assets/themes/embedai/assets/js/custom.js"></script>
+</body>
+</html>
+<script>
+    $(document).ready(function () {
+        $("#subscribe").click(function (e) {
+            e.preventDefault(); // It will Prevent Default action of the form
+            /* Storing email in the javascript variable for validation */
+            var email = $("input[name=subscriber_email]").val();
+            if (email == "") {
+                $("#messages").html('<p style="color:red;">Please enter email address</p>');
+
+                setTimeout(function () {
+                    $("#messages").html("");
+                }, 1000); // After 1 second / 1000 milliseconds the message will be disappear
+            } else {
+
+                /* Submit form data using ajax Starts Here*/
+
+                $.ajax({
+                    url: "https://aihelpteam.com/subscribers/add",
+                    method: "post",
+                    data: $("#subscribe_form").serialize(),
+                    /* Displaying Loading Symbol during the request is processing */
+                    beforeSend: function () {
+                        $("#messages").html(
+                            '<br><span class="spinner-border"></span>'
+                        );
+                    },
+
+                    success: function (Response) {
+                        $("#messages").html(Response);
+                        $("#subscribe_form")[0].reset(); // It will reset the form
+
+                        setTimeout(function () {
+                            $("#messages").html("");
+                        }, 20000); // after 2 seconds the response will be disappear
+                    }
+                });
+                /* Submit form data using ajax Ends Here*/
+            }
+        });
+    });
+</script>

@@ -1,0 +1,1 @@
+{"status":"success","alert":"success","thread_id":"thread_4v5IiWIfzBd5aG3YMR1WnViW","assistant_file_id":null,"message":"Hello good afternoon","data":{"user_id":"3","chat_id":"2234","thread_id":"thread_4v5IiWIfzBd5aG3YMR1WnViW","assistant_id":"asst_itHUpkLUmjWI1tOGH9GN6Nk2","assistant_file_id":null,"message":"Hello good afternoon"}}

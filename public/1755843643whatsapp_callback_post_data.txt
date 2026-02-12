@@ -1,0 +1,7 @@
+Array
+(
+    [client_id] => 1755467645186755
+    [redirect_uri] => https://aihelpteam.com/whatsapps/whatsapp_callback/
+    [client_secret] => e51b1b67cec9ae2a37438543b031fe8a
+    [code] => AQAIccdqqEGYc5QrGJ0AYBkx4N_uQNXUgh9x3v093aCbXVcEBWm7GTS0akgQj7lXfeEUuzjz6tDtRbT7GbkwC0__POz3p7YT5z4tMcRBWGmSmBjc4U55sl31G4TK5m10sQZmu6a2sPtjAZxiD2onqrJk2WfcYREGDZPEKUVq3c95QRVh6JTS1KvIBt2Zb_iui38Zd9R4n5jH5QOZVwUYuKxKoiBLf_p0Z7gqi9LwNIQ3LLaeftsnODHWLZib52Y2oZ2MsIqYcM6BAzCcNBKEA4raLvhEB4x7v-x1nqvrJLprg4YHzXqjho43FhXTcS1g8WYU0NgVfACFgUFfTncG_MFcFqKBWbTpG0zLnKjf7HYnujxgMabQ_CblJ4LA9fDVgQo
+)

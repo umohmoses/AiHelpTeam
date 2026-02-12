@@ -1,0 +1,8 @@
+Array
+(
+    [messages] => Array
+        (
+            [0] => Good afternoon! How can I assist you today?
+        )
+
+)

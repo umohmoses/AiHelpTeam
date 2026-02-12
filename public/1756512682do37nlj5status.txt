@@ -1,0 +1,1 @@
+{"entry": [{"id": "575197200077846", "time": 1756512682, "changes": [{"value": {"event": "PARTNER_ADDED", "waba_info": {"waba_id": "1177621701080699", "owner_business_id": "543742195015802"}}, "field": "account_update"}]}], "object": "whatsapp_business_account"}

@@ -1,0 +1,22 @@
+Array
+(
+    [instructions] => No instructions
+    [tools] => Array
+        (
+        )
+
+    [tool_resources] => Array
+        (
+            [file_search] => Array
+                (
+                    [vector_store_ids] => Array
+                        (
+                            [0] => vs_69369b3adf748191b6722e0582269797
+                        )
+
+                )
+
+        )
+
+    [model] => gpt-4o
+)

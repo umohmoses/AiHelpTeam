@@ -1,0 +1,4 @@
+3|user|3||login_successful|2025-08-22 07:36:11
+3|user|3||login_successful|2025-08-22 09:29:02
+3|user|3||login_successful|2025-08-22 12:12:42
+9|user|9||login_successful|2025-08-22 13:04:56

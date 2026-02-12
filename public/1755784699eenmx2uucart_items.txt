@@ -1,0 +1,15 @@
+Array
+(
+    [0] => Array
+        (
+            [id] => 10
+            [item] => Dashboard Camera
+            [item_no] => 9402
+            [quantity] => 1
+            [unit_cost] => 100.00
+            [total_cost] => 100.00
+            [price] => 100.00
+            [name] => Dashboard Camera
+        )
+
+)

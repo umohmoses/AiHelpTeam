@@ -1,0 +1,8 @@
+1354|user|1354||login_successful|2025-08-26 11:55:07
+1354|user|1354||login_successful|2025-08-26 12:04:32
+1|user|1||login_successful|2025-08-26 20:38:28
+1|user|1||homepage_settings_updated|2025-08-26 20:41:56
+1|user|1||homepage_settings_updated|2025-08-26 20:44:12
+1|user|1||homepage_settings_updated|2025-08-26 20:45:30
+3|user|3||login_successful|2025-08-26 22:26:27
+8|user|8||login_successful|2025-08-26 23:22:02

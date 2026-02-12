@@ -1,0 +1,16 @@
+stdClass Object
+(
+    [ccart_id] => 14
+    [ccart_no] => 9012
+    [ccart_added_by] => 2348140970926
+    [source] => 
+    [source_id] => 
+    [firstname] => 
+    [lastname] => 
+    [phone] => 
+    [email] => 
+    [address] => 
+    [cpayment_link_uid] => m9hlsv5qy74gc0c
+    [ccart_status_id] => 
+    [ccart_date_added] => 2025-08-21 11:29:45
+)

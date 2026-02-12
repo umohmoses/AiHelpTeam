@@ -1,0 +1,10 @@
+Array
+(
+    [messaging_product] => whatsapp
+    [to] => 2348140970926
+    [text] => Array
+        (
+            [body] => Thanks! Now enter your *last name*:
+        )
+
+)

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+	<head>
+		<!-- Meta Data -->
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+        <meta name="robots" content="index, follow">	   
+        <meta name="revisit-after" content="7 days">	   
+        <meta name="distribution" content="web">	
+		
+		
+        <!-- CSRF Token -->
+        <meta name="csrf-token" content="v7U4PyddlI5LGOxpgPeOocR447cJLoAwq16V6kAc">
+
+		<!--Favicon -->
+<link rel="icon" href="/themes/default/img/brand/favicon.ico" type="image/x-icon"/>
+
+<!-- Animate -->
+<link href="/themes/default/css/animated.css" rel="stylesheet" />
+
+<!-- Bootstrap 5 -->
+<link href="https://mywordai.com/plugins/bootstrap-5.0.2/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link href="/themes/default/css/icons.css" rel="stylesheet" />
+
+<!-- Toastr -->
+<link href="https://mywordai.com/plugins/toastr/toastr.min.css" rel="stylesheet" />
+
+
+
+<!--Custom User CSS File -->
+    
+
+
+
+	
+		
+		<!-- All Styles -->
+		<link rel="preload" as="style" href="https://mywordai.com/build/assets/frontend-Dj_Rihwi.css" /><link rel="stylesheet" href="https://mywordai.com/build/assets/frontend-Dj_Rihwi.css" />
+		<!--Google AdSense-->
+		
+
+		<!--Custom Header JS Code-->
+								
+<script type="text/javascript" class="flasher-js">(function() {    var rootScript = 'https://cdn.jsdelivr.net/npm/@flasher/flasher@1.3.1/dist/flasher.min.js';    var FLASHER_FLASH_BAG_PLACE_HOLDER = {};    var options = mergeOptions([], FLASHER_FLASH_BAG_PLACE_HOLDER);    function mergeOptions(first, second) {        return {            context: merge(first.context || {}, second.context || {}),            envelopes: merge(first.envelopes || [], second.envelopes || []),            options: merge(first.options || {}, second.options || {}),            scripts: merge(first.scripts || [], second.scripts || []),            styles: merge(first.styles || [], second.styles || []),        };    }    function merge(first, second) {        if (Array.isArray(first) && Array.isArray(second)) {            return first.concat(second).filter(function(item, index, array) {                return array.indexOf(item) === index;            });        }        return Object.assign({}, first, second);    }    function renderOptions(options) {        if(!window.hasOwnProperty('flasher')) {            console.error('Flasher is not loaded');            return;        }        requestAnimationFrame(function () {            window.flasher.render(options);        });    }    function render(options) {        if ('loading' !== document.readyState) {            renderOptions(options);            return;        }        document.addEventListener('DOMContentLoaded', function() {            renderOptions(options);        });    }    if (1 === document.querySelectorAll('script.flasher-js').length) {        document.addEventListener('flasher:render', function (event) {            render(event.detail);        });    }    if (window.hasOwnProperty('flasher') || !rootScript || document.querySelector('script[src="' + rootScript + '"]')) {        render(options);    } else {        var tag = document.createElement('script');        tag.setAttribute('src', rootScript);        tag.setAttribute('type', 'text/javascript');        tag.onload = function () {            render(options);        };        document.head.appendChild(tag);    }})();</script>
+</head>
+
+	<body class="app sidebar-mini frontend-body blue-background">
+
+		
+									
+				<div class="page">
+					<div class="page-main">
+						<section id="main">					
+							<div class="relative flex items-top justify-center min-h-screen">				
+								<div class="container-fluid fixed-top pl-0 pr-0" id="navbar-container">
+									
+									    <div class="row no-gutters">
+    <nav class="navbar navbar-expand-lg navbar-light w-100 page-navbar" id="navbar-responsive">
+        <a class="navbar-brand" href="https://mywordai.com"><img id="brand-img"  src="/themes/default/img/brand/logo.png" alt=""></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse section-links" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link scroll active" data="#main" href="https://mywordai.com">Home <span class="sr-only">(current)</span></a>
+                </li>	
+                	
+                							
+                	
+                	
+                                                    									
+            </ul>    
+                        <div id="login-buttons" class="pr-4">
+                <div class="dropdown header-languages" id="frontend-local">
+                    <a class="icon" data-bs-toggle="dropdown">
+                        <span class="header-icon fa-solid fa-globe mr-4 fs-15"></span>
+                    </a>
+                    <div class="dropdown-menu animated">
+                        <div class="local-menu">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <a href="https://mywordai.com/en/contact" class="dropdown-item d-flex pl-4" hreflang="en">
+                                        <div>
+                                            <span class="font-weight-normal fs-12">English</span> <span class="fs-10 text-muted">en</span>
+                                        </div>
+                                    </a>   
+                                                                                                                                                                                                                                                                                                                                                                                <a href="https://mywordai.com/es/contact" class="dropdown-item d-flex pl-4" hreflang="es">
+                                        <div>
+                                            <span class="font-weight-normal fs-12">Español</span> <span class="fs-10 text-muted">es</span>
+                                        </div>
+                                    </a>   
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
+                    </div>
+                </div>
+
+                                    <a href="https://mywordai.com/login" class="" id="login-button">Sign In</a>
+
+                                                                        <a href="https://mywordai.com/register" class="ml-2 action-button register-button pl-5 pr-5">Sign Up</a>
+                                                                        </div>
+                        
+        </div>
+    </nav>
+</div>				
+								</div>				
+							</div>  
+						</section>
+
+		
+						<div class="main-content">
+							<div class="side-app frontend-background">
+
+								
+    <div class="container-fluid secondary-background">
+        <div class="row text-center">
+            <div class="col-md-12">
+                <div class="section-title">
+                    <!-- SECTION TITLE -->
+                    <div class="text-center mb-9 mt-9 pt-8" id="contact-row">
+                        <span class="fs-10"><a class="" href="https://mywordai.com">Home</a> / <span class="text-muted">Contact Us</span></span>
+                        <h1 class="fs-30 mt-2 mb-2 font-weight-bold text-center">Contact Us</h1>
+                        <p class="fs-12 text-center text-muted mb-5"><span>We are always here right by your side</p>
+
+                    </div> <!-- END SECTION TITLE -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION - CONTACT US
+    ========================================================-->
+    <section id="contact-wrapper">
+        <div class="container">
+
+            <div class="row justify-content-md-center">
+                <div class="col-sm-12 mb-5">
+                    <div>
+                        <div class="pt-7 p-0">					
+                            <div class="row text-center">
+                                <div class="col-lg-4 col-sm-12">
+                                    <div class="contact-info-box">
+                                        <div class="contact-icon">
+                                            <i class="fa-solid fa-location-dot mb-4 fs-25 text-primary"></i>
+                                        </div>
+                                        <div class="contact-title">
+                                            <h6>Our Location</h6>
+                                            <p>Visit us at our local office. We would love to get to know in person.</p>
+                                        </div>
+                                        <div class="contact-info">
+                                            <p class="text-muted mb-0 fs-12">15 ibiam Street, Uyo, Akwa Ibom State, Nigeria</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-sm-12">
+                                    <div class="contact-info-box">
+                                        <div class="contact-icon">
+                                            <i class="fa-solid fa-envelope mb-4 fs-25 text-primary"></i>
+                                        </div>
+                                        <div class="contact-title">
+                                            <h6>Email Us</h6>
+                                            <p>Drop us an email and you will receive a reply within a short time.</p>
+                                        </div>
+                                        <div class="contact-info">
+                                            <a class="text-muted fs-12" href="mailto:info@mywordai.com" rel="nofollow">info@mywordai.com</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-sm-12">
+                                    <div class="contact-info-box">
+                                        <div class="contact-icon">
+                                            <i class="fa-solid fa-phone-volume mb-4 fs-25 text-primary"></i>
+                                        </div>
+                                        <div class="contact-title">
+                                            <h6>Call Us</h6>
+                                            <p>Give us a call. Our Experts are ready to talk to you.</p>
+                                        </div>
+                                        <div class="contact-info">
+                                            <a class="text-muted fs-12" href="tel:+2348140970926" rel="nofollow">+2348140970926</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>                       
+                </div>      
+            </div>     
+            
+            <div class="row mt-9">                
+                        
+                <div class="col-md-6 col-sm-12" data-aos="fade-left" data-aos-delay="300" data-aos-once="true" data-aos-duration="700">
+                    <img class="w-70" src="/themes/default/img/files/about.svg" alt="">
+                </div>
+
+                <div class="col-md-6 col-sm-12" data-aos="fade-right" data-aos-delay="300" data-aos-once="true" data-aos-duration="700">
+                    <form id="" action="https://mywordai.com/contact" method="POST" enctype="multipart/form-data">
+                        <input type="hidden" name="_token" value="v7U4PyddlI5LGOxpgPeOocR447cJLoAwq16V6kAc">
+                        <h6 class="fs-16 font-weight-extra-bold">Get in Touch with Us</h6>
+                        <p class="fs-14 text-muted">Reach out to us at any time and we will be happy to assist you</p>
+                        <div class="row justify-content-md-center">
+                            <div class="col-md-6 col-sm-12">
+                                <div class="input-box mb-4">                             
+                                    <input id="name" type="name" class="form-control " name="name" value="" autocomplete="off" placeholder="First Name" required>
+                                                                
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-sm-12">
+                                <div class="input-box mb-4">                             
+                                    <input id="lastname" type="text" class="form-control " name="lastname" value="" autocomplete="off" placeholder="Last Name" required>
+                                                                
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row justify-content-md-center">
+                            <div class="col-md-6 col-sm-12">
+                                <div class="input-box mb-4">                             
+                                    <input id="email" type="email" class="form-control " name="email" value="" autocomplete="off"  placeholder="Email Address" required>
+                                                                
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-sm-12">
+                                <div class="input-box mb-4">                             
+                                    <input id="phone" type="text" class="form-control " name="phone" value="" autocomplete="off"  placeholder="Phone Number" required>
+                                                                
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row justify-content-md-center">
+                            <div class="col-md-12 col-sm-12">
+                                <div class="input-box">							
+                                    <textarea class="form-control " name="message" rows="10" required placeholder="Message"></textarea>
+                                    	
+                                </div>
+                            </div>
+                        </div>
+
+                        <input type="hidden" name="recaptcha" id="recaptcha">
+                        
+                        <div class="row justify-content-md-center text-center">
+                            <!-- ACTION BUTTON -->
+                            <div class="mt-2">
+                                <button type="submit" class="btn btn-primary special-action-button">Get in Touch</button>							
+                            </div>
+                        </div>
+                    
+                    </form>
+
+                </div>                   
+                
+            </div>
+        </div>
+    </section>
+
+							</div>                   
+						</div>
+					</div>				
+				</div>
+			
+				<!-- FOOTER SECTION
+				========================================================-->
+				    <footer id="welcome-footer" >
+
+    <div class="container-fluid" id="curve-container">
+        <div class="curve-box">
+            <div class="overflow-hidden">
+                <svg class="curve" preserveAspectRatio="none" width="1440" height="86" viewBox="0 0 1440 86" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 85.662C240 29.1253 480 0.857 720 0.857C960 0.857 1200 29.1253 1440 85.662V0H0V85.662Z"></path>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER MAIN CONTENT -->
+    
+
+                <div class="mb-7">
+                    <span class="notification fs-12 mr-2">Try for free.</span><span class="notification fs-12">No credit card required</span>
+                </div>
+                    
+                                                                            
+            </div>							
+        </div>
+
+        <div class="row"> 
+            <div class="col-sm-12 d-flex justify-content-center">	
+                                                    				
+                                
+            </div>
+        </div>
+
+    </div> <!-- END CONTAINER-->
+
+    <!-- COPYRIGHT INFORMATION -->
+    <div id="copyright" class="container pl-0 pr-0">	
+        <div class="row no-gutters text-center">
+            <div class="col-sm-12 d-flex justify-content-center">
+                <ul id="footer-icons" class="list-inline">
+                                            <a href="https://linkedin.com/" target="_blank"><li class="list-inline-item"><i class="footer-icon fa-brands fa-linkedin"></i></li></a>
+                                                                <a href="https://twitter.com/" target="_blank"><li class="list-inline-item">
+                            <svg class="twitter-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16">
+                                <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865l8.875 11.633Z"/>
+                            </svg></li>
+                        </a>
+                                                                <a href="https://instagram.com/" target="_blank"><li class="list-inline-item"><i class="footer-icon fa-brands fa-instagram"></i></li></a>
+                                                                <a href="https://facebook.com/" target="_blank"><li class="list-inline-item"><i class="footer-icon fa-brands fa-facebook"></i></li></a>
+                    	
+                                            <a href="https://www.youtube.com/channel/UCQjSOjH4LLvR8gQCOEsfctA" target="_blank"><li class="list-inline-item"><i class="footer-icon fa-brands fa-youtube"></i></li></a>
+                    										
+                </ul>
+            </div>
+
+            <div class="col-sm-12 justify-content-center mt-5 mb-4">
+                <p id="frontend-copyright">© 2024 <a href="https://mywordai.com">MyWordAi</a>. All rights reserved.</p>
+            </div>
+        </div>
+    
+
+        <!-- SCROLL TO TOP -->
+        <a href="#top" id="back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+    </div>
+    
+</footer> 				
+				<div class="js-cookie-consent cookie-consent fixed bottom-0 inset-x-0 pb-2">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="p-2 rounded-lg bg-yellow-100">
+            <div class="flex items-center justify-between flex-wrap">
+                <div class="">
+                    <p class="ml-3 text-black cookie-consent__message">
+                        Cookies and similar technologies are used on our sites to personalise content, provide and improve product features and to analyse traffic on our sites. By clicking Allow, or by clicking any content on our sites, you agree to the use of these cookies and similar technologies.
+                    </p>
+                </div>
+                <div class="mt-2 flex-shrink-0 w-full sm:mt-0 sm:w-auto">
+                    <button class="js-cookie-consent-agree btn cookie-consent__agree cursor-pointer flex items-center justify-center px-4 py-2 rounded-md text-sm font-medium text-yellow-800 bg-yellow-400 hover:bg-yellow-300">
+                        Allow
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script>
+
+        window.laravelCookieConsent = (function () {
+
+            const COOKIE_VALUE = 1;
+            const COOKIE_DOMAIN = 'mywordai.com';
+
+            function consentWithCookies() {
+                setCookie('laravel_cookie_consent', COOKIE_VALUE, 7300);
+                hideCookieDialog();
+            }
+
+            function cookieExists(name) {
+                return (document.cookie.split('; ').indexOf(name + '=' + COOKIE_VALUE) !== -1);
+            }
+
+            function hideCookieDialog() {
+                const dialogs = document.getElementsByClassName('js-cookie-consent');
+
+                for (let i = 0; i < dialogs.length; ++i) {
+                    dialogs[i].style.display = 'none';
+                }
+            }
+
+            function setCookie(name, value, expirationInDays) {
+                const date = new Date();
+                date.setTime(date.getTime() + (expirationInDays * 24 * 60 * 60 * 1000));
+                document.cookie = name + '=' + value
+                    + ';expires=' + date.toUTCString()
+                    + ';domain=' + COOKIE_DOMAIN
+                    + ';path=/'
+                    + '';
+            }
+
+            if (cookieExists('laravel_cookie_consent')) {
+                hideCookieDialog();
+            }
+
+            const buttons = document.getElementsByClassName('js-cookie-consent-agree');
+
+            for (let i = 0; i < buttons.length; ++i) {
+                buttons[i].addEventListener('click', consentWithCookies);
+            }
+
+            return {
+                consentWithCookies: consentWithCookies,
+                hideCookieDialog: hideCookieDialog
+            };
+        })();
+    </script>
+
+
+					
+		
+		<!-- JQuery-->
+<script src="https://mywordai.com/plugins/jquery/jquery-3.6.0.min.js"></script>
+
+<!-- Bootstrap 5-->
+<script src="https://mywordai.com/plugins/bootstrap-5.0.2/js/bootstrap.bundle.min.js"></script>
+
+<!-- Toastr JS -->
+<script src="https://mywordai.com/plugins/toastr/toastr.min.js"></script> 
+
+    
+<!-- Google Analytics -->
+
+<!-- Live Chat -->
+<!-- Live Support Widget -->
+<script type="text/javascript">
+	(function(w, d, s, u) {
+		w.id = 1; w.lang = ''; w.cName = ''; w.cEmail = ''; w.cMessage = ''; w.lcjUrl = u;
+		var h = d.getElementsByTagName(s)[0], j = d.createElement(s);
+		j.async = true; j.src = 'https://aisupportsolution.com/js/jaklcpchat.js';
+		h.parentNode.insertBefore(j, h);
+	})(window, document, 'script', 'https://aisupportsolution.com/');
+</script>
+
+<div id="jaklcp-chat-container"></div>
+<!-- end Live Support Widget -->
+    <script type="text/javascript">
+        let link = "";
+        let embed_link = link.replace('https://tawk.to/chat/', 'https://embed.tawk.to/');
+
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+            var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+            s1.async=true;
+            s1.src=embed_link;
+            s1.charset='UTF-8';
+            s1.setAttribute('crossorigin','*');
+            s0.parentNode.insertBefore(s1,s0);
+        })();
+    </script>
+
+<!-- Custom User JS File -->
+    
+		<!--Custom Body JS Code-->
+								</body>
+</html>
+

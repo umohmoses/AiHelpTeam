@@ -1,0 +1,52 @@
+{
+  "welcome_message": "Welcome to Edurex.org! How can I assist you today?",
+  "sections": [
+    {
+      "title": "Student Signups and Enrollments",
+      "steps": [
+        "To sign up, visit [Edurex.org](https://edurex.org) and click Sign Up.",
+        "Fill in your details, verify your email, and log in.",
+        "To enroll in a course, browse the Courses section, select your desired course, and click Enroll Now."
+      ]
+    },
+    {
+      "title": "Payments",
+      "steps": [
+        "After selecting a course, proceed to the payment page.",
+        "Choose your preferred payment method, enter your details, and confirm the payment.",
+        "Once successful, you’ll gain access to the course."
+      ]
+    },
+    {
+      "title": "Tracking Course Progress",
+      "steps": [
+        "Log in to your Dashboard.",
+        "Navigate to My Courses and check your progress.",
+        "Completed courses provide certificates where applicable."
+      ]
+    },
+    {
+      "title": "Instructor Guide",
+      "steps": [
+        "To become an instructor, click Become an Instructor on the homepage and complete the application form.",
+        "After approval, follow these steps:",
+        {
+          "Create a Course": [
+            "Go to the Instructor Dashboard.",
+            "Click Create New Course and add details like title, description, and modules."
+          ],
+          "Upload Content": [
+            "Attach videos, PDFs, or slides under each lesson and submit for review."
+          ],
+          "Track Earnings": [
+            "Use the dashboard to view enrollments and withdraw your earnings."
+          ],
+          "Interact with Students": [
+            "Communicate directly using the Messages feature."
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_message": "For more details or further assistance, feel free to ask! 😊"
+}

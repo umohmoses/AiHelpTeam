@@ -1,0 +1,48 @@
+Array
+(
+    [success] => 1
+    [force_fail] => 1
+    [action] => CHECKOUT
+    [value] => 
+    [social_network] => whatsapp
+    [cart] => Array
+        (
+            [cart] => Array
+                (
+                    [ccart_id] => 15
+                    [ccart_no] => 2392
+                    [ccart_added_by] => 2348140970926
+                    [source] => 
+                    [source_id] => 
+                    [firstname] => 
+                    [lastname] => 
+                    [phone] => 
+                    [email] => 
+                    [address] => 
+                    [cpayment_link_uid] => 
+                    [ccart_status_id] => 
+                    [ccart_date_added] => 2025-08-21 15:58:19
+                )
+
+            [items] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 10
+                            [item] => Dashboard Camera
+                            [item_no] => 9402
+                            [quantity] => 1
+                            [unit_cost] => 100.00
+                            [total_cost] => 100.00
+                            [price] => 100.00
+                            [name] => Dashboard Camera
+                        )
+
+                )
+
+            [cart_total] => 100
+        )
+
+    [message] => checkout_details_collected_and_payment_link_generated
+    [payment_link] => https://aihelpteam.com/scommerces/pay/pm7cmxg1p28gkkg
+)

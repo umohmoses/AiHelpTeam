@@ -1,0 +1,208 @@
+AiHelpTeam.com - Support Agent Q&A Script
+🔐 Account & Subscription
+Q1: How do I create an account?
+A:
+Click the “Sign Up” button on the homepage. Fill in your name, email, and password. Once registered, choose a subscription plan to activate your account.
+
+Q2: What subscription plans are available?
+A:
+We offer flexible plans for different business needs. Plans vary by number of platforms, chatbot features, and analytics tools. Visit the pricing page for full comparison.
+
+Q3: How do I upgrade or change my plan?
+A:
+Log in, go to Dashboard > Billing > Upgrade Plan, select your new plan, and complete the payment. Your account will update instantly.
+
+Q4: Can I cancel anytime?
+A:
+Yes. You can cancel your subscription anytime from the dashboard under Billing > Cancel Subscription. You’ll still have access until your current billing cycle ends.
+
+Q5: What payment methods are supported?
+A:
+We accept PayPal, Stripe, Paystack, and Flutterwave. Your money is directly routed through your selected payment gateway.
+
+💬 AI Chatbot Setup
+Q6: How do I activate the AI chatbot on my website?
+A:
+
+Sign in and go to Widget > Add Widget.
+
+Select your preferred AI instruction method (chat files, links, sitemap, or assistant).
+
+Copy the generated code.
+
+Paste it into your website’s HTML (just before </body>).
+Done! The bot will go live instantly.
+
+Q7: What are the ways to train my chatbot?
+A:
+
+Use the default AI Assistant.
+
+Upload a JSON file with prompts and responses.
+
+Link to your FAQ page or resource links.
+
+Upload your website XML sitemap for intelligent guidance.
+
+Q8: Can I use the chatbot without a website?
+A:
+Yes! You can integrate the chatbot directly with WhatsApp, Facebook, or Instagram. Just connect your social accounts from the dashboard.
+
+Q9: Can I use AiHelpTeam on multiple platforms at once?
+A:
+Absolutely. You can simultaneously use it on WhatsApp, Facebook, Instagram, and your website with unified chat management from your dashboard.
+
+🛒 Selling & Shop Setup
+Q10: How do I create my online shop?
+A:
+
+Go to the Shop section.
+
+Click Add Item and input product name, image, price, and description.
+
+Set quantity and availability.
+
+Connect a payment gateway (e.g., PayPal, Paystack).
+All payments go directly to your account. AiHelpTeam is not an escrow service.
+
+Q11: Do I need a website to sell?
+A:
+No website needed! You can sell directly through chat on Instagram, WhatsApp, or Facebook. Perfect for mobile-first businesses.
+
+Q12: Is AiHelpTeam an escrow or holds my funds?
+A:
+No. AiHelpTeam does not hold funds. All payments are made directly to your configured gateway.
+
+🤖 Bot Behavior & Features
+Q13: Can the AI chatbot book appointments?
+A:
+Yes! For service-based businesses like salons or clinics, the chatbot can handle appointment scheduling and reminders.
+
+Q14: Does the chatbot support multiple languages?
+A:
+Yes. The chatbot can understand and respond in multiple major languages. You can specify a language preference during setup.
+
+Q15: How can I customize the chatbot's look?
+A:
+In Widget Settings, you can change colors, fonts, welcome messages, and button styles to match your brand.
+
+Q16: Can the bot recover abandoned carts?
+A:
+Yes! The chatbot intelligently follows up with customers who leave mid-conversation—inside WhatsApp, IG, or Facebook—boosting conversions.
+
+📊 Monitoring & Optimization
+Q17: How do I track chatbot performance?
+A:
+Go to Dashboard > Analytics. You’ll find metrics on:
+
+Number of conversations
+
+Sales completed
+
+Response time
+
+Missed queries
+
+Customer satisfaction
+
+Q18: How often should I update chatbot content?
+A:
+We recommend updating chatbot content every 1-2 weeks or whenever you have new offers, FAQs, or seasonal campaigns.
+
+🧠 AI Assistant Configuration
+Q19: How do I choose what role the AI should play?
+A:
+When configuring your assistant, choose:
+
+Sales Only
+
+Customer Support Only
+
+Sales + Support
+This determines how the chatbot interacts and what functions it performs.
+
+Q20: What if my chatbot isn’t responding correctly?
+A:
+Check these steps:
+
+Make sure your widget or integration is active.
+
+Ensure your training data or FAQ links are correctly formatted.
+
+Restart the widget.
+
+Still stuck? Contact support at support@aihelpteam.com or use the live chat.
+
+🌐 Social Media Integration
+Q21: How do I connect WhatsApp, IG, or Facebook?
+A:
+
+Go to Integrations > Social Media.
+
+Choose your platform (WhatsApp, Facebook, Instagram).
+
+Grant permissions and configure your chatbot role.
+Done!
+
+Q22: Can I run ads that link directly to the AI chatbot?
+A:
+Yes. You can create Facebook/Instagram ads that open directly to the chat interface. Perfect for running no-website ad campaigns.
+
+Q23: Does AiHelpTeam offer API or developer access?
+A:
+Currently, AiHelpTeam is built for no-code users, but API access for advanced use cases will be introduced in upcoming updates.
+
+💼 Use Case Fit
+Q24: What kind of businesses is AiHelpTeam for?
+A:
+It works best for:
+
+Ecommerce sellers
+
+Restaurants & salons
+
+Online coaches & service providers
+
+Local shops
+
+Instagram vendors
+
+Anyone selling via social or chat platforms
+
+Q25: Can I use it just for customer support, not selling?
+A:
+Yes. Set the chatbot role to Support Only when configuring.
+
+🧾 Invoicing & Billing
+Q26: Can I get an invoice after payment?
+A:
+Yes. Invoices are available from your dashboard under Billing > Invoice History.
+
+Q27: What happens if my subscription expires?
+A:
+Your chatbot and integrations will pause until payment is made. You can renew or downgrade anytime to restore service.
+
+🛠 Technical/Other Issues
+Q28: My chatbot isn’t showing up on my site. What should I check?
+A:
+
+Ensure the widget code is correctly added before the closing </body> tag.
+
+Clear browser cache.
+
+Confirm your subscription is active.
+Still not working? Contact us immediately.
+
+Q29: Can the bot handle file uploads or documents?
+A:
+Currently, the bot can’t receive or process file uploads from users in chat. This may be included in future updates.
+
+Q30: Where can I get live support?
+A:
+
+Use the live chat on the bottom-right of our website
+
+Email us: support@aihelpteam.com
+
+Join our community on Telegram or Discord (links in footer)
+

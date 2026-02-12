@@ -1,0 +1,23 @@
+Array
+(
+    [messaging_product] => whatsapp
+    [contacts] => Array
+        (
+            [0] => Array
+                (
+                    [input] => 2348140970926
+                    [wa_id] => 2348140970926
+                )
+
+        )
+
+    [messages] => Array
+        (
+            [0] => Array
+                (
+                    [id] => wamid.HBgNMjM0ODE0MDk3MDkyNhUCABEYEjdFNDc4NUE5QzFGMEM0MUFDNgA=
+                )
+
+        )
+
+)

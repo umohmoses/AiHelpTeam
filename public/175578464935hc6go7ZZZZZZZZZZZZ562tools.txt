@@ -1,0 +1,17 @@
+stdClass Object
+(
+    [headers] => stdClass Object
+        (
+            [authorization] => 
+            [content_type] => application/json
+            [endpoint_url] => 
+            [method] => POST
+        )
+
+    [form_data] => Array
+        (
+        )
+
+    [tool_name] => social_commerce
+    [tool_args] => short_code_with_number:08140970926
+)

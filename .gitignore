@@ -1,0 +1,20 @@
+.env
+*.sql
+*.zip
+vendor/
+app/third_party/
+node_modules/
+*.log
+# Ignore sensitive files
+.env
+*.sql
+*.zip
+*.log
+node_modules/
+vendor/
+storage/
+cache/
+error_log
+.htaccess
+
+

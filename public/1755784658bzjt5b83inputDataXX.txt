@@ -1,0 +1,10 @@
+Array
+(
+    [run_id] => run_9rz4sTya8k8eNe7MvBAIif0G
+    [user_id] => 3
+    [chat_id] => 2234
+    [thread_id] => thread_vwcYqOCNnCkd0LaWGCPOPAfB
+    [assistant_id] => asst_itHUpkLUmjWI1tOGH9GN6Nk2
+    [assistant_file_id] => 
+    [run_status] => completed
+)

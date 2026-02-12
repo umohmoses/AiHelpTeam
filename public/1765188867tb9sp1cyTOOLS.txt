@@ -1,0 +1,22 @@
+Array
+(
+    [instructions] => Please be specific with your questions
+    [tools] => Array
+        (
+        )
+
+    [tool_resources] => Array
+        (
+            [file_search] => Array
+                (
+                    [vector_store_ids] => Array
+                        (
+                            [0] => vs_6936a50228108191a07486f3811d3baa
+                        )
+
+                )
+
+        )
+
+    [model] => gpt-5.1
+)

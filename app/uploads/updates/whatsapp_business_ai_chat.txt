@@ -1,0 +1,1 @@
+whatsapp_business_ai_chat|NULL|1|{"folders":["APPROOT/controllers/addons/Whatsapps.php","APPROOT/views/addons/whatsapps"]}

@@ -1,0 +1,18 @@
+Array
+(
+    [messages] => Array
+        (
+            [0] => Umo-Sion Enterprises offers a range of products related to vehicle safety, security, and car-care gadgets. Their product line includes:
+
+1. **Flat Tiny GPRS Tracker** - A compact GPS tracker for valuables, bags, and cars, priced at ₦15,000.
+
+2. **Comprehensive Car Tracker** - An advanced vehicle GPS tracker with remote engine control, priced at ₦70,000.
+
+3. **Battery Powered Water Gun** - A portable, high-performance electric car wash water gun, priced at ₦85,000.
+
+4. **Basic Water Gun (Non-Battery)** - A manual water spray gun for car washing, priced at ₦20,000.
+
+5. **Dashboard Camera (Dash Cam)** - An in-car camera for driving activity recording, priced at ₦35,000.
+        )
+
+)

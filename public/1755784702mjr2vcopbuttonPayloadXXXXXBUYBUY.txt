@@ -1,0 +1,57 @@
+Array
+(
+    [messaging_product] => whatsapp
+    [to] => 2348140970926
+    [type] => interactive
+    [interactive] => Array
+        (
+            [type] => button
+            [body] => Array
+                (
+                    [text] => Dashboard Camera added to cart successfully. What would you like to do next?
+                )
+
+            [action] => Array
+                (
+                    [buttons] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [type] => reply
+                                    [reply] => Array
+                                        (
+                                            [id] => REMOVE9402
+                                            [title] => ❌ Remove from Cart
+                                        )
+
+                                )
+
+                            [1] => Array
+                                (
+                                    [type] => reply
+                                    [reply] => Array
+                                        (
+                                            [id] => CONTINUESHOPPING
+                                            [title] => Continue Shopping
+                                        )
+
+                                )
+
+                            [2] => Array
+                                (
+                                    [type] => reply
+                                    [reply] => Array
+                                        (
+                                            [id] => CHECKOUT
+                                            [title] => ✅ Checkout
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+        )
+
+)

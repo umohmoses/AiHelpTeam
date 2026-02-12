@@ -1,0 +1,4 @@
+3|user|3||login_successful|2024-12-31 07:10:00
+1|user|1||login_successful|2024-12-31 07:11:00
+3|user|3||login_successful|2024-12-31 16:43:48
+3|user|3||login_successful|2024-12-31 17:24:34

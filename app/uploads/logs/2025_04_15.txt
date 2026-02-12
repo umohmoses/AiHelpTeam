@@ -1,0 +1,6 @@
+9|user|9||login_successful|2025-04-15 05:58:15
+9|user|9||login_successful|2025-04-15 07:59:38
+9|user|9||login_successful|2025-04-15 10:58:27
+9|user|9||login_successful|2025-04-15 13:47:52
+9|user|9||login_successful|2025-04-15 15:14:35
+9|user|9||login_successful|2025-04-15 18:46:13

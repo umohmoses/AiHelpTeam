@@ -1,0 +1,8 @@
+3|user|3||login_successful|2025-08-17 23:33:57
+3|whatsapp|3||whatsapp_files_added|2025-08-17 23:44:39
+47|whatsapp|3||widget_deleted|2025-08-17 23:45:32
+8|collection|3||collection_added|2025-08-17 23:48:31
+9|collection|3||collection_added|2025-08-17 23:49:55
+10|collection|3||collection_added|2025-08-17 23:50:44
+|setting|3||payment_settings_updated|2025-08-17 23:51:35
+6|item|3||item_added|2025-08-17 23:59:45

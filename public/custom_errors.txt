@@ -1,0 +1,31 @@
+2025-11-08 18:04:30|3|146.174.163.234|Error: You do not have an active subscription
+2025-11-10 17:54:35|3|202.76.189.212|Error: You do not have an active subscription
+2025-12-04 01:53:26||102.90.102.233|Error: You do not have an active subscription
+2025-12-04 14:25:34|3|102.90.100.106|Error: invalid_request_error - Invalid 'file_ids[0]': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-04 14:25:40|3|102.90.100.106|Error: invalid_request_error - Invalid 'assistant_id': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-04 14:27:03|3|102.90.100.106|Error: invalid_request_error - Invalid 'file_ids[0]': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-04 14:27:06|3|102.90.100.106|Error: invalid_request_error - Invalid 'assistant_id': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-04 14:32:43|3|102.90.100.106|Error: invalid_request_error - Invalid 'file_ids[0]': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-04 14:32:46|3|102.90.100.106|Error: invalid_request_error - Invalid 'assistant_id': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-08 10:09:27|3|102.90.97.234|Error: invalid_request_error - Invalid 'file_ids[0]': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-08 10:09:32|3|102.90.97.234|Error: invalid_request_error - Invalid 'assistant_id': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-08 10:21:46|3|197.138.13.254|Error: invalid_request_error - Invalid 'file_ids[0]': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-08 10:21:51|3|197.138.13.254|Error: invalid_request_error - Invalid 'assistant_id': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-08 10:31:39|3|102.90.97.234|Error: invalid_request_error - Invalid 'file_ids[0]': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-08 10:31:44|3|102.90.97.234|Error: invalid_request_error - Invalid 'assistant_id': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2025-12-08 10:32:35|3|102.90.97.234|Error: invalid_request_error - Message content must be non-empty.
+2025-12-08 10:32:36|3|102.90.97.234|Error: invalid_request_error - Message content must be non-empty.
+2025-12-08 10:32:42|3|102.90.97.234|Error: invalid_request_error - Message content must be non-empty.
+2025-12-08 10:32:42|3|102.90.97.234|Error: invalid_request_error - Message content must be non-empty.
+2025-12-08 10:32:46|3|102.90.97.234|Error: invalid_request_error - Message content must be non-empty.
+2025-12-08 10:32:46|3|102.90.97.234|Error: invalid_request_error - Message content must be non-empty.
+2025-12-08 11:14:28|3|197.138.13.254|Error: invalid_request_error - The requested model 'gpt-5.1' cannot be used with the Assistants API.
+2025-12-08 11:14:28|3|197.138.13.254|Error: invalid_request_error - The requested model 'gpt-5.1' cannot be used with the Assistants API.
+2025-12-08 11:19:44|3|197.138.13.254|Error: invalid_request_error - The requested model 'gpt-5.1' cannot be used with the Assistants API.
+2025-12-08 11:19:44|3|197.138.13.254|Error: invalid_request_error - The requested model 'gpt-5.1' cannot be used with the Assistants API.
+2025-12-08 11:55:36|3|197.138.13.254|Error: invalid_request_error - The requested model 'gpt-5.1' cannot be used with the Assistants API.
+2025-12-08 11:55:36|3|197.138.13.254|Error: invalid_request_error - The requested model 'gpt-5.1' cannot be used with the Assistants API.
+2026-02-12 15:18:37|3|102.89.47.68|Error: invalid_request_error - Invalid 'file_ids[0]': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2026-02-12 15:18:41|3|102.89.47.68|Error: invalid_request_error - Invalid 'assistant_id': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2026-02-12 16:39:55|3|102.89.47.68|Error: invalid_request_error - Invalid 'file_ids[0]': empty string. Expected a string with minimum length 1, but got an empty string instead.
+2026-02-12 16:40:03|3|102.89.47.68|Error: invalid_request_error - Invalid 'assistant_id': empty string. Expected a string with minimum length 1, but got an empty string instead.

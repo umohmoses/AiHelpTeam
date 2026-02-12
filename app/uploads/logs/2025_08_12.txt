@@ -1,0 +1,9 @@
+3|user|3||login_successful|2025-08-12 00:46:18
+3|user|3||login_successful|2025-08-12 10:51:19
+3|whatsapp|3||whatsapp_files_added|2025-08-12 10:53:33
+3|whatsapp|3||whatsapp_files_added|2025-08-12 10:57:12
+3|user|3||login_successful|2025-08-12 14:32:56
+1|user|1||login_successful|2025-08-12 14:38:14
+1|user|1||ai_settings_updated|2025-08-12 14:42:46
+3|user|3||login_successful|2025-08-12 17:12:17
+3|whatsapp|3||whatsapp_files_added|2025-08-12 17:15:28

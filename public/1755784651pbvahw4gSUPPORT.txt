@@ -1,0 +1,1 @@
+{"messaging_product":"whatsapp","contacts":[{"input":"2348140970926","wa_id":"2348140970926"}],"messages":[{"id":"wamid.HBgNMjM0ODE0MDk3MDkyNhUCABEYEjhCQ0IzRTdEOTMyNEMwNzgwOAA="}]}

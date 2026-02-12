@@ -1,0 +1,6 @@
+Array
+(
+    [success] => 1
+    [cpayment_link_id] => 518
+    [cpayment_link_uid] => pm7cmxg1p28gkkg
+)

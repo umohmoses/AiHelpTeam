@@ -1,0 +1,10 @@
+Array
+(
+    [messaging_product] => whatsapp
+    [to] => 2348140970926
+    [text] => Array
+        (
+            [body] => Almost done! What's your *delivery address* ����?:
+        )
+
+)

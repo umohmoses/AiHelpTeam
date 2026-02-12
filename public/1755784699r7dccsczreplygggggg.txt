@@ -1,0 +1,1 @@
+{"messaging_product":"whatsapp","to":"2348140970926","type":"text","text":{"body":"*\ufffd\ufffd\ufffd\ufffd Your Cart:*\n\n1. *Dashboard Camera*\nQty: 1 x $100.00 = $100.00\n\n*Total: $100.00*"}}

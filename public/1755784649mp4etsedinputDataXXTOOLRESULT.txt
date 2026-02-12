@@ -1,0 +1,27 @@
+Array
+(
+    [status] => requires_action
+    [alert] => success
+    [run_id] => run_dGLsPg8BtdhXiqFF8N7hGg4m
+    [thread_id] => thread_CBUWjYLacZ6oZUpModvFpUyl
+    [assistant_id] => asst_itHUpkLUmjWI1tOGH9GN6Nk2
+    [assistant_file_id] => 
+    [user_id] => 3
+    [chat_id] => 2234
+    [message] => 
+    [tool_message] => 
+    [tool_calls] => {"headers":{"authorization":"","content_type":"application\/json","endpoint_url":"","method":"POST"},"form_data":[],"tool_name":"social_commerce","tool_args":"short_code_with_number:08140970926"}
+    [run_status] => requires_action
+    [data] => Array
+        (
+            [run_id] => run_dGLsPg8BtdhXiqFF8N7hGg4m
+            [user_id] => 3
+            [chat_id] => 2234
+            [thread_id] => thread_CBUWjYLacZ6oZUpModvFpUyl
+            [assistant_id] => asst_itHUpkLUmjWI1tOGH9GN6Nk2
+            [assistant_file_id] => 
+            [function_names] => social_commerce
+            [run_status] => requires_action
+        )
+
+)

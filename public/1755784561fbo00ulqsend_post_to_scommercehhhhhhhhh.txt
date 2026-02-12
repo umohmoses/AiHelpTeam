@@ -1,0 +1,46 @@
+Array
+(
+    [success] => 
+    [force_fail] => 1
+    [action] => CHECKOUT
+    [value] => 
+    [social_network] => whatsapp
+    [cart] => Array
+        (
+            [cart] => stdClass Object
+                (
+                    [ccart_id] => 14
+                    [ccart_no] => 9012
+                    [ccart_added_by] => 2348140970926
+                    [source] => whatsapp
+                    [source_id] => 2348140970926
+                    [firstname] => Hello good afternoon
+                    [lastname] => Cancel
+                    [phone] => 
+                    [email] => 
+                    [address] => 
+                    [cpayment_link_uid] => m9hlsv5qy74gc0c
+                    [ccart_status_id] => 
+                    [ccart_date_added] => 2025-08-21 11:29:45
+                )
+
+            [items] => Array
+                (
+                    [0] => Array
+                        (
+                            [id] => 10
+                            [item] => Dashboard Camera
+                            [item_no] => 9402
+                            [quantity] => 1
+                            [unit_cost] => 100.00
+                            [total_cost] => 100.00
+                            [price] => 100.00
+                            [name] => Dashboard Camera
+                        )
+
+                )
+
+            [cart_total] => 100
+        )
+
+)

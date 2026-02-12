@@ -1,0 +1,12 @@
+
+.env
+*.sql
+*.zip
+config.php
+vendor/
+node_modules/
+
+git rm --cached filenamex
+X
+EXIT
+

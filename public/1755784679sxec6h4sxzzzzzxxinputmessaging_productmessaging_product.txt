@@ -1,0 +1,41 @@
+Array
+(
+    [messaging_product] => whatsapp
+    [to] => 2348140970926
+    [type] => interactive
+    [interactive] => Array
+        (
+            [type] => list
+            [body] => Array
+                (
+                    [text] => Tap to choose a product:
+                )
+
+            [action] => Array
+                (
+                    [button] => Select Product
+                    [sections] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [title] => View Products
+                                    [rows] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [id] => ITEM9402
+                                                    [title] => Dashboard Camera
+                                                    [description] => For 100.00
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+        )
+
+)

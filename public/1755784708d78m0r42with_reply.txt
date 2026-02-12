@@ -1,0 +1,76 @@
+Array
+(
+    [object] => whatsapp_business_account
+    [entry] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1127211005867910
+                    [changes] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [value] => Array
+                                        (
+                                            [messaging_product] => whatsapp
+                                            [metadata] => Array
+                                                (
+                                                    [display_phone_number] => 2349165641426
+                                                    [phone_number_id] => 711909981995775
+                                                )
+
+                                            [contacts] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [profile] => Array
+                                                                (
+                                                                    [name] => Prince Moses
+                                                                )
+
+                                                            [wa_id] => 2348140970926
+                                                        )
+
+                                                )
+
+                                            [messages] => Array
+                                                (
+                                                    [0] => Array
+                                                        (
+                                                            [context] => Array
+                                                                (
+                                                                    [from] => 2349165641426
+                                                                    [id] => wamid.HBgNMjM0ODE0MDk3MDkyNhUCABEYEjdDNzQwOTVEREUzNzVBQjk3MgA=
+                                                                )
+
+                                                            [from] => 2348140970926
+                                                            [id] => wamid.HBgNMjM0ODE0MDk3MDkyNhUCABIYIEVFNkJEMTI4MzMwOTg3NTQ4NjQxMUM0MTY0NTc2QjdDAA==
+                                                            [timestamp] => 1755784706
+                                                            [type] => interactive
+                                                            [interactive] => Array
+                                                                (
+                                                                    [type] => button_reply
+                                                                    [button_reply] => Array
+                                                                        (
+                                                                            [id] => CHECKOUT
+                                                                            [title] => ✅ Checkout
+                                                                        )
+
+                                                                )
+
+                                                        )
+
+                                                )
+
+                                        )
+
+                                    [field] => messages
+                                )
+
+                        )
+
+                )
+
+        )
+
+)

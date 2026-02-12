@@ -1,0 +1,15 @@
+1352|user|1||account_created|2025-07-21 14:57:43
+1352|user|1352||login_successful|2025-07-21 14:59:50
+1352|user|1352||login_successful|2025-07-21 15:00:55
+1|user|1||login_successful|2025-07-21 15:05:38
+64|subscription|1352||payment_added|2025-07-21 15:08:09
+1352|user|1352||login_successful|2025-07-21 15:08:57
+64|subscription|1||subscription_approved|2025-07-21 15:11:18
+1352|user|1352||login_successful|2025-07-21 15:13:06
+1352|user|1352||login_successful|2025-07-21 15:13:38
+1352|user|1352||login_successful|2025-07-21 15:13:59
+1352|user|1352||login_successful|2025-07-21 15:14:34
+1352|instagram|1352||instagram_settings_updated|2025-07-21 15:18:03
+1352|instagram|1352||instagram_files_added|2025-07-21 15:47:17
+1352|instagram|1352||instagram_settings_updated|2025-07-21 15:54:59
+1352|instagram|1352||instagram_settings_updated|2025-07-21 15:57:28

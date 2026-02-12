@@ -1,0 +1,21 @@
+Array
+(
+    [messaging_product] => whatsapp
+    [to] => 2348140970926
+    [text] => Array
+        (
+            [body] => *✅ Checkout Summary:*
+
+*Name:* Hello good afternoon Cancel
+*Email:* What product do you sale
+*Phone:* 08140970926
+*Address:* What product do you sale
+
+*���� Your Cart:*
+
+*Total: $0.00*
+���� You can now pay using this link:
+���� https://aihelpteam.com/scommerces/pay/m9hlsv5qy74gc0c
+        )
+
+)

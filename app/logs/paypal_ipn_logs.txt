@@ -1,0 +1,1683 @@
+{
+    "date": "2025-01-05 13:59:55",
+    "data": []
+}
+
+{
+    "date": "2025-01-05 13:59:55",
+    "data": {
+        "status": "Missing custom field"
+    }
+}
+
+{
+    "date": "2025-01-08 15:20:11",
+    "data": {
+        "mc_gross": "5.00",
+        "protection_eligibility": "Eligible",
+        "address_status": "confirmed",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_street": "1 Main St",
+        "payment_date": "06:19:50 Jan 08, 2025 PST",
+        "payment_status": "Completed",
+        "charset": "UTF-8",
+        "address_zip": "95131",
+        "first_name": "Jades",
+        "mc_fee": "0.66",
+        "address_country_code": "US",
+        "address_name": "Jades Test",
+        "notify_version": "3.9",
+        "subscr_id": "I-95E4776RGL6H",
+        "custom": "16|3|monthly",
+        "payer_status": "verified",
+        "business": "testpaypal@jadesdev.com.ng",
+        "address_country": "United States",
+        "address_city": "San Jose",
+        "verify_sign": "Ae3lOPwAGVQETQF9yu9k.K4U8kFWAYO5yztR.x7QhkLb3am8oW22Achv",
+        "payer_email": "jadestest@gmail.com",
+        "txn_id": "26N928222P995293G",
+        "payment_type": "instant",
+        "last_name": "Test",
+        "address_state": "CA",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "payment_fee": "0.66",
+        "receiver_id": "H6NGKSZW3GPTL",
+        "txn_type": "subscr_payment",
+        "item_name": "Monthly Subscription",
+        "mc_currency": "USD",
+        "residence_country": "US",
+        "test_ipn": "1",
+        "transaction_subject": "Monthly Subscription",
+        "payment_gross": "5.00",
+        "ipn_track_id": "f415347ffa9be"
+    }
+}
+
+{
+    "date": "2025-01-08 15:20:15",
+    "data": {
+        "txn_type": "subscr_signup",
+        "subscr_id": "I-95E4776RGL6H",
+        "last_name": "Test",
+        "residence_country": "US",
+        "mc_currency": "USD",
+        "item_name": "Monthly Subscription",
+        "business": "testpaypal@jadesdev.com.ng",
+        "amount3": "5.00",
+        "recurring": "1",
+        "address_street": "1 Main St",
+        "verify_sign": "At7-EaYJBGlIhm7vDmYA5xoe84C1AbrW-t8H93TqpOmNnNpjEeiqheeK",
+        "payer_status": "verified",
+        "test_ipn": "1",
+        "payer_email": "jadestest@gmail.com",
+        "address_status": "confirmed",
+        "first_name": "Jades",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "address_country_code": "US",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_city": "San Jose",
+        "reattempt": "1",
+        "address_state": "CA",
+        "subscr_date": "06:19:49 Jan 08, 2025 PST",
+        "address_zip": "95131",
+        "custom": "16|3|monthly",
+        "charset": "UTF-8",
+        "notify_version": "3.9",
+        "period3": "1 M",
+        "address_country": "United States",
+        "mc_amount3": "5.00",
+        "address_name": "Jades Test",
+        "ipn_track_id": "f415347ffa9be"
+    }
+}
+
+{
+    "date": "2025-01-08 15:20:15",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 5,
+        "received": null
+    }
+}
+
+{
+    "date": "2025-01-08 15:20:17",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAIzqFDhkY-cMJ3SEJcH2jTxKRnpy8uLvnyLjZXmnLSxxtnS6Y4eHRG8l2iJ1v4NttK8JcOOqCp8aMYgunvMzd2y8XOdCw\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":31231,\"nonce\":\"2025-01-08T14:00:48ZQxxxgHEoWs1-PSnIQLryOy8Wnj8NBebjvN_F6igyOCw\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 15:20:17",
+    "data": {
+        "id": "0UV35916Y4596642N",
+        "intent": "CAPTURE",
+        "status": "APPROVED",
+        "payment_source": {
+            "paypal": {
+                "email_address": "jadestest@gmail.com",
+                "account_id": "T4NSM3BZADUAJ",
+                "account_status": "VERIFIED",
+                "name": {
+                    "given_name": "Jades",
+                    "surname": "Test"
+                },
+                "address": {
+                    "country_code": "US"
+                }
+            }
+        },
+        "purchase_units": [],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "create_time": "2025-01-08T14:19:04Z",
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/0UV35916Y4596642N",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/0UV35916Y4596642N",
+                "rel": "update",
+                "method": "PATCH"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/0UV35916Y4596642N\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ]
+    }
+}
+
+{
+    "date": "2025-01-08 15:20:17",
+    "data": {
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        }
+    }
+}
+
+{
+    "date": "2025-01-08 15:21:10",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAIzqFDhkY-cMJ3SEJcH2jTxKRnpy8uLvnyLjZXmnLSxxtnS6Y4eHRG8l2iJ1v4NttK8JcOOqCp8aMYgunvMzd2y8XOdCw\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":31178,\"nonce\":\"2025-01-08T14:00:48ZQxxxgHEoWs1-PSnIQLryOy8Wnj8NBebjvN_F6igyOCw\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 15:21:11",
+    "data": {
+        "id": "0UV35916Y4596642N",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "payer_info": {
+            "email": "jadestest@gmail.com",
+            "first_name": "Jades",
+            "last_name": "Test",
+            "payer_id": "T4NSM3BZADUAJ",
+            "phone_type": "HOME",
+            "country_code": "US",
+            "shipping_address": {
+                "recipient_name": "Jades Test",
+                "line1": "1 Main St",
+                "city": "San Jose",
+                "country_code": "US",
+                "postal_code": "95131",
+                "state": "CA",
+                "type": "HOME_OR_WORK"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/0UV35916Y4596642N",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/0UV35916Y4596642N\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T14:19:04Z"
+    }
+}
+
+{
+    "date": "2025-01-08 15:21:11",
+    "data": {
+        "payer": null
+    }
+}
+
+{
+    "date": "2025-01-08 17:21:52",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAIq4M0jvhKS8bJhcEJpW3mRsnPKnb5h9zb1c32x6HY_YiBP9h0HHYj8GuQSi1jUF49bZAQHwNFEAOeumqOM5h_PdKtBVQ\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":32400,\"nonce\":\"2025-01-08T16:21:51ZMKzXVQg6wH3v_SCgmX5wA7ZtyTOyTY6DEtvLP4ne5Zc\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 17:21:52",
+    "data": {
+        "id": "67H83901W63216713",
+        "status": "CREATED",
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/67H83901W63216713",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/www.sandbox.paypal.com\/checkoutnow?token=67H83901W63216713",
+                "rel": "approve",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/67H83901W63216713",
+                "rel": "update",
+                "method": "PATCH"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/67H83901W63216713\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ]
+    }
+}
+
+{
+    "date": "2025-01-08 17:23:13",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAIq4M0jvhKS8bJhcEJpW3mRsnPKnb5h9zb1c32x6HY_YiBP9h0HHYj8GuQSi1jUF49bZAQHwNFEAOeumqOM5h_PdKtBVQ\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":32318,\"nonce\":\"2025-01-08T16:21:51ZMKzXVQg6wH3v_SCgmX5wA7ZtyTOyTY6DEtvLP4ne5Zc\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 17:23:14",
+    "data": {
+        "id": "67H83901W63216713",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-677ea61f7a9bd",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "67H83901W63216713"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/67H83901W63216713",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/67H83901W63216713\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T16:21:52Z"
+    }
+}
+
+{
+    "date": "2025-01-08 17:57:04",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAIq4M0jvhKS8bJhcEJpW3mRsnPKnb5h9zb1c32x6HY_YiBP9h0HHYj8GuQSi1jUF49bZAQHwNFEAOeumqOM5h_PdKtBVQ\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":30287,\"nonce\":\"2025-01-08T16:21:51ZMKzXVQg6wH3v_SCgmX5wA7ZtyTOyTY6DEtvLP4ne5Zc\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 17:57:04",
+    "data": {
+        "id": "67H83901W63216713",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-677ea61f7a9bd",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "67H83901W63216713"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/67H83901W63216713",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/67H83901W63216713\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T16:21:52Z"
+    }
+}
+
+{
+    "date": "2025-01-08 17:57:20",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAIq4M0jvhKS8bJhcEJpW3mRsnPKnb5h9zb1c32x6HY_YiBP9h0HHYj8GuQSi1jUF49bZAQHwNFEAOeumqOM5h_PdKtBVQ\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":30271,\"nonce\":\"2025-01-08T16:21:51ZMKzXVQg6wH3v_SCgmX5wA7ZtyTOyTY6DEtvLP4ne5Zc\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 17:57:21",
+    "data": {
+        "id": "79018875LL126490X",
+        "status": "CREATED",
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/79018875LL126490X",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/www.sandbox.paypal.com\/checkoutnow?token=79018875LL126490X",
+                "rel": "approve",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/79018875LL126490X",
+                "rel": "update",
+                "method": "PATCH"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/79018875LL126490X\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ]
+    }
+}
+
+{
+    "date": "2025-01-08 17:57:38",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAIq4M0jvhKS8bJhcEJpW3mRsnPKnb5h9zb1c32x6HY_YiBP9h0HHYj8GuQSi1jUF49bZAQHwNFEAOeumqOM5h_PdKtBVQ\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":30253,\"nonce\":\"2025-01-08T16:21:51ZMKzXVQg6wH3v_SCgmX5wA7ZtyTOyTY6DEtvLP4ne5Zc\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 17:57:38",
+    "data": {
+        "id": "79018875LL126490X",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-677eae6fc6ba1",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "79018875LL126490X"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/79018875LL126490X",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/79018875LL126490X\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T16:57:21Z"
+    }
+}
+
+{
+    "date": "2025-01-08 18:00:28",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAKEqRCQpBlBOyw1gOfAkr9Lo8ObOlJ0hW01vS3PysMUePhQjKHXO3vFuSd1mEzEOkbU1B7X9jEbtgkVdx6J4jXepGsvtw\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":32400,\"nonce\":\"2025-01-08T17:00:28ZqP5exrlgT8txzAdvjPuOxxG_YAzRDO6rOAzHRhXLVWA\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 18:00:28",
+    "data": {
+        "id": "67H83901W63216713",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-677ea61f7a9bd",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "67H83901W63216713"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/67H83901W63216713",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/67H83901W63216713\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T16:21:52Z"
+    }
+}
+
+{
+    "date": "2025-01-08 18:00:42",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAKEqRCQpBlBOyw1gOfAkr9Lo8ObOlJ0hW01vS3PysMUePhQjKHXO3vFuSd1mEzEOkbU1B7X9jEbtgkVdx6J4jXepGsvtw\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":32386,\"nonce\":\"2025-01-08T17:00:28ZqP5exrlgT8txzAdvjPuOxxG_YAzRDO6rOAzHRhXLVWA\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 18:00:43",
+    "data": {
+        "id": "8E940419A8450701M",
+        "status": "CREATED",
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/8E940419A8450701M",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/www.sandbox.paypal.com\/checkoutnow?token=8E940419A8450701M",
+                "rel": "approve",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/8E940419A8450701M",
+                "rel": "update",
+                "method": "PATCH"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/8E940419A8450701M\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ]
+    }
+}
+
+{
+    "date": "2025-01-08 18:00:53",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAKEqRCQpBlBOyw1gOfAkr9Lo8ObOlJ0hW01vS3PysMUePhQjKHXO3vFuSd1mEzEOkbU1B7X9jEbtgkVdx6J4jXepGsvtw\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":32375,\"nonce\":\"2025-01-08T17:00:28ZqP5exrlgT8txzAdvjPuOxxG_YAzRDO6rOAzHRhXLVWA\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 18:00:53",
+    "data": {
+        "id": "8E940419A8450701M",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-677eaf39efe57",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "8E940419A8450701M"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T17:00:43Z"
+    }
+}
+
+{
+    "date": "2025-01-08 18:06:30",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAKEqRCQpBlBOyw1gOfAkr9Lo8ObOlJ0hW01vS3PysMUePhQjKHXO3vFuSd1mEzEOkbU1B7X9jEbtgkVdx6J4jXepGsvtw\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":32038,\"nonce\":\"2025-01-08T17:00:28ZqP5exrlgT8txzAdvjPuOxxG_YAzRDO6rOAzHRhXLVWA\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 18:06:30",
+    "data": {
+        "id": "8E940419A8450701M",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-677eaf39efe57",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "8E940419A8450701M"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T17:00:43Z"
+    }
+}
+
+{
+    "date": "2025-01-08 18:06:30",
+    "data": {
+        "subscription_cost": "5.00",
+        "subscription_uid": "4zv7m7cd",
+        "transaction_id": "8E940419A8450701M",
+        "payment_option_id": 1,
+        "subscription_added_by": "16",
+        "transaction_reference": null,
+        "package_id": "3",
+        "package_duration": "1",
+        "package_duration_type": "months",
+        "subscription_items": "{\"package_id\":3,\"package_name\":\"Basic - Small business\\\/startups\",\"package_duration\":null,\"package_duration_type\":null,\"package_chat_assistants\":2,\"package_trained_models\":3,\"package_chat_files\":10,\"package_chat_links\":3,\"package_chat_sitemaps\":2,\"package_words\":20000,\"accept_custom_branding\":1,\"package_cost\":null,\"package_monthly_cost\":5,\"package_yearly_cost\":218,\"package_lifetime_cost\":2000,\"package_featured\":0,\"is_custom\":0,\"is_free_trial\":null,\"is_private\":null}"
+    }
+}
+
+{
+    "date": "2025-01-08 18:07:58",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAKEqRCQpBlBOyw1gOfAkr9Lo8ObOlJ0hW01vS3PysMUePhQjKHXO3vFuSd1mEzEOkbU1B7X9jEbtgkVdx6J4jXepGsvtw\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":31950,\"nonce\":\"2025-01-08T17:00:28ZqP5exrlgT8txzAdvjPuOxxG_YAzRDO6rOAzHRhXLVWA\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 18:07:59",
+    "data": {
+        "id": "8E940419A8450701M",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-677eaf39efe57",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "8E940419A8450701M"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T17:00:43Z"
+    }
+}
+
+{
+    "date": "2025-01-08 18:10:42",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAKEqRCQpBlBOyw1gOfAkr9Lo8ObOlJ0hW01vS3PysMUePhQjKHXO3vFuSd1mEzEOkbU1B7X9jEbtgkVdx6J4jXepGsvtw\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":31786,\"nonce\":\"2025-01-08T17:00:28ZqP5exrlgT8txzAdvjPuOxxG_YAzRDO6rOAzHRhXLVWA\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 18:10:42",
+    "data": {
+        "id": "8E940419A8450701M",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-677eaf39efe57",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "8E940419A8450701M"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T17:00:43Z"
+    }
+}
+
+{
+    "date": "2025-01-08 18:10:42",
+    "data": []
+}
+
+{
+    "date": "2025-01-08 18:11:15",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAKEqRCQpBlBOyw1gOfAkr9Lo8ObOlJ0hW01vS3PysMUePhQjKHXO3vFuSd1mEzEOkbU1B7X9jEbtgkVdx6J4jXepGsvtw\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":31753,\"nonce\":\"2025-01-08T17:00:28ZqP5exrlgT8txzAdvjPuOxxG_YAzRDO6rOAzHRhXLVWA\"}"
+    }
+}
+
+{
+    "date": "2025-01-08 18:11:15",
+    "data": {
+        "id": "8E940419A8450701M",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-677eaf39efe57",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "8E940419A8450701M"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/8E940419A8450701M\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-08T17:00:43Z"
+    }
+}
+
+{
+    "date": "2025-01-13 09:17:51",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAIFaxBkkoFPWMs1GSam6KrAElnVtQ9cukJvPffHoM9EDSVLXiQjF1RQ48Dx1N7J06CZtjuFeJ1vqcqkcmN540xalstEKQ\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":32400,\"nonce\":\"2025-01-13T08:17:51ZRYLvhrdb8FcUkc9cXqW9EqLVEAjXvn4vRpSoACFvfEo\"}"
+    }
+}
+
+{
+    "date": "2025-01-13 09:17:52",
+    "data": {
+        "id": "183513408L905542X",
+        "status": "CREATED",
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/183513408L905542X",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/www.sandbox.paypal.com\/checkoutnow?token=183513408L905542X",
+                "rel": "approve",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/183513408L905542X",
+                "rel": "update",
+                "method": "PATCH"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v2\/checkout\/orders\/183513408L905542X\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ]
+    }
+}
+
+{
+    "date": "2025-01-13 09:18:14",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/disputes\/read-buyer https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAIFaxBkkoFPWMs1GSam6KrAElnVtQ9cukJvPffHoM9EDSVLXiQjF1RQ48Dx1N7J06CZtjuFeJ1vqcqkcmN540xalstEKQ\",\"token_type\":\"Bearer\",\"app_id\":\"APP-80W284485P519543T\",\"expires_in\":32377,\"nonce\":\"2025-01-13T08:17:51ZRYLvhrdb8FcUkc9cXqW9EqLVEAjXvn4vRpSoACFvfEo\"}"
+    }
+}
+
+{
+    "date": "2025-01-13 09:18:14",
+    "data": {
+        "id": "183513408L905542X",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "10.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-6784cc2f4529e",
+                "description": "Subscription for package ID: 3",
+                "amount": {
+                    "currency": "USD",
+                    "total": "10.00"
+                },
+                "payee": {
+                    "email": "testpaypal@jadesdev.com.ng",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Jades Test",
+                    "line1": "1 Main St",
+                    "city": "San Jose",
+                    "country_code": "US",
+                    "postal_code": "95131",
+                    "state": "CA",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|3|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Jades",
+                "surname": "Test"
+            },
+            "email_address": "jadestest@gmail.com",
+            "payer_id": "T4NSM3BZADUAJ",
+            "address": {
+                "country_code": "US"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "183513408L905542X"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/183513408L905542X",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.sandbox.paypal.com\/v1\/checkout\/orders\/183513408L905542X\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-13T08:17:52Z"
+    }
+}
+
+{
+    "date": "2025-01-14 19:16:54",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/checkout\/one-click-with-merchant-issued-token https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/payments\/partnerfee https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/services\/payments\/initiatepayment https:\/\/uri.paypal.com\/services\/customer\/merchant-integrations\/read https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAMHbMyIgVHIewFBUs2MX_J5Vfa7QMzNYW27rZJm7-xq5ai4d2jdNND0O0TGk0hVxrSgwf_mwqM_VJDyk4-jTdtBL3liBA\",\"token_type\":\"Bearer\",\"expires_in\":32399,\"nonce\":\"2025-01-14T18:16:53ZHzL0t3ZWh1xF5pcobjdm8hY3yyEedS6UwCUatETUvk4\"}"
+    }
+}
+
+{
+    "date": "2025-01-14 19:16:54",
+    "data": {
+        "id": "6TJ56433NX179161C",
+        "status": "CREATED",
+        "links": [
+            {
+                "href": "https:\/\/api.paypal.com\/v2\/checkout\/orders\/6TJ56433NX179161C",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/www.paypal.com\/checkoutnow?token=6TJ56433NX179161C",
+                "rel": "approve",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.paypal.com\/v2\/checkout\/orders\/6TJ56433NX179161C",
+                "rel": "update",
+                "method": "PATCH"
+            },
+            {
+                "href": "https:\/\/api.paypal.com\/v2\/checkout\/orders\/6TJ56433NX179161C\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ]
+    }
+}
+
+{
+    "date": "2025-01-14 19:22:49",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/checkout\/one-click-with-merchant-issued-token https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/payments\/partnerfee https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/services\/payments\/initiatepayment https:\/\/uri.paypal.com\/services\/customer\/merchant-integrations\/read https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAMHbMyIgVHIewFBUs2MX_J5Vfa7QMzNYW27rZJm7-xq5ai4d2jdNND0O0TGk0hVxrSgwf_mwqM_VJDyk4-jTdtBL3liBA\",\"token_type\":\"Bearer\",\"expires_in\":32044,\"nonce\":\"2025-01-14T18:16:53ZHzL0t3ZWh1xF5pcobjdm8hY3yyEedS6UwCUatETUvk4\"}"
+    }
+}
+
+{
+    "date": "2025-01-14 19:22:49",
+    "data": {
+        "id": "6TJ56433NX179161C",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-6786aa1586a41",
+                "description": "Subscription for package ID: 4",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "swiftcafe005@gmail.com",
+                    "payee_display_metadata": []
+                },
+                "shipping_address": {
+                    "recipient_name": "Umoh Moses",
+                    "line1": "No.17 Sam Mbakwe Avenue, World Bank Road, Owerri West L.G.A, Imo State",
+                    "city": "Owerri",
+                    "country_code": "LS",
+                    "postal_code": "460271",
+                    "state": "Imo",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|4|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Umoh",
+                "surname": "Moses"
+            },
+            "email_address": "umohmoses11@gmail.com",
+            "payer_id": "XEJ5AXSK7YUHY",
+            "address": {
+                "country_code": "LS"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "6TJ56433NX179161C"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.paypal.com\/v1\/checkout\/orders\/6TJ56433NX179161C",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.paypal.com\/v1\/checkout\/orders\/6TJ56433NX179161C\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-14T18:16:54Z"
+    }
+}
+
+{
+    "date": "2025-01-14 19:27:35",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/checkout\/one-click-with-merchant-issued-token https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/payments\/partnerfee https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/services\/payments\/initiatepayment https:\/\/uri.paypal.com\/services\/customer\/merchant-integrations\/read https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAMHbMyIgVHIewFBUs2MX_J5Vfa7QMzNYW27rZJm7-xq5ai4d2jdNND0O0TGk0hVxrSgwf_mwqM_VJDyk4-jTdtBL3liBA\",\"token_type\":\"Bearer\",\"expires_in\":31758,\"nonce\":\"2025-01-14T18:16:53ZHzL0t3ZWh1xF5pcobjdm8hY3yyEedS6UwCUatETUvk4\"}"
+    }
+}
+
+{
+    "date": "2025-01-14 19:27:36",
+    "data": {
+        "id": "62R72841B78772519",
+        "status": "CREATED",
+        "links": [
+            {
+                "href": "https:\/\/api.paypal.com\/v2\/checkout\/orders\/62R72841B78772519",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/www.paypal.com\/checkoutnow?token=62R72841B78772519",
+                "rel": "approve",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.paypal.com\/v2\/checkout\/orders\/62R72841B78772519",
+                "rel": "update",
+                "method": "PATCH"
+            },
+            {
+                "href": "https:\/\/api.paypal.com\/v2\/checkout\/orders\/62R72841B78772519\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ]
+    }
+}
+
+{
+    "date": "2025-01-14 19:27:48",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/checkout\/one-click-with-merchant-issued-token https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/payments\/partnerfee https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture openid https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/services\/payments\/initiatepayment https:\/\/uri.paypal.com\/services\/customer\/merchant-integrations\/read https:\/\/uri.paypal.com\/services\/applications\/webhooks\",\"access_token\":\"A21AAMHbMyIgVHIewFBUs2MX_J5Vfa7QMzNYW27rZJm7-xq5ai4d2jdNND0O0TGk0hVxrSgwf_mwqM_VJDyk4-jTdtBL3liBA\",\"token_type\":\"Bearer\",\"expires_in\":31745,\"nonce\":\"2025-01-14T18:16:53ZHzL0t3ZWh1xF5pcobjdm8hY3yyEedS6UwCUatETUvk4\"}"
+    }
+}
+
+{
+    "date": "2025-01-14 19:27:48",
+    "data": {
+        "id": "62R72841B78772519",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-6786ac9716dba",
+                "description": "Subscription for package ID: 4",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "swiftcafe005@gmail.com",
+                    "payee_display_metadata": []
+                },
+                "notify_url": "https:\/\/aihelpteam.com\/listeners\/paypal_ipn_listener",
+                "shipping_address": {
+                    "recipient_name": "Umoh Moses",
+                    "line1": "No.17 Sam Mbakwe Avenue, World Bank Road, Owerri West L.G.A, Imo State",
+                    "city": "Owerri",
+                    "country_code": "LS",
+                    "postal_code": "460271",
+                    "state": "Imo",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|4|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Umoh",
+                "surname": "Moses"
+            },
+            "email_address": "umohmoses11@gmail.com",
+            "payer_id": "XEJ5AXSK7YUHY",
+            "address": {
+                "country_code": "LS"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "62R72841B78772519"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.paypal.com\/v1\/checkout\/orders\/62R72841B78772519",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.paypal.com\/v1\/checkout\/orders\/62R72841B78772519\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-14T18:27:35Z"
+    }
+}
+
+{
+    "date": "2025-01-14 20:26:36",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/checkout\/one-click-with-merchant-issued-token https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/vault\/payment-tokens\/read https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/identity\/activities https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/services\/reporting\/search\/read https:\/\/uri.paypal.com\/services\/vault\/payment-tokens\/readwrite https:\/\/uri.paypal.com\/services\/customer\/merchant-integrations\/read https:\/\/uri.paypal.com\/services\/applications\/webhooks https:\/\/api.paypal.com\/v1\/payments\/refund https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/paypalhere openid https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture Braintree:Vault https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/uri.paypal.com\/services\/pricing\/quote-exchange-rates\/read https:\/\/uri.paypal.com\/services\/billing-agreements https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/api.paypal.com\/v1\/payments\/sale\/.*\/refund\",\"access_token\":\"A21AAMGY2jbo6UUDt8P2BK4Oj6cGufr-E7cJhdKqokFL9APCiS0FBNvPgyxkJrRkAHu27PhTL96Z7VpfHDoEuzLokHFHTGdxA\",\"token_type\":\"Bearer\",\"expires_in\":32400,\"nonce\":\"2025-01-14T19:26:36Z_aZ6kHMe9g98UKhE9JUTwJN4r3TEyPJARfoenHJvBlY\"}"
+    }
+}
+
+{
+    "date": "2025-01-14 20:26:37",
+    "data": {
+        "id": "99U0961125035040Y",
+        "status": "CREATED",
+        "links": [
+            {
+                "href": "https:\/\/api.paypal.com\/v2\/checkout\/orders\/99U0961125035040Y",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/www.paypal.com\/checkoutnow?token=99U0961125035040Y",
+                "rel": "approve",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.paypal.com\/v2\/checkout\/orders\/99U0961125035040Y",
+                "rel": "update",
+                "method": "PATCH"
+            },
+            {
+                "href": "https:\/\/api.paypal.com\/v2\/checkout\/orders\/99U0961125035040Y\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ]
+    }
+}
+
+{
+    "date": "2025-01-14 20:28:35",
+    "data": {
+        "token": "{\"scope\":\"https:\/\/uri.paypal.com\/services\/checkout\/one-click-with-merchant-issued-token https:\/\/uri.paypal.com\/services\/payments\/futurepayments https:\/\/uri.paypal.com\/services\/invoicing https:\/\/uri.paypal.com\/services\/vault\/payment-tokens\/read https:\/\/uri.paypal.com\/services\/payments\/realtimepayment https:\/\/uri.paypal.com\/services\/identity\/activities https:\/\/api.paypal.com\/v1\/vault\/credit-card https:\/\/api.paypal.com\/v1\/payments\/.* https:\/\/uri.paypal.com\/services\/reporting\/search\/read https:\/\/uri.paypal.com\/services\/vault\/payment-tokens\/readwrite https:\/\/uri.paypal.com\/services\/customer\/merchant-integrations\/read https:\/\/uri.paypal.com\/services\/applications\/webhooks https:\/\/api.paypal.com\/v1\/payments\/refund https:\/\/uri.paypal.com\/services\/disputes\/update-seller https:\/\/uri.paypal.com\/services\/paypalhere openid https:\/\/uri.paypal.com\/services\/payments\/payment\/authcapture Braintree:Vault https:\/\/uri.paypal.com\/services\/disputes\/read-seller https:\/\/uri.paypal.com\/services\/payments\/refund https:\/\/uri.paypal.com\/services\/pricing\/quote-exchange-rates\/read https:\/\/uri.paypal.com\/services\/billing-agreements https:\/\/uri.paypal.com\/payments\/payouts https:\/\/api.paypal.com\/v1\/vault\/credit-card\/.* https:\/\/uri.paypal.com\/services\/subscriptions https:\/\/api.paypal.com\/v1\/payments\/sale\/.*\/refund\",\"access_token\":\"A21AAMGY2jbo6UUDt8P2BK4Oj6cGufr-E7cJhdKqokFL9APCiS0FBNvPgyxkJrRkAHu27PhTL96Z7VpfHDoEuzLokHFHTGdxA\",\"token_type\":\"Bearer\",\"expires_in\":32281,\"nonce\":\"2025-01-14T19:26:36Z_aZ6kHMe9g98UKhE9JUTwJN4r3TEyPJARfoenHJvBlY\"}"
+    }
+}
+
+{
+    "date": "2025-01-14 20:28:36",
+    "data": {
+        "id": "99U0961125035040Y",
+        "status": "APPROVED",
+        "intent": "CAPTURE",
+        "gross_total_amount": {
+            "value": "5.00",
+            "currency": "USD"
+        },
+        "purchase_units": [
+            {
+                "reference_id": "sub-6786ba6c5edfb",
+                "description": "Subscription for package ID: 4",
+                "amount": {
+                    "currency": "USD",
+                    "total": "5.00"
+                },
+                "payee": {
+                    "email": "swiftcafe005@gmail.com",
+                    "payee_display_metadata": []
+                },
+                "notify_url": "https:\/\/aihelpteam.com\/listeners\/paypal_ipn_listener",
+                "shipping_address": {
+                    "recipient_name": "Umoh Moses",
+                    "line1": "No.17 Sam Mbakwe Avenue, World Bank Road, Owerri West L.G.A, Imo State",
+                    "city": "Owerri",
+                    "country_code": "LS",
+                    "postal_code": "460271",
+                    "state": "Imo",
+                    "type": "HOME_OR_WORK"
+                },
+                "custom": "16|4|monthly",
+                "status": "NOT_PROCESSED"
+            }
+        ],
+        "payer": {
+            "name": {
+                "given_name": "Umoh",
+                "surname": "Moses"
+            },
+            "email_address": "umohmoses11@gmail.com",
+            "payer_id": "XEJ5AXSK7YUHY",
+            "address": {
+                "country_code": "LS"
+            }
+        },
+        "metadata": {
+            "supplementary_data": [
+                {
+                    "name": "risk_correlation_id",
+                    "value": "99U0961125035040Y"
+                },
+                {
+                    "name": "external_channel",
+                    "value": "WEB"
+                },
+                {
+                    "name": "INITIATION_INTENT",
+                    "value": "SALE"
+                }
+            ]
+        },
+        "redirect_urls": {
+            "return_url": "https:\/\/aihelpteam.com\/pmt_paypal_standard\/paypal_standard_success",
+            "cancel_url": "https:\/\/aihelpteam.com\/packages\/all"
+        },
+        "links": [
+            {
+                "href": "https:\/\/api.paypal.com\/v1\/checkout\/orders\/99U0961125035040Y",
+                "rel": "self",
+                "method": "GET"
+            },
+            {
+                "href": "https:\/\/api.paypal.com\/v1\/checkout\/orders\/99U0961125035040Y\/capture",
+                "rel": "capture",
+                "method": "POST"
+            }
+        ],
+        "create_time": "2025-01-14T19:26:36Z"
+    }
+}
+

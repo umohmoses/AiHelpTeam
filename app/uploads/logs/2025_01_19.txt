@@ -1,0 +1,12 @@
+1|user|1||login_successful|2025-01-19 07:57:26
+1|user|1||company_profile_updated|2025-01-19 07:59:17
+3|user|3||login_successful|2025-01-19 16:28:19
+1|user|1||login_successful|2025-01-19 16:30:20
+1|user|1||user_password_changed|2025-01-19 16:34:40
+1|user|1||login_successful|2025-01-19 16:37:34
+1|user|1||ai_settings_updated|2025-01-19 16:39:40
+3|user|3||login_successful|2025-01-19 17:41:37
+3|user|3||widget_updated|2025-01-19 18:24:42
+3|user|3||login_successful|2025-01-19 20:36:12
+3|user|3||login_successful|2025-01-19 23:01:14
+3|user|3||login_successful|2025-01-19 23:41:14

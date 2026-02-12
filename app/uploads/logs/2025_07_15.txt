@@ -1,0 +1,10 @@
+1|user|1||login_successful|2025-07-15 05:29:42
+1|user|1||ai_settings_updated|2025-07-15 05:33:31
+1|user|1||ai_settings_updated|2025-07-15 05:34:30
+3|user|3||login_successful|2025-07-15 05:37:35
+3|user|3||login_successful|2025-07-15 07:14:15
+1|item|3||item_added|2025-07-15 07:17:07
+3|user|3||login_successful|2025-07-15 09:35:36
+2|item|3||item_added|2025-07-15 09:37:18
+3|item|3||item_added|2025-07-15 09:38:33
+3|user|3||login_successful|2025-07-15 12:56:53

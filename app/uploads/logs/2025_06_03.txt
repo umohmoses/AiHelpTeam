@@ -1,0 +1,2 @@
+1350|user|1||account_created|2025-06-03 15:54:34
+1350|user|1350||login_successful|2025-06-03 15:58:14

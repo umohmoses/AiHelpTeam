@@ -1,0 +1,5 @@
+Array
+(
+    [0] => short_code_with_number
+    [1] => 08140970926
+)

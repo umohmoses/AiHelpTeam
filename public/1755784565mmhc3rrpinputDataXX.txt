@@ -1,0 +1,13 @@
+Array
+(
+    [from] => 2348140970926
+    [message] => Cancel
+    [assistant_id] => asst_itHUpkLUmjWI1tOGH9GN6Nk2
+    [assistant_file_id] => 
+    [thread_id] => 
+    [chat_id] => 2234
+    [user_id] => 3
+    [chat_instructions] => Always respond support assistant. Get answers of users questions from the uploaded documents
+    [widget_id] => 
+    [start_from] => create_thread
+)

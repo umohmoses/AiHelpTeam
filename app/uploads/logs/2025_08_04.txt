@@ -1,0 +1,7 @@
+3|user|3||login_successful|2025-08-04 09:10:46
+3|item|3||item_deleted|2025-08-04 09:11:44
+1|item|3||item_deleted|2025-08-04 09:12:40
+2|item|3||item_deleted|2025-08-04 09:12:47
+4|item|3||item_updated|2025-08-04 09:15:56
+5|item|3||item_added|2025-08-04 09:19:27
+3|user|3||login_successful|2025-08-04 09:33:12

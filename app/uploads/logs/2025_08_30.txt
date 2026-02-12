@@ -1,0 +1,7 @@
+3|user|3||login_successful|2025-08-30 01:37:03
+3|user|3||login_successful|2025-08-30 09:09:05
+83|subscription|3||payment_added|2025-08-30 09:10:05
+1|user|1||login_successful|2025-08-30 09:12:16
+83|subscription|1||subscription_approved|2025-08-30 09:12:46
+1|user|1||email_template_updated|2025-08-30 09:16:30
+9|user|9||login_successful|2025-08-30 09:49:23

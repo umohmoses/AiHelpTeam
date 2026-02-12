@@ -1,0 +1,45 @@
+Array
+(
+    [success] => 1
+    [force_fail] => 1
+    [action] => COLLECTION
+    [value] => 4616
+    [social_network] => whatsapp
+    [cart] => Array
+        (
+            [cart] => stdClass Object
+                (
+                    [ccart_id] => 14
+                    [ccart_no] => 9012
+                    [ccart_added_by] => 2348140970926
+                    [source] => whatsapp
+                    [source_id] => 2348140970926
+                    [firstname] => Hello good afternoon
+                    [lastname] => Cancel
+                    [phone] => 08140970926
+                    [email] => What product do you sale
+                    [address] => What product do you sale
+                    [cpayment_link_uid] => m9hlsv5qy74gc0c
+                    [ccart_status_id] => 
+                    [ccart_date_added] => 2025-08-21 11:29:45
+                )
+
+            [items] => Array
+                (
+                )
+
+            [cart_total] => 0
+        )
+
+    [collection] => stdClass Object
+        (
+            [collection_id] => 10
+            [collection_no] => 4616
+            [collection_added_by] => 3
+            [collection_name] => Car Camera
+            [collection_slug] => car-camera
+            [collection_status_id] => 2
+            [collection_date_added] => 2025-08-17 23:50:44
+        )
+
+)

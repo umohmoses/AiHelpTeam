@@ -1,0 +1,5 @@
+3|user|3||login_successful|2026-02-12 15:08:27
+85|subscription|3||payment_added|2026-02-12 15:10:40
+1|user|1||login_successful|2026-02-12 15:14:34
+85|subscription|1||subscription_approved|2026-02-12 15:16:53
+3|user|3||login_successful|2026-02-12 16:25:37

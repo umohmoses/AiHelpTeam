@@ -1,0 +1,1 @@
+{"messaging_product":"whatsapp","to":"2348140970926","text":{"body":"If you need any assistance or have any questions about the files you uploaded, feel free to ask!"}}

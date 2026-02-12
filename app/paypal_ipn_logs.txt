@@ -1,0 +1,419 @@
+{
+    "date": "2025-01-03 09:12:23",
+    "data": []
+}
+
+{
+    "date": "2025-01-03 09:12:53",
+    "data": []
+}
+
+{
+    "date": "2025-01-03 09:20:39",
+    "data": {
+        "mc_gross": "5.00",
+        "protection_eligibility": "Eligible",
+        "address_status": "confirmed",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_street": "1 Main St",
+        "payment_date": "00:20:26 Jan 03, 2025 PST",
+        "payment_status": "Completed",
+        "charset": "UTF-8",
+        "address_zip": "95131",
+        "first_name": "Jades",
+        "mc_fee": "0.66",
+        "address_country_code": "US",
+        "address_name": "Jades Test",
+        "notify_version": "3.9",
+        "subscr_id": "I-VG664J6RRFKF",
+        "custom": "16|3|monthly",
+        "payer_status": "verified",
+        "business": "testpaypal@jadesdev.com.ng",
+        "address_country": "United States",
+        "address_city": "San Jose",
+        "verify_sign": "A41LmVKMoCeqtnyEzpq3qaWppplFAaSJ0qj-5MtgnGCetIpISdLcxa5P",
+        "payer_email": "jadestest@gmail.com",
+        "txn_id": "5SR17443JX2529841",
+        "payment_type": "instant",
+        "last_name": "Test",
+        "address_state": "CA",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "payment_fee": "0.66",
+        "receiver_id": "H6NGKSZW3GPTL",
+        "txn_type": "subscr_payment",
+        "item_name": "Monthly Subscription",
+        "mc_currency": "USD",
+        "residence_country": "US",
+        "test_ipn": "1",
+        "transaction_subject": "Monthly Subscription",
+        "payment_gross": "5.00",
+        "ipn_track_id": "f8923445d60dd"
+    }
+}
+
+{
+    "date": "2025-01-03 09:21:05",
+    "data": {
+        "txn_type": "subscr_signup",
+        "subscr_id": "I-VG664J6RRFKF",
+        "last_name": "Test",
+        "residence_country": "US",
+        "mc_currency": "USD",
+        "item_name": "Monthly Subscription",
+        "business": "testpaypal@jadesdev.com.ng",
+        "amount3": "5.00",
+        "recurring": "1",
+        "address_street": "1 Main St",
+        "verify_sign": "APk0c.6xvh3Wu-3C4qktScaFFIMWA7JrPCeEGQWx1ttfiy1Ar0YffTja",
+        "payer_status": "verified",
+        "test_ipn": "1",
+        "payer_email": "jadestest@gmail.com",
+        "address_status": "confirmed",
+        "first_name": "Jades",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "address_country_code": "US",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_city": "San Jose",
+        "reattempt": "1",
+        "address_state": "CA",
+        "subscr_date": "00:20:25 Jan 03, 2025 PST",
+        "address_zip": "95131",
+        "custom": "16|3|monthly",
+        "charset": "UTF-8",
+        "notify_version": "3.9",
+        "period3": "1 M",
+        "address_country": "United States",
+        "mc_amount3": "5.00",
+        "address_name": "Jades Test",
+        "ipn_track_id": "f8923445d60dd"
+    }
+}
+
+{
+    "date": "2025-01-03 09:30:47",
+    "data": []
+}
+
+{
+    "date": "2025-01-03 09:31:30",
+    "data": []
+}
+
+{
+    "date": "2025-01-03 09:34:06",
+    "data": null
+}
+
+{
+    "date": "2025-01-03 09:35:30",
+    "data": null
+}
+
+{
+    "date": "2025-01-03 09:36:01",
+    "data": null
+}
+
+{
+    "date": "2025-01-03 09:39:12",
+    "data": []
+}
+
+{
+    "date": "2025-01-03 09:44:54",
+    "data": []
+}
+
+{
+    "date": "2025-01-03 09:44:54",
+    "data": {
+        "status": "Missing custom field"
+    }
+}
+
+{
+    "date": "2025-01-03 09:46:34",
+    "data": {
+        "mc_gross": "5.00",
+        "protection_eligibility": "Eligible",
+        "address_status": "confirmed",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_street": "1 Main St",
+        "payment_date": "00:46:24 Jan 03, 2025 PST",
+        "payment_status": "Completed",
+        "charset": "UTF-8",
+        "address_zip": "95131",
+        "first_name": "Jades",
+        "mc_fee": "0.66",
+        "address_country_code": "US",
+        "address_name": "Jades Test",
+        "notify_version": "3.9",
+        "subscr_id": "I-AYB5L3W0TDWS",
+        "custom": "16|3|monthly",
+        "payer_status": "verified",
+        "business": "testpaypal@jadesdev.com.ng",
+        "address_country": "United States",
+        "address_city": "San Jose",
+        "verify_sign": "AtI-CDq9zEt9ovHq5newUHco35b4AwTMpa.FOb0wUVyh0K-Hgaaf32b1",
+        "payer_email": "jadestest@gmail.com",
+        "txn_id": "0C168488HN268493H",
+        "payment_type": "instant",
+        "last_name": "Test",
+        "address_state": "CA",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "payment_fee": "0.66",
+        "receiver_id": "H6NGKSZW3GPTL",
+        "txn_type": "subscr_payment",
+        "item_name": "Monthly Subscription",
+        "mc_currency": "USD",
+        "residence_country": "US",
+        "test_ipn": "1",
+        "transaction_subject": "Monthly Subscription",
+        "payment_gross": "5.00",
+        "ipn_track_id": "f83983026cdd8"
+    }
+}
+
+{
+    "date": "2025-01-03 09:46:34",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 1,
+        "received": "5.00"
+    }
+}
+
+{
+    "date": "2025-01-03 09:47:05",
+    "data": {
+        "txn_type": "subscr_signup",
+        "subscr_id": "I-AYB5L3W0TDWS",
+        "last_name": "Test",
+        "residence_country": "US",
+        "mc_currency": "USD",
+        "item_name": "Monthly Subscription",
+        "business": "testpaypal@jadesdev.com.ng",
+        "amount3": "5.00",
+        "recurring": "1",
+        "address_street": "1 Main St",
+        "verify_sign": "AXzLzKC7Bh8gEXzRVb5y8n-0fMEAAW.QOxN6jyQnh9lnScosJbS--AsI",
+        "payer_status": "verified",
+        "test_ipn": "1",
+        "payer_email": "jadestest@gmail.com",
+        "address_status": "confirmed",
+        "first_name": "Jades",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "address_country_code": "US",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_city": "San Jose",
+        "reattempt": "1",
+        "address_state": "CA",
+        "subscr_date": "00:46:23 Jan 03, 2025 PST",
+        "address_zip": "95131",
+        "custom": "16|3|monthly",
+        "charset": "UTF-8",
+        "notify_version": "3.9",
+        "period3": "1 M",
+        "address_country": "United States",
+        "mc_amount3": "5.00",
+        "address_name": "Jades Test",
+        "ipn_track_id": "f83983026cdd8"
+    }
+}
+
+{
+    "date": "2025-01-03 09:47:05",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 1,
+        "received": null
+    }
+}
+
+{
+    "date": "2025-01-03 09:52:47",
+    "data": {
+        "txn_type": "subscr_signup",
+        "subscr_id": "I-U9HM2CB59NKR",
+        "last_name": "Test",
+        "residence_country": "US",
+        "mc_currency": "USD",
+        "item_name": "Monthly Subscription",
+        "business": "testpaypal@jadesdev.com.ng",
+        "amount3": "1.00",
+        "recurring": "1",
+        "address_street": "1 Main St",
+        "verify_sign": "AASzyL5CrabrvXMpM6GA4eeXaiKXAgeifX6ZfjEX8KQbgOgp3rlk8Jsa",
+        "payer_status": "verified",
+        "test_ipn": "1",
+        "payer_email": "jadestest@gmail.com",
+        "address_status": "confirmed",
+        "first_name": "Jades",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "address_country_code": "US",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_city": "San Jose",
+        "reattempt": "1",
+        "address_state": "CA",
+        "subscr_date": "00:52:39 Jan 03, 2025 PST",
+        "address_zip": "95131",
+        "custom": "16|3|monthly",
+        "charset": "UTF-8",
+        "notify_version": "3.9",
+        "period3": "1 M",
+        "address_country": "United States",
+        "mc_amount3": "1.00",
+        "address_name": "Jades Test",
+        "ipn_track_id": "f924659fb1777"
+    }
+}
+
+{
+    "date": "2025-01-03 09:52:47",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 1,
+        "received": null
+    }
+}
+
+{
+    "date": "2025-01-03 09:52:53",
+    "data": {
+        "mc_gross": "1.00",
+        "protection_eligibility": "Eligible",
+        "address_status": "confirmed",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_street": "1 Main St",
+        "payment_date": "00:52:40 Jan 03, 2025 PST",
+        "payment_status": "Completed",
+        "charset": "UTF-8",
+        "address_zip": "95131",
+        "first_name": "Jades",
+        "mc_fee": "0.52",
+        "address_country_code": "US",
+        "address_name": "Jades Test",
+        "notify_version": "3.9",
+        "subscr_id": "I-U9HM2CB59NKR",
+        "custom": "16|3|monthly",
+        "payer_status": "verified",
+        "business": "testpaypal@jadesdev.com.ng",
+        "address_country": "United States",
+        "address_city": "San Jose",
+        "verify_sign": "AOHboTRh7WyWByCcaTQ2YECu7C2WAFtjT3amEhrTJrE0vw54sP1SDtgu",
+        "payer_email": "jadestest@gmail.com",
+        "txn_id": "1U377281CP209613H",
+        "payment_type": "instant",
+        "last_name": "Test",
+        "address_state": "CA",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "payment_fee": "0.52",
+        "receiver_id": "H6NGKSZW3GPTL",
+        "txn_type": "subscr_payment",
+        "item_name": "Monthly Subscription",
+        "mc_currency": "USD",
+        "residence_country": "US",
+        "test_ipn": "1",
+        "transaction_subject": "Monthly Subscription",
+        "payment_gross": "1.00",
+        "ipn_track_id": "f924659fb1777"
+    }
+}
+
+{
+    "date": "2025-01-03 09:52:53",
+    "data": {
+        "status": "Invalid receiver email"
+    }
+}
+
+{
+    "date": "2025-01-03 09:55:45",
+    "data": {
+        "mc_gross": "1.00",
+        "protection_eligibility": "Eligible",
+        "address_status": "confirmed",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_street": "1 Main St",
+        "payment_date": "00:55:18 Jan 03, 2025 PST",
+        "payment_status": "Completed",
+        "charset": "UTF-8",
+        "address_zip": "95131",
+        "first_name": "Jades",
+        "mc_fee": "0.52",
+        "address_country_code": "US",
+        "address_name": "Jades Test",
+        "notify_version": "3.9",
+        "subscr_id": "I-H7W4F7H1X1MS",
+        "custom": "16|3|monthly",
+        "payer_status": "verified",
+        "business": "testpaypal@jadesdev.com.ng",
+        "address_country": "United States",
+        "address_city": "San Jose",
+        "verify_sign": "AOH.JxXLRThnyE4tyiz8f.cTKbR2ASO4uhjGnVdnYuyJ4h2XNcSQtyRn",
+        "payer_email": "jadestest@gmail.com",
+        "txn_id": "6S440974GW972842H",
+        "payment_type": "instant",
+        "last_name": "Test",
+        "address_state": "CA",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "payment_fee": "0.52",
+        "receiver_id": "H6NGKSZW3GPTL",
+        "txn_type": "subscr_payment",
+        "item_name": "Monthly Subscription",
+        "mc_currency": "USD",
+        "residence_country": "US",
+        "test_ipn": "1",
+        "transaction_subject": "Monthly Subscription",
+        "payment_gross": "1.00",
+        "ipn_track_id": "f445721f2ab55"
+    }
+}
+
+{
+    "date": "2025-01-03 09:56:05",
+    "data": {
+        "txn_type": "subscr_signup",
+        "subscr_id": "I-H7W4F7H1X1MS",
+        "last_name": "Test",
+        "residence_country": "US",
+        "mc_currency": "USD",
+        "item_name": "Monthly Subscription",
+        "business": "testpaypal@jadesdev.com.ng",
+        "amount3": "1.00",
+        "recurring": "1",
+        "address_street": "1 Main St",
+        "verify_sign": "AFe8SRo0RnXYPgKJ9baHubmmAGaTAgIyEujBEnB5lMsAu3-YJyLKOM9t",
+        "payer_status": "verified",
+        "test_ipn": "1",
+        "payer_email": "jadestest@gmail.com",
+        "address_status": "confirmed",
+        "first_name": "Jades",
+        "receiver_email": "testpaypal@jadesdev.com.ng",
+        "address_country_code": "US",
+        "payer_id": "T4NSM3BZADUAJ",
+        "address_city": "San Jose",
+        "reattempt": "1",
+        "address_state": "CA",
+        "subscr_date": "00:55:17 Jan 03, 2025 PST",
+        "address_zip": "95131",
+        "custom": "16|3|monthly",
+        "charset": "UTF-8",
+        "notify_version": "3.9",
+        "period3": "1 M",
+        "address_country": "United States",
+        "mc_amount3": "1.00",
+        "address_name": "Jades Test",
+        "ipn_track_id": "f445721f2ab55"
+    }
+}
+
+{
+    "date": "2025-01-03 09:56:05",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 1,
+        "received": null
+    }
+}
+

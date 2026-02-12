@@ -1,0 +1,30 @@
+{
+    "background_color": "#ffffff",
+    "dir": "ltr",
+    "display": "standalone",
+    "name": "EmbedAI",
+    "orientation": "any",
+    "scope": "/",
+    "short_name": "embedai",
+    "start_url": "/",
+    "theme_color": "#2196f3",
+    "icons": [
+        {
+            "src": "/web/i/192x192.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/web/i/128x128.png",
+            "type": "image/png",
+            "sizes": "128x128"
+        },
+        {
+            "src": "http://localhost/embedai/public/template/assets/images/default_favicon.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ],
+    "id": "embedai",
+    "description": "Qorem ipsum dolor sit amet, consectetur adipiscing elit aut elit tellus luctus nec ulla corper mattis aulvinar daibus leo."
+}

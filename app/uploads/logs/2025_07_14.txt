@@ -1,0 +1,5 @@
+1350|user|1350||login_successful|2025-07-14 23:09:06
+62|subscription|1350||payment_added|2025-07-14 23:14:52
+63|subscription|1350||payment_added|2025-07-14 23:19:14
+1|user|1||login_successful|2025-07-14 23:20:52
+63|subscription|1||subscription_approved|2025-07-14 23:25:48

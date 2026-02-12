@@ -1,0 +1,58 @@
+Array
+(
+    [messaging_product] => whatsapp
+    [to] => 2348140970926
+    [type] => interactive
+    [interactive] => Array
+        (
+            [type] => list
+            [body] => Array
+                (
+                    [text] => Please choose a collection:
+                )
+
+            [action] => Array
+                (
+                    [button] => Select Collection
+                    [sections] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [title] => Collections
+                                    [rows] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [id] => COLLECTION4616
+                                                    [title] => Car Camera
+                                                )
+
+                                            [1] => Array
+                                                (
+                                                    [id] => COLLECTION8586
+                                                    [title] => Car Washing Machine
+                                                )
+
+                                            [2] => Array
+                                                (
+                                                    [id] => COLLECTION5903
+                                                    [title] => GPRS Car Tracker
+                                                )
+
+                                            [3] => Array
+                                                (
+                                                    [id] => COLLECTION3365
+                                                    [title] => theBunker
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+        )
+
+)

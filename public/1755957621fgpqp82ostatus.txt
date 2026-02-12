@@ -1,0 +1,1 @@
+{"entry": [{"id": "1127211005867910", "time": 1755957620, "changes": [{"value": {"event": "ACCOUNT_DELETED"}, "field": "account_update"}]}], "object": "whatsapp_business_account"}

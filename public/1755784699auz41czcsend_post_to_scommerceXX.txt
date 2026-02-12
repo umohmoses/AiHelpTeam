@@ -1,0 +1,67 @@
+stdClass Object
+(
+    [citem_id] => 10
+    [citem_no] => 9402
+    [citem_added_by] => 3
+    [collection_id] => 10
+    [citem_name] => Dashboard Camera
+    [citem_slug] => dashboard-camera-dash-cam
+    [citem_image] => Screenshot_2.jpg
+    [citem_quantity] => -1
+    [citem_cost] => 100.00
+    [citem_description] => <h3 data-start="249" data-end="299"><strong data-start="253" data-end="297">Dashboard Camera (Dash Cam) &ndash; ₦55,000</strong></h3>
+<p data-start="301" data-end="572"><strong data-start="301" data-end="317">Description:</strong><br data-start="317" data-end="320" /> A reliable and versatile <strong data-start="345" data-end="362">in-car camera</strong> designed to record driving activities in <strong data-start="404" data-end="428">high definition (HD)</strong>. It is compact, easy to install, and provides crystal-clear footage of your journey, whether for <strong data-start="526" data-end="569">security, evidence, or creative content</strong>.</p>
+<p data-start="574" data-end="589"><strong data-start="574" data-end="587">Features:</strong></p>
+<ul data-start="590" data-end="1470">
+<li data-start="590" data-end="673">
+<p data-start="592" data-end="673"><strong data-start="592" data-end="627">High-Definition Video Recording</strong> &ndash; captures road activities in clear detail.</p>
+</li>
+<li data-start="674" data-end="745">
+<p data-start="676" data-end="745"><strong data-start="676" data-end="695">Wide-Angle Lens</strong> &ndash; covers more area for comprehensive recording.</p>
+</li>
+<li data-start="746" data-end="828">
+<p data-start="748" data-end="828"><strong data-start="748" data-end="766">Loop Recording</strong> &ndash; automatically overwrites old footage when memory is full.</p>
+</li>
+<li data-start="829" data-end="933">
+<p data-start="831" data-end="933"><strong data-start="831" data-end="854">G-Sensor Technology</strong> &ndash; detects sudden impacts or accidents and locks footage to prevent deletion.</p>
+</li>
+<li data-start="934" data-end="1019">
+<p data-start="936" data-end="1019"><strong data-start="936" data-end="952">Night Vision</strong> &ndash; ensures visibility and recording even in low-light conditions.</p>
+</li>
+<li data-start="1020" data-end="1191">
+<p data-start="1022" data-end="1191"><strong data-start="1022" data-end="1057">Optional Reverse Camera Support</strong> &ndash; some models can be connected to a rear camera, assisting with <strong data-start="1122" data-end="1147">parking and reversing</strong> while recording from both front and back.</p>
+</li>
+<li data-start="1192" data-end="1326">
+<p data-start="1194" data-end="1326"><strong data-start="1194" data-end="1214">Travel Recording</strong> &ndash; perfect for creating <strong data-start="1238" data-end="1263">travel and tour vlogs</strong>, capturing scenic drives, road trips, and exciting journeys.</p>
+</li>
+<li data-start="1327" data-end="1403">
+<p data-start="1329" data-end="1403"><strong data-start="1329" data-end="1348">Audio Recording</strong> &ndash; records sounds inside the vehicle alongside video.</p>
+</li>
+<li data-start="1404" data-end="1470">
+<p data-start="1406" data-end="1470"><strong data-start="1406" data-end="1427">Date &amp; Time Stamp</strong> &ndash; for accurate records during incidents.</p>
+</li>
+</ul>
+<p data-start="1472" data-end="1489"><strong data-start="1472" data-end="1487">Importance:</strong></p>
+<ul data-start="1490" data-end="1956">
+<li data-start="1490" data-end="1564">
+<p data-start="1492" data-end="1564">Provides <strong data-start="1501" data-end="1513">evidence</strong> in case of accidents, disputes, or false claims.</p>
+</li>
+<li data-start="1565" data-end="1620">
+<p data-start="1567" data-end="1620">Enhances <strong data-start="1576" data-end="1601">driver accountability</strong> and road safety.</p>
+</li>
+<li data-start="1621" data-end="1687">
+<p data-start="1623" data-end="1687">Helps with <strong data-start="1634" data-end="1654">insurance claims</strong> by providing verifiable proof.</p>
+</li>
+<li data-start="1688" data-end="1809">
+<p data-start="1690" data-end="1809">Useful for <strong data-start="1701" data-end="1752">content creators, travel vloggers, and tourists</strong> who want to capture beautiful road trips and journeys.</p>
+</li>
+<li data-start="1810" data-end="1887">
+<p data-start="1812" data-end="1887">Assists drivers with <strong data-start="1833" data-end="1852">reverse parking</strong> (if connected to a rear camera).</p>
+</li>
+<li data-start="1888" data-end="1956">
+<p data-start="1890" data-end="1956">A must-have tool for both <strong data-start="1916" data-end="1941">safety and creativity</strong> on the road.</p>
+</li>
+</ul>
+    [citem_status_id] => 2
+    [citem_date_added] => 2025-08-18 01:15:32
+)

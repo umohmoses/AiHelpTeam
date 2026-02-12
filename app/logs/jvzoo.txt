@@ -1,0 +1,1180 @@
+{
+    "date": "2025-01-13 09:54:08",
+    "data": []
+}
+
+{
+    "date": "2025-01-13 09:56:15",
+    "data": []
+}
+
+{
+    "date": "2025-01-13 09:56:45",
+    "data": []
+}
+
+{
+    "date": "2025-01-13 09:57:19",
+    "data": []
+}
+
+{
+    "date": "2025-01-13 10:06:53",
+    "data": {
+        "w": "qw"
+    }
+}
+
+{
+    "date": "2025-01-13 10:21:50",
+    "data": {
+        "ctransvendor": "vendor_001",
+        "ctransamount": "47.00",
+        "ctransreceipt": "JVZ123456789",
+        "ctranstime": "1613419768",
+        "caffitid": "potd",
+        "ccustemail": "joe@test.com",
+        "cprodtitle": "Test Product",
+        "cprodtype": "STANDARD",
+        "ctransaction": "SALE",
+        "ccustcc": "US",
+        "ccustname": "Joe Smith",
+        "cproditem": "45",
+        "cvendthru": "custom_tracking_data",
+        "cverify": "ABCD1234",
+        "ccuststate": "CA",
+        "ctransaffiliate": "affiliate_001",
+        "ctranspaymentmethod": "PYPL",
+        "cupsellreceipt": "JVZ987654321"
+    }
+}
+
+{
+    "date": "2025-01-13 10:23:44",
+    "data": {
+        "ccuststate": "CA",
+        "cproditem": "45",
+        "ctransamount": "47.00",
+        "ctransvendor": "vendor_001",
+        "ccustemail": "joe@test.com",
+        "ctranstime": "1613419768",
+        "cvendthru": "custom_tracking_data",
+        "cverify": "ABCD1234",
+        "ccustname": "Joe Smith",
+        "cprodtype": "STANDARD",
+        "ctranspaymentmethod": "PYPL",
+        "cprodtitle": "Test Product",
+        "ccustcc": "US",
+        "ctransaction": "SALE",
+        "ctransaffiliate": "affiliate_001",
+        "ctransreceipt": "JVZ123456789",
+        "cupsellreceipt": "JVZ987654321",
+        "caffitid": "potd"
+    }
+}
+
+{
+    "date": "2025-01-13 10:24:43",
+    "data": {
+        "ctransvendor": "vendor_001",
+        "cupsellreceipt": "JVZ987654321",
+        "caffitid": "potd",
+        "cprodtitle": "Test Product",
+        "ctransaction": "SALE",
+        "ctransamount": "47.00",
+        "ctransreceipt": "JVZ123456789",
+        "cvendthru": "custom_tracking_data",
+        "cverify": "ABCD1234",
+        "ccuststate": "CA",
+        "cproditem": "45",
+        "cprodtype": "STANDARD",
+        "ctransaffiliate": "affiliate_001",
+        "ctranspaymentmethod": "PYPL",
+        "ccustcc": "US",
+        "ccustemail": "joe@test.com",
+        "ccustname": "Joe Smith",
+        "ctranstime": "1613419768"
+    }
+}
+
+{
+    "date": "2025-01-13 10:24:58",
+    "data": {
+        "caffitid": "potd",
+        "ccustemail": "joe@test.com",
+        "cprodtype": "STANDARD",
+        "ctransaffiliate": "affiliate_001",
+        "cverify": "ABCD1234",
+        "ctranspaymentmethod": "PYPL",
+        "cvendthru": "custom_tracking_data",
+        "ccustcc": "US",
+        "ctransaction": "SALE",
+        "ctransamount": "47.00",
+        "ctransvendor": "vendor_001",
+        "ccustname": "Joe Smith",
+        "ccuststate": "CA",
+        "cproditem": "45",
+        "cprodtitle": "Test Product",
+        "ctransreceipt": "JVZ123456789",
+        "ctranstime": "1613419768",
+        "cupsellreceipt": "JVZ987654321"
+    }
+}
+
+{
+    "date": "2025-01-13 10:53:19",
+    "data": {
+        "caffitid": "potd",
+        "cprodtype": "STANDARD",
+        "ctransamount": "47.00",
+        "ctransvendor": "vendor_001",
+        "ccustcc": "US",
+        "ccustemail": "joe@test.com",
+        "ccustname": "Joe Smith",
+        "ccuststate": "CA",
+        "cprodtitle": "Test Product",
+        "cproditem": "45",
+        "ctransaffiliate": "affiliate_001",
+        "ctranstime": "1613419768",
+        "cvendthru": "custom_tracking_data",
+        "ctransaction": "SALE",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "JVZ123456789",
+        "cupsellreceipt": "JVZ987654321",
+        "cverify": "ABCD1234"
+    }
+}
+
+{
+    "date": "2025-01-13 10:55:29",
+    "data": []
+}
+
+{
+    "date": "2025-01-13 10:55:34",
+    "data": []
+}
+
+{
+    "date": "2025-01-13 10:55:35",
+    "data": []
+}
+
+{
+    "date": "2025-01-13 10:55:35",
+    "data": []
+}
+
+{
+    "date": "2025-01-13 11:00:43",
+    "data": {
+        "ccustname": "Joe Smith",
+        "cprodtype": "STANDARD",
+        "ctransaction": "SALE",
+        "cvendthru": "custom_tracking_data",
+        "cverify": "ABCD1234",
+        "ctransaffiliate": "affiliate_001",
+        "ctransreceipt": "JVZ123456789",
+        "ctranstime": "1613419768",
+        "caffitid": "potd",
+        "ccustcc": "US",
+        "ccuststate": "CA",
+        "ctransamount": "47.00",
+        "ctranspaymentmethod": "PYPL",
+        "ccustemail": "joe@test.com",
+        "cproditem": "45",
+        "cprodtitle": "Test Product",
+        "ctransvendor": "vendor_001",
+        "cupsellreceipt": "JVZ987654321"
+    }
+}
+
+{
+    "date": "2025-01-13 11:00:43",
+    "data": {
+        "status": "invalid user "
+    }
+}
+
+{
+    "date": "2025-01-13 11:02:07",
+    "data": {
+        "ccustname": "Joe Smith",
+        "cprodtitle": "Test Product",
+        "ctransvendor": "vendor_001",
+        "ccustemail": "joe@test.com",
+        "cprodtype": "STANDARD",
+        "ctransaffiliate": "affiliate_001",
+        "ctransreceipt": "JVZ123456789",
+        "cupsellreceipt": "JVZ987654321",
+        "cverify": "ABCD1234",
+        "ccustcc": "US",
+        "caffitid": "potd",
+        "ccuststate": "CA",
+        "cproditem": "45",
+        "ctransaction": "SALE",
+        "ctransamount": "47.00",
+        "ctranspaymentmethod": "PYPL",
+        "ctranstime": "1613419768",
+        "cvendthru": "custom_tracking_data"
+    }
+}
+
+{
+    "date": "2025-01-13 11:02:07",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 10,
+        "received": "47.00"
+    }
+}
+
+{
+    "date": "2025-01-13 11:02:23",
+    "data": {
+        "ccuststate": "CA",
+        "ctransaction": "SALE",
+        "ctransamount": "10.00",
+        "ctranstime": "1613419768",
+        "cupsellreceipt": "JVZ987654321",
+        "cprodtitle": "Test Product",
+        "ctransaffiliate": "affiliate_001",
+        "ctransreceipt": "JVZ123456789",
+        "ctransvendor": "vendor_001",
+        "caffitid": "potd",
+        "ccustcc": "US",
+        "ccustname": "Joe Smith",
+        "cprodtype": "STANDARD",
+        "ctranspaymentmethod": "PYPL",
+        "cvendthru": "custom_tracking_data",
+        "cverify": "ABCD1234",
+        "ccustemail": "joe@test.com",
+        "cproditem": "45"
+    }
+}
+
+{
+    "date": "2025-01-13 11:08:44",
+    "data": {
+        "ctransamount": "10.00",
+        "ctranspaymentmethod": "PYPL",
+        "ctranstime": "1613419768",
+        "cvendthru": "custom_tracking_data",
+        "ccustcc": "US",
+        "ccustname": "Joe Smith",
+        "ctransaction": "SALE",
+        "cverify": "ABCD1234",
+        "caffitid": "potd",
+        "cproditem": "45",
+        "cprodtype": "STANDARD",
+        "cprodtitle": "Test Product",
+        "ctransaffiliate": "affiliate_001",
+        "ctransreceipt": "JVZ123456789",
+        "ctransvendor": "vendor_001",
+        "cupsellreceipt": "JVZ987654321",
+        "ccustemail": "joe@test.com",
+        "ccuststate": "CA"
+    }
+}
+
+{
+    "date": "2025-01-13 11:09:07",
+    "data": {
+        "ctransamount": "10.00",
+        "ctransaffiliate": "affiliate_001",
+        "ccustcc": "US",
+        "ccustname": "Joe Smith",
+        "ccuststate": "CA",
+        "cprodtitle": "Test Product",
+        "cprodtype": "STANDARD",
+        "ctransaction": "SALE",
+        "caffitid": "potd",
+        "cproditem": "45",
+        "ctransreceipt": "JVZ123456789",
+        "ctranstime": "1613419768",
+        "ctransvendor": "vendor_001",
+        "cvendthru": "custom_tracking_data",
+        "ccustemail": "info@dilon.ng",
+        "ctranspaymentmethod": "PYPL",
+        "cupsellreceipt": "JVZ987654321",
+        "cverify": "ABCD1234"
+    }
+}
+
+{
+    "date": "2025-01-13 11:10:12",
+    "data": {
+        "ctransvendor": "vendor_001",
+        "cverify": "ABCD1234",
+        "cprodtype": "STANDARD",
+        "ctransreceipt": "JVZ123456789",
+        "ccuststate": "CA",
+        "ctransamount": "10.00",
+        "ccustcc": "US",
+        "ccustname": "Joe Smith",
+        "cprodtitle": "Test Product",
+        "cupsellreceipt": "JVZ987654321",
+        "cvendthru": "custom_tracking_data",
+        "caffitid": "potd",
+        "ccustemail": "info@dilon.ng",
+        "ctransaffiliate": "affiliate_001",
+        "ctranspaymentmethod": "PYPL",
+        "ctranstime": "1613419768",
+        "cproditem": "45",
+        "ctransaction": "SALE"
+    }
+}
+
+{
+    "date": "2025-01-13 11:10:46",
+    "data": {
+        "ctransamount": "10.00",
+        "cverify": "ABCD1234",
+        "ccustcc": "US",
+        "ctransaction": "SALE",
+        "ctransreceipt": "JVZ123456789",
+        "cvendthru": "custom_tracking_data",
+        "ccustemail": "info@dilon.ng",
+        "cprodtitle": "Test Product",
+        "cprodtype": "STANDARD",
+        "cupsellreceipt": "JVZ987654321",
+        "ctransaffiliate": "affiliate_001",
+        "ctranspaymentmethod": "PYPL",
+        "ctranstime": "1613419768",
+        "ctransvendor": "vendor_001",
+        "caffitid": "potd",
+        "ccustname": "Joe Smith",
+        "ccuststate": "CA",
+        "cproditem": "45"
+    }
+}
+
+{
+    "date": "2025-01-13 11:11:00",
+    "data": {
+        "ccustemail": "info@dilon.ng",
+        "cverify": "ABCD1234",
+        "ctransaction": "SALE",
+        "ctransamount": "10.00",
+        "ctranspaymentmethod": "PYPL",
+        "cvendthru": "custom_tracking_data",
+        "ccuststate": "CA",
+        "cprodtitle": "Test Product",
+        "ccustname": "Joe Smith",
+        "ctransaffiliate": "affiliate_001",
+        "ctransreceipt": "JVZ123456789",
+        "ctranstime": "1613419768",
+        "caffitid": "potd",
+        "ccustcc": "US",
+        "ctransvendor": "vendor_001",
+        "cupsellreceipt": "JVZ987654321",
+        "cproditem": "45",
+        "cprodtype": "STANDARD"
+    }
+}
+
+{
+    "date": "2025-01-13 11:11:55",
+    "data": {
+        "ccustcc": "US",
+        "ctranspaymentmethod": "PYPL",
+        "cverify": "ABCD1234",
+        "ctransvendor": "vendor_001",
+        "cupsellreceipt": "JVZ987654321",
+        "caffitid": "potd",
+        "cproditem": "45",
+        "cprodtype": "STANDARD",
+        "ctranstime": "1613419768",
+        "ccustemail": "info@dilon.ng",
+        "ccuststate": "CA",
+        "cprodtitle": "Test Product",
+        "cvendthru": "custom_tracking_data",
+        "ctransreceipt": "JVZ123456789",
+        "ccustname": "Joe Smith",
+        "ctransaction": "SALE",
+        "ctransaffiliate": "affiliate_001",
+        "ctransamount": "10.00"
+    }
+}
+
+{
+    "date": "2025-01-13 11:13:19",
+    "data": {
+        "caffitid": "potd",
+        "ccustcc": "US",
+        "ccustemail": "info@dilon.ng",
+        "ctransaction": "SALE",
+        "cvendthru": "custom_tracking_data",
+        "cproditem": "45",
+        "cprodtitle": "Test Product",
+        "ctransamount": "10.00",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "JVZ123456789",
+        "ctranstime": "1613419768",
+        "ctransvendor": "vendor_001",
+        "ccustname": "Joe Smith",
+        "ccuststate": "CA",
+        "cprodtype": "STANDARD",
+        "ctransaffiliate": "affiliate_001",
+        "cupsellreceipt": "JVZ987654321",
+        "cverify": "ABCD1234"
+    }
+}
+
+{
+    "date": "2025-01-13 11:13:52",
+    "data": {
+        "ccustcc": "US",
+        "cproditem": "45",
+        "cprodtitle": "Test Product",
+        "ctransaction": "SALE",
+        "ctransaffiliate": "affiliate_001",
+        "ctransamount": "10.00",
+        "ccustname": "Joe Smith",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "JVZ123456789",
+        "cupsellreceipt": "JVZ987654321",
+        "caffitid": "potd",
+        "ccustemail": "joe@test.com",
+        "ccuststate": "CA",
+        "cprodtype": "STANDARD",
+        "ctranstime": "1613419768",
+        "ctransvendor": "vendor_001",
+        "cvendthru": "custom_tracking_data",
+        "cverify": "ABCD1234"
+    }
+}
+
+{
+    "date": "2025-01-13 11:26:17",
+    "data": {
+        "ctransaction": "SALE",
+        "ctransvendor": "vendor_001",
+        "cvendthru": "custom_tracking_data",
+        "ccustcc": "US",
+        "ccustname": "Joe Smith",
+        "ctransreceipt": "JVZ123456789",
+        "caffitid": "potd",
+        "cprodtype": "STANDARD",
+        "ctransaffiliate": "affiliate_001",
+        "ctransamount": "10.00",
+        "cupsellreceipt": "JVZ987654321",
+        "ctranstime": "1613419768",
+        "cverify": "ABCD1234",
+        "ccustemail": "joe@test.com",
+        "ccuststate": "CA",
+        "cproditem": "45",
+        "cprodtitle": "Test Product",
+        "ctranspaymentmethod": "PYPL"
+    }
+}
+
+{
+    "date": "2025-01-13 11:27:08",
+    "data": {
+        "ccustcc": "US",
+        "ccuststate": "CA",
+        "cprodtitle": "Test Product",
+        "cprodtype": "STANDARD",
+        "ctransvendor": "vendor_001",
+        "cupsellreceipt": "JVZ987654321",
+        "caffitid": "potd",
+        "ctransamount": "10.00",
+        "ctransreceipt": "JVZ123456789",
+        "cverify": "ABCD1234",
+        "ccustname": "Joe Smith",
+        "ctranspaymentmethod": "PYPL",
+        "ctranstime": "1613419768",
+        "cvendthru": "custom_tracking_data",
+        "ccustemail": "joe@test.com",
+        "cproditem": "45",
+        "ctransaction": "SALE",
+        "ctransaffiliate": "affiliate_001"
+    }
+}
+
+{
+    "date": "2025-01-13 11:28:43",
+    "data": {
+        "ctransaction": "SALE",
+        "ctransreceipt": "JVZ123456789",
+        "cupsellreceipt": "JVZ987654321",
+        "cverify": "ABCD1234",
+        "caffitid": "potd",
+        "ccustcc": "US",
+        "ccustemail": "joe@test.com",
+        "ccuststate": "CA",
+        "ctransamount": "10.00",
+        "ctranstime": "1613419768",
+        "ctransvendor": "vendor_001",
+        "cvendthru": "custom_tracking_data",
+        "ccustname": "Joe Smith",
+        "cprodtype": "STANDARD",
+        "ctransaffiliate": "affiliate_001",
+        "cproditem": "45",
+        "cprodtitle": "Test Product",
+        "ctranspaymentmethod": "PYPL"
+    }
+}
+
+{
+    "date": "2025-01-13 11:28:43",
+    "data": {
+        "status": "invalid user "
+    }
+}
+
+{
+    "date": "2025-01-14 10:18:29",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "NG",
+        "ccustemail": "opportunitiesexposition@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "SALE",
+        "ctransaffiliate": "0",
+        "ctransamount": "10.00",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "4W609755AY3796749",
+        "ctranstime": "1736846296",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "41AC8ACB"
+    }
+}
+
+{
+    "date": "2025-01-14 10:18:29",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 30,
+        "received": "10.00"
+    }
+}
+
+{
+    "date": "2025-01-16 23:50:04",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "NG",
+        "ccustemail": "bizexposition@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "SALE",
+        "ctransaffiliate": "0",
+        "ctransamount": "0.10",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "0GF15564W1339831T",
+        "ctranstime": "1737067792",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "59FFE681"
+    }
+}
+
+{
+    "date": "2025-01-16 23:50:04",
+    "data": {
+        "calculated_sign": "9de69fcef5de5efd9fc8661caa6b6ee81ccafe33"
+    }
+}
+
+{
+    "date": "2025-01-16 23:50:04",
+    "data": {
+        "status": "invalid user "
+    }
+}
+
+{
+    "date": "2025-01-17 00:18:59",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "NG",
+        "ccustemail": "bizexposition@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "CANCEL-REBILL",
+        "ctransaffiliate": "0",
+        "ctransamount": "0.10",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "0GF15564W1339831T",
+        "ctranstime": "1737067792",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "3444E437"
+    }
+}
+
+{
+    "date": "2025-01-17 00:18:59",
+    "data": {
+        "calculated_sign": "93695847c28c413522d1ec62571a7d3092962ef6"
+    }
+}
+
+{
+    "date": "2025-01-17 09:00:57",
+    "data": {
+        "ccustname": "Joe Smith",
+        "ccuststate": "CA",
+        "ctransaffiliate": "affiliate_001",
+        "ctransamount": "10.00",
+        "ctransvendor": "vendor_001",
+        "cupsellreceipt": "JVZ987654321",
+        "cproditem": "45",
+        "cprodtitle": "Test Product",
+        "cprodtype": "STANDARD",
+        "ctranstime": "1613419768",
+        "caffitid": "potd",
+        "ctransaction": "SALE",
+        "cvendthru": "custom_tracking_data",
+        "cverify": "ABCD1234",
+        "ccustcc": "US",
+        "ccustemail": "joe@tests.com",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "JVZ123456789"
+    }
+}
+
+{
+    "date": "2025-01-17 09:00:57",
+    "data": {
+        "calculated_sign": "4a0b544827d46fd5737d2364f7bfcd83443ad90e"
+    }
+}
+
+{
+    "date": "2025-01-17 09:00:57",
+    "data": {
+        "status": "invalid user "
+    }
+}
+
+{
+    "date": "2025-01-17 09:02:17",
+    "data": {
+        "ctransaffiliate": "affiliate_001",
+        "ctransamount": "10.00",
+        "ctranstime": "1613419768",
+        "cupsellreceipt": "JVZ987654321",
+        "cproditem": "45",
+        "cprodtype": "STANDARD",
+        "cvendthru": "custom_tracking_data",
+        "ccustcc": "US",
+        "ctransvendor": "vendor_001",
+        "cprodtitle": "Test Product",
+        "ctransaction": "SALE",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "JVZ123456789",
+        "ccustemail": "joe@tests.com",
+        "ccustname": "Joe Smith",
+        "cverify": "ABCD1234",
+        "caffitid": "potd",
+        "ccuststate": "CA"
+    }
+}
+
+{
+    "date": "2025-01-17 09:02:17",
+    "data": {
+        "calculated_sign": "4a0b544827d46fd5737d2364f7bfcd83443ad90e"
+    }
+}
+
+{
+    "date": "2025-01-17 09:02:17",
+    "data": {
+        "user": "20"
+    }
+}
+
+{
+    "date": "2025-01-17 09:02:17",
+    "data": {
+        "status": "invalid user "
+    }
+}
+
+{
+    "date": "2025-01-17 09:04:32",
+    "data": {
+        "ccustname": "Joe Smith",
+        "ctranspaymentmethod": "PYPL",
+        "ctransvendor": "vendor_001",
+        "cverify": "ABCD1234",
+        "caffitid": "potd",
+        "ctransaction": "SALE",
+        "ctransreceipt": "JVZ123456789",
+        "cvendthru": "custom_tracking_data",
+        "cproditem": "45",
+        "ccuststate": "CA",
+        "cprodtitle": "Test Product",
+        "ctransaffiliate": "affiliate_001",
+        "ctranstime": "1613419768",
+        "cupsellreceipt": "JVZ987654321",
+        "ccustemail": "joe@tests.com",
+        "cprodtype": "STANDARD",
+        "ctransamount": "10.00",
+        "ccustcc": "US"
+    }
+}
+
+{
+    "date": "2025-01-17 09:04:32",
+    "data": {
+        "calculated_sign": "4a0b544827d46fd5737d2364f7bfcd83443ad90e"
+    }
+}
+
+{
+    "date": "2025-01-17 09:04:32",
+    "data": {
+        "user": "21"
+    }
+}
+
+{
+    "date": "2025-01-17 09:04:32",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 0.1,
+        "received": "10.00"
+    }
+}
+
+{
+    "date": "2025-01-17 09:07:17",
+    "data": {
+        "success": "Payment was successful"
+    }
+}
+
+{
+    "date": "2025-01-17 09:08:51",
+    "data": {
+        "ccustemail": "joe@tests.com",
+        "cupsellreceipt": "JVZ987654321",
+        "cverify": "ABCD1234",
+        "ctransamount": "10.00",
+        "ctransvendor": "vendor_001",
+        "ccuststate": "CA",
+        "cproditem": "45",
+        "cprodtitle": "Test Product",
+        "cprodtype": "STANDARD",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "JVZ123456789",
+        "caffitid": "potd",
+        "ccustcc": "US",
+        "ctransaffiliate": "affiliate_001",
+        "ctranstime": "1613419768",
+        "cvendthru": "custom_tracking_data",
+        "ccustname": "Joe Smith",
+        "ctransaction": "SALE"
+    }
+}
+
+{
+    "date": "2025-01-17 09:08:51",
+    "data": {
+        "calculated_sign": "4a0b544827d46fd5737d2364f7bfcd83443ad90e"
+    }
+}
+
+{
+    "date": "2025-01-17 09:08:51",
+    "data": {
+        "user": {
+            "user_id": 21,
+            "user_uid": "cfrtnnn0",
+            "role_id": 2,
+            "referred_by": null,
+            "firstname": "Joe",
+            "lastname": "Smith",
+            "username": "joe.smith7498",
+            "email": "joe@tests.com",
+            "company": null,
+            "calling_code": null,
+            "phone": null,
+            "password": "$2y$10$gyZufJoVb1aqUw.TNwzksOoxZBNJ2j4axsAH6dRWbDgA3ySbYJMha",
+            "country_id": null,
+            "city": null,
+            "postal_code": null,
+            "zip_code": null,
+            "state": null,
+            "street": null,
+            "description": null,
+            "date_added": "2025-01-17 09:04:32",
+            "last_ip": "34.96.45.219",
+            "last_login": null,
+            "last_password_change": null,
+            "passkey": "159c5fce8ba94dc98650177cc7f9600d",
+            "new_pass_key_requested": null,
+            "longitude": null,
+            "latitude": null,
+            "default_language": null,
+            "default_currency": 0,
+            "default_billing": null,
+            "default_shipping": null,
+            "payout_mode_id": null,
+            "payout_address": null,
+            "profile_image": null,
+            "user_remaining_words": 50000,
+            "user_remaining_chat_assistants": 5,
+            "user_remaining_trained_models": 10,
+            "user_remaining_chat_files": 25,
+            "user_remaining_chat_links": 10,
+            "user_remaining_chat_sitemaps": 5,
+            "user_trained_model": null,
+            "user_bots": null,
+            "user_chat_files": null,
+            "user_chat_links": null,
+            "user_chat_sitemaps": null,
+            "user_tools": null,
+            "user_chat_icon_animation": null,
+            "user_chat_icon_position": null,
+            "user_chat_instructions": null,
+            "widget_header": null,
+            "widget_header_textarea": null,
+            "widget_colour": null,
+            "widget_assistant_background_colour": null,
+            "widget_assistant_text_colour": null,
+            "widget_user_background_colour": null,
+            "widget_user_text_colour": null,
+            "widget_message_placeholder": null,
+            "widget_open_button": null,
+            "widget_close_button": null,
+            "widget_visit_timeout": null,
+            "widget_document_timeout": null,
+            "widget_document_retries": null,
+            "whatsapp_access_token": null,
+            "whatsapp_phone_number_id": null,
+            "whatsapp_webhook_listener": null,
+            "whatsapp_webhook_verify_token": null,
+            "whatsapp_default_response": null,
+            "whatsapp_default_response_usage": null,
+            "send_again_for_existing_chats_after": null,
+            "whatsapp_ai_response_schedule": null,
+            "whatsapp_api_version": null,
+            "user_status_id": 1
+        }
+    }
+}
+
+{
+    "date": "2025-01-17 09:08:51",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 0.1,
+        "received": "10.00"
+    }
+}
+
+{
+    "date": "2025-01-17 09:11:36",
+    "data": {
+        "success": "Payment was successful"
+    }
+}
+
+{
+    "date": "2025-01-18 08:36:27",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "KE",
+        "ccustemail": "nixonmbondo@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "SALE",
+        "ctransaffiliate": "0",
+        "ctransamount": "0.10",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "5CA16795AA047184W",
+        "ctranstime": "1737185773",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "14CB8C91"
+    }
+}
+
+{
+    "date": "2025-01-18 08:36:27",
+    "data": {
+        "calculated_sign": "91253f2592a2b542cccb6f9568cb030d705165d6"
+    }
+}
+
+{
+    "date": "2025-01-18 08:41:58",
+    "data": {
+        "success": "Payment was successful"
+    }
+}
+
+{
+    "date": "2025-02-03 21:26:55",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "NG",
+        "ccustemail": "bizexposition@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "AI HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "SALE",
+        "ctransaffiliate": "0",
+        "ctransamount": "0.10",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "0GF15564W1339831T",
+        "ctranstime": "1737067792",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "2F7975B7"
+    }
+}
+
+{
+    "date": "2025-02-03 21:26:55",
+    "data": {
+        "calculated_sign": "0cc47704c3709b1064495e4a5815bd6ddb335e81"
+    }
+}
+
+{
+    "date": "2025-02-03 21:26:55",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 20,
+        "received": "0.10"
+    }
+}
+
+{
+    "date": "2025-02-03 21:29:41",
+    "data": {
+        "success": "Payment was successful"
+    }
+}
+
+{
+    "date": "2025-02-14 06:26:23",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "NG",
+        "ccustemail": "opportunitiesexposition@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "AI HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "BILL",
+        "ctransaffiliate": "0",
+        "ctransamount": "10.00",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "4W609755AY3796749-B002",
+        "ctranstime": "1739510770",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "52305972"
+    }
+}
+
+{
+    "date": "2025-02-14 06:26:23",
+    "data": {
+        "calculated_sign": "caa7582b3cf1f5c93bb25620cb095b405de51043"
+    }
+}
+
+{
+    "date": "2025-02-14 06:26:23",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 20,
+        "received": "10.00"
+    }
+}
+
+{
+    "date": "2025-02-14 06:29:08",
+    "data": {
+        "success": "Payment was successful"
+    }
+}
+
+{
+    "date": "2025-02-21 06:19:23",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "KE",
+        "ccustemail": "nixonmbondo@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "AI HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "CANCEL-REBILL",
+        "ctransaffiliate": "0",
+        "ctransamount": "0.10",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "5CA16795AA047184W",
+        "ctranstime": "1737185773",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "F38CF051"
+    }
+}
+
+{
+    "date": "2025-02-21 06:19:23",
+    "data": {
+        "calculated_sign": "7ca9ea341a8463846949ec017c5df47d5f862f84"
+    }
+}
+
+{
+    "date": "2025-03-14 05:26:21",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "NG",
+        "ccustemail": "opportunitiesexposition@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "AI HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "BILL",
+        "ctransaffiliate": "0",
+        "ctransamount": "10.00",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "4W609755AY3796749-B003",
+        "ctranstime": "1741926368",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "4D23F8BF"
+    }
+}
+
+{
+    "date": "2025-03-14 05:26:21",
+    "data": {
+        "calculated_sign": "a40357b638ddd96f74bbe69070818ed98a691c16"
+    }
+}
+
+{
+    "date": "2025-03-14 05:26:21",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 20,
+        "received": "10.00"
+    }
+}
+
+{
+    "date": "2025-03-14 05:29:06",
+    "data": {
+        "success": "Payment was successful"
+    }
+}
+
+{
+    "date": "2025-04-14 06:25:30",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "NG",
+        "ccustemail": "opportunitiesexposition@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "AI HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "BILL",
+        "ctransaffiliate": "0",
+        "ctransamount": "10.00",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "4W609755AY3796749-B004",
+        "ctranstime": "1744604717",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "9B4EEDDA"
+    }
+}
+
+{
+    "date": "2025-04-14 06:25:30",
+    "data": {
+        "calculated_sign": "2abd4c2c4ef72fb59ce1a11b1eb1d113de09b89a"
+    }
+}
+
+{
+    "date": "2025-04-14 06:25:30",
+    "data": {
+        "status": "Invalid package cost",
+        "expected": 20,
+        "received": "10.00"
+    }
+}
+
+{
+    "date": "2025-04-14 06:28:16",
+    "data": {
+        "success": "Payment was successful"
+    }
+}
+
+{
+    "date": "2025-05-14 06:20:24",
+    "data": {
+        "caffitid": "",
+        "ccustcc": "NG",
+        "ccustemail": "opportunitiesexposition@gmail.com",
+        "ccustname": " ",
+        "ccuststate": "",
+        "cproditem": "414851",
+        "cprodtitle": "AI HelpTeam Chatbot",
+        "cprodtype": "RECURRING",
+        "ctransaction": "CANCEL-REBILL",
+        "ctransaffiliate": "0",
+        "ctransamount": "10.00",
+        "ctranspaymentmethod": "PYPL",
+        "ctransreceipt": "4W609755AY3796749-B004",
+        "ctranstime": "1744604717",
+        "ctransvendor": "873381",
+        "cupsellreceipt": "",
+        "cvendthru": "",
+        "cverify": "63248FC4"
+    }
+}
+
+{
+    "date": "2025-05-14 06:20:24",
+    "data": {
+        "calculated_sign": "7c422644d2df82f548e5c9a4e783878c87df4fe0"
+    }
+}
+

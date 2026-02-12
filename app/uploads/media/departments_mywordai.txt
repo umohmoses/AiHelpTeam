@@ -1,0 +1,13 @@
+Department: TheBunker Support
+Email: Mikeessang01@gmail.com
+Phone: +234705454828
+Description: Always refer to the documents, files, or links provided in Chat Assistant, Chat Files, or Chat Links when responding to any user question.
+If the answer cannot be found in those resources, politely guide the user to contact the appropriate department via the Department Tool for further assistance.
+---------------------------
+Department: TheBunker Customer Care
+Email: opportunitiesexposition@gmail.com
+Phone: +2348140970926
+Description: Always refer to the documents, files, or links provided in Chat Assistant, Chat Files, or Chat Links when responding to any user question.
+
+If the answer cannot be found in those resources, politely guide the user to contact the appropriate department via the Department Tool for further assistance.
+---------------------------

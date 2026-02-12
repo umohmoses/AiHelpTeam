@@ -1,0 +1,1 @@
+{"status":"success","alert":"success","messages":["Good afternoon! How can I assist you today?"],"message":null,"data":{"messages":["Good afternoon! How can I assist you today?"]}}

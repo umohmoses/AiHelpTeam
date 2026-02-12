@@ -1,0 +1,8 @@
+Array
+(
+    [code] => AQDfoxAEErlu1oOD219pePOcJabevj86VL632VKDp7aLcug3z1kikDNcHCRCPLJ3arD1hUgwyf-BnwZNWe28DxJTn6E0SxTP3e_feoldFzf-JBQvt31Z9wod7DKoB3pTZABVS7Ed02tETOblly-UgFc3EcHMkvJa-OQdzC8gXiuiHnZmbeVtMbW-QSE9hYecHEgbuKbrcWr2k-_3ZmveWB7nCgV2A6YOz63AjrJ2oFqsptWs33uf11ih8awqA9NeevhMQfO5kKDqIShQZgV9XEhn5tKeR4EFEvrTStW5aTyE7kWAFwDXZnyc7WyRwEkLdXAWohZOiStPv51OhLc8YAXOPlkFjgKesJuiN1h3P8q1c1JseT0olJ1PwAhIoX_Od_4
+    [waba_id] => 1283458259940533
+    [phone_number_id] => 752628877933265
+    [business_id] => 1521049751637042
+    [user_uid] => 6em5b5mfGONE
+)

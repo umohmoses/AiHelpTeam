@@ -1,0 +1,37 @@
+<div class="sai-d-flex sai-flex-column g-0">
+    <div class="sai-chat-wrapper" data-bs-spy="scroll">
+        <?php if ($data['message'] == 'success') { ?>
+            <input type="hidden" name="chat_id" id="chat_id"
+                   value="<?php echo !empty(last_chat_by_ip_address(ip_address())) ? last_chat_by_ip_address(ip_address())->chat_id : NULL; ?>"/>
+            <input type="hidden" name="finetune_id" id="finetune_id"
+                   value="<?php echo $data['user']->user_trained_model; ?>"/>
+            <input type="hidden" name="user_id" id="user_id"
+                   value="<?php echo $data['user']->user_id; ?>"/>
+            <input type="hidden" name="user_uid" id="user_uid"
+                   value="<?php echo $data['user']->user_uid; ?>"/>
+            <span class="assistant_description" id="assistant_description"></span>
+            <span class="sai-load-messages" id="load_messages"></span>
+
+            <span class="load_new_message"></span>
+
+            <div class="sai-chat-box-wrapper">
+                <div class="sai-row g-0">
+                    <div class="sai-col-sm-12">
+                        <div class="bot" style="display: none">
+                            <div class="sai-chat-box">
+                                <div class="chat-bubble">
+
+                                </div>
+                                <div id="typewriter"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="completion_result"></span>
+            <span class="tool_calls"></span>
+        <?php } else {
+            echo $data['message'];
+        } ?>
+    </div>
+</div>

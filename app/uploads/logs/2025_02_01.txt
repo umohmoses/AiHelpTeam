@@ -1,0 +1,6 @@
+1337|user|1337||login_successful|2025-02-01 12:28:48
+3|user|3||login_successful|2025-02-01 13:01:53
+3|user|3||login_successful|2025-02-01 13:09:31
+1338|user|1338||login_successful|2025-02-01 17:57:04
+1339|user|1339||login_successful|2025-02-01 18:05:29
+1339|user|1339||login_successful|2025-02-01 18:06:10

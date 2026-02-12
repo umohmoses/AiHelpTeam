@@ -1,0 +1,4 @@
+3|user|3||login_successful|2024-12-17 11:26:38
+3|user|3||user_password_changed|2024-12-17 11:27:02
+3|user|3||login_successful|2024-12-17 11:34:51
+3|whatsapp|3||whatsapp_settings_updated|2024-12-17 11:35:24

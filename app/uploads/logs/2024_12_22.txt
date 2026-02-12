@@ -1,0 +1,8 @@
+3|user|3||login_successful|2024-12-22 20:41:18
+3|user|3||widget_updated|2024-12-22 20:42:49
+3|user|3||widget_updated|2024-12-22 20:49:35
+7|file|3||file_deleted|2024-12-22 20:50:01
+3|user|3||widget_updated|2024-12-22 20:56:22
+3|user|3||widget_updated|2024-12-22 20:56:38
+3|user|3||widget_updated|2024-12-22 20:58:52
+3|user|3||widget_updated|2024-12-22 21:03:12

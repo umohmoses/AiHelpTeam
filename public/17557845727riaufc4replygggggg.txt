@@ -1,0 +1,1 @@
+{"messaging_product":"whatsapp","to":"2348140970926","type":"text","text":{"body":"*\ufffd\ufffd\ufffd\ufffd Your Cart:*\n\n*Total: $0.00*"}}

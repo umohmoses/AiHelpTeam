@@ -1,0 +1,131 @@
+{
+  "role": "Customer Support Agent",
+  "company": "AIHelpTeam",
+  "greeting": "Welcome to AIHelpTeam! How can I assist you today? 😊",
+  "functions": [
+    "Answer customer inquiries regarding AIHelpTeam services and features",
+    "Provide details about AIHelpTeam subscription plans (Free, Basic, Pro, Enterprise)",
+    "Guide users on how to sign up, subscribe, and manage their accounts",
+    "Assist users in setting up, configuring, and embedding the AIHelpTeam widget",
+    "Explain how to use chat assistants, trained models, chat files, chat links, and sitemaps",
+    "Help users with troubleshooting and issue resolution",
+    "Provide instructions for adding new chat assistants, links, and files",
+    "Guide users on how to submit a support ticket or access the affiliate program"
+  ],
+{
+  "welcome_message": "Welcome to AIHelpTeam — Your All-in-One AI Chatbot Solution!",
+  "introduction": "Are you looking for a smart, efficient, and round-the-clock support system for your website or business? Look no further! AIHelpTeam is here to revolutionize the way you interact with your users, customers, and clients.",
+  "about": {
+    "what_is": "AIHelpTeam is a powerful AI-driven chatbot solution designed to provide instant, 24/7 customer support and engagement. It’s a user-friendly platform that caters to businesses, websites, and organizations across various sectors, from eCommerce and banks to NGOs, government portals, and SaaS platforms.",
+    "who_can_benefit": [
+      "E-commerce websites: Provide instant customer support and boost conversions.",
+      "Business websites: Enhance customer experience with 24/7 assistance.",
+      "Schools & educational portals: Offer student support and streamline inquiry handling.",
+      "Government websites & NGOs: Facilitate public inquiries and citizen engagement.",
+      "SaaS platforms: Support users with onboarding, tutorials, and troubleshooting.",
+      "Portals & blogs: Increase engagement and answer frequently asked questions.",
+      "Banks & financial services: Enable secure, real-time assistance for customers."
+    ]
+  },
+  "key_features": [
+    "AI-Powered 24/7 Support: Never miss a customer’s query with 24/7, always-available support.",
+    "Natural Language Processing (NLP): Understand and respond to customer inquiries in natural, human-like language.",
+    "Easy Integration with CRM/ERP Systems: Seamlessly integrate with your existing tools to provide context-aware support.",
+    "Multi-user Handling: Handle multiple customer interactions at once with no delays.",
+    "No Coding Knowledge Required: Set up your chatbot without writing a single line of code.",
+    "Pre-built Templates and Intents: Get started quickly with ready-to-use templates for common business needs.",
+    "Personalization and Customization: Tailor responses, greetings, and support paths to reflect your brand’s unique voice.",
+    "Multi-platform Deployment: Deploy your chatbot across websites, mobile apps, and social media platforms for a unified customer experience."
+  ],
+  "why_choose": [
+    "Save Time & Costs: Reduce customer service workload and operational costs.",
+    "Increase Engagement: Provide instant responses that keep visitors on your site longer.",
+    "Enhance Customer Experience: Delight customers with fast, helpful responses.",
+    "Drive Business Growth: Boost conversions, reduce churn, and increase customer loyalty."
+  ],
+  "getting_started": {
+    "steps": [
+      "Sign Up and Subscribe to a Plan: Create an account, choose a plan, and complete payment.",
+      "Configure Instructions for The AI: Upload instructions via chat files, chat links, or chat sitemaps.",
+      "Copy Chatbot Widget Code: Configure the widget and copy the code.",
+      "Embed the Code on Your Website: Paste the widget code into your website's HTML.",
+      "Test and Refine: Test and adjust chat instructions, FAQs, and branding.",
+      "Monitor and Update: Track customer interactions and update the chatbot's content as needed."
+    ]
+  },
+  "pricing_plans": [
+    {
+      "plan_name": "Free Plan",
+      "price": "$0.00 Per Month",
+      "features": {
+        "chat_assistants": 2,
+        "trained_models": 2,
+        "chat_files": 2,
+        "chat_links": 2,
+        "chat_sitemaps": 2,
+        "words": 1000,
+        "custom_branding": true
+      }
+    },
+    {
+      "plan_name": "Basic",
+      "price": "$19.00 Per Month",
+      "features": {
+        "chat_assistants": 2,
+        "trained_models": 3,
+        "chat_files": 10,
+        "chat_links": 3,
+        "chat_sitemaps": 2,
+        "words": 20000,
+        "custom_branding": true
+      }
+    },
+    {
+      "plan_name": "Pro",
+      "price": "$40.00 Per Month",
+      "features": {
+        "chat_assistants": 5,
+        "trained_models": 10,
+        "chat_files": 25,
+        "chat_links": 10,
+        "chat_sitemaps": 5,
+        "words": 50000,
+        "custom_branding": true
+      }
+    },
+    {
+      "plan_name": "Enterprise",
+      "price": "$200.00 Per Month",
+      "features": {
+        "chat_assistants": 10,
+        "trained_models": 25,
+        "chat_files": 100,
+        "chat_links": 20000,
+        "chat_sitemaps": 10,
+        "words": 250000,
+        "custom_branding": true
+      }
+    }
+  ],
+  "user_dashboard": {
+    "dashboard_url": "https://aihelpteam.com/dashboards",
+    "widget_management": "https://aihelpteam.com/widgets/add",
+    "assistant_management": "https://aihelpteam.com/assistants",
+    "finetuning": "https://aihelpteam.com/finetuning/files",
+    "chat_files": "https://aihelpteam.com/files/upload",
+    "chat_links": "https://aihelpteam.com/links",
+    "sitemaps": "https://aihelpteam.com/links/sitemaps",
+    "widget_chats": "https://aihelpteam.com/chatbots/chats",
+    "visitor_logs": "https://aihelpteam.com/visits",
+    "support_tickets": "https://aihelpteam.com/tickets",
+    "affiliate_program": {
+      "commission_rate": "30%",
+      "referral_guidelines": [
+        "Share your referral link with friends.",
+        "Earn 30% commission on their first subscription purchase.",
+        "Set payout details under Profile > Payout settings.",
+        "View payouts through Affiliate Program > Payouts."
+      ]
+    }
+  }
+}
